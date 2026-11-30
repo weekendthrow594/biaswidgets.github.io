@@ -355,5 +355,39 @@
       "SuJu_header_8",
       "SuJu_header_9"
     ]
+  },
+  {
+    "id": "babymonster",
+    "name": "BABYMONSTER",
+    "header": [
+      "BABYMONSTER_header_4",
+      "BABYMONSTER_header_3",
+      "BABYMONSTER_header_2",
+      "BABYMONSTER_header_1",
+      "BABYMONSTER_header_5",
+      "BABYMONSTER_header_6"
+    ]
+  },
+  {
+    "id": "illit",
+    "name": "ILLIT",
+    "header": [
+      "ILLIT_header_1",
+      "ILLIT_header_2",
+      "ILLIT_header_3",
+      "ILLIT_header_4",
+      "ILLIT_header_5"
+    ]
+  },
+  {
+    "id": "and2ble",
+    "name": "AND2BLE",
+    "header": [
+      "AND2BLE_header_1",
+      "AND2BLE_header_2",
+      "AND2BLE_header_3",
+      "AND2BLE_header_4",
+      "AND2BLE_header_5"
+    ]
   }
 ]
