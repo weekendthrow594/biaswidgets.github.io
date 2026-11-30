@@ -1,0 +1,308 @@
+{
+  "id": "itzy",
+  "name": "ITZY",
+  "members": [
+    {
+      "id": "itzy_today",
+      "name": "TODAY",
+      "quotes": [
+        {
+          "id": "q_500",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Everyone has doubts and insecurities inside. Truly believing in and loving yourself means facing and overcoming all of them.",
+              "subtitle": "RYUJIN"
+            },
+            "zh-Hans": {
+              "title": "「每个人内心都会有怀疑和不安，真正相信并爱自己，就是要直面并战胜这一切。」",
+              "subtitle": "- 申留真"
+            },
+            "zh-Hant": {
+              "title": "「每個人內心都會有懷疑和不安，真正相信並愛自己，就是要直面並戰勝這一切。」",
+              "subtitle": "- 申留眞"
+            },
+            "es": {
+              "title": "Todos tenemos dudas e inseguridades por dentro. Creer en ti y amarte de verdad significa enfrentarlas y superarlas todas.",
+              "subtitle": "RYUJIN"
+            },
+            "pt": {
+              "title": "Todo mundo tem dúvidas e inseguranças por dentro. Acreditar em si mesmo e se amar de verdade significa enfrentar e superar tudo isso.",
+              "subtitle": "RYUJIN"
+            }
+          }
+        },
+        {
+          "id": "q_499",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "It's okay to take a break. You don't have to keep rushing just because others are running. Slowing down doesn't mean you're falling behind.",
+              "subtitle": "LIA"
+            },
+            "zh-Hans": {
+              "title": "「休息一下也没关系，不需要因为别人在奔跑就逼着自己一直冲。放慢脚步并不代表你落后了。」",
+              "subtitle": "- 崔智秀"
+            },
+            "zh-Hant": {
+              "title": "「休息一下也沒關係，不需要因為別人在奔跑就逼著自己一直衝。放慢腳步並不代表你落後了。」",
+              "subtitle": "- 崔智秀"
+            },
+            "es": {
+              "title": "Está bien tomarse un descanso. No tienes que apresurarte solo porque otros estén corriendo. Bajar el ritmo no significa que te estés quedando atrás.",
+              "subtitle": "LIA"
+            },
+            "pt": {
+              "title": "Tudo bem fazer uma pausa. Você não precisa se apressar só porque os outros estão correndo. Diminuir o ritmo não significa que você ficou para trás.",
+              "subtitle": "LIA"
+            }
+          }
+        },
+        {
+          "id": "q_498",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Believe in yourself. When you believe in yourself, others will believe in you too.",
+              "subtitle": "YEJI"
+            },
+            "zh-Hans": {
+              "title": "「相信自己。当你相信自己的时候，连别人也会跟着相信你。」",
+              "subtitle": "- 黄礼志"
+            },
+            "zh-Hant": {
+              "title": "「相信自己。當你相信自己的時候，連別人也會跟著相信你。」",
+              "subtitle": "- 黃禮志"
+            },
+            "es": {
+              "title": "Cree en ti. Cuando crees en ti mismo, los demás también creerán en ti.",
+              "subtitle": "YEJI"
+            },
+            "pt": {
+              "title": "Acredite em você. Quando você acredita em si mesmo, os outros também vão acreditar em você.",
+              "subtitle": "YEJI"
+            }
+          }
+        },
+        {
+          "id": "q_501",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Whenever MIDZY feel tired or have a hard time, I hope my presence can be a space where you can catch your breath.",
+              "subtitle": "CHAERYEONG"
+            },
+            "zh-Hans": {
+              "title": "「在 MIDZY 感到辛苦、疲惫的时候，希望我的存在能成为你们稍微喘口气的空间。」",
+              "subtitle": "- 李彩领"
+            },
+            "zh-Hant": {
+              "title": "「在 MIDZY 感到辛苦、疲憊的時候，希望我的存在能成為你們稍微喘口氣的空間。」",
+              "subtitle": "- 李彩領"
+            },
+            "es": {
+              "title": "Cuando MIDZY se sienta cansado o pasando por un momento difícil, espero que mi existencia pueda ser un espacio donde puedan tomar un respiro.",
+              "subtitle": "CHAERYEONG"
+            },
+            "pt": {
+              "title": "Sempre que os MIDZY se sentirem cansados ou passando por momentos difíceis, espero que a minha existência seja um espaço onde vocês possam respirar um pouco.",
+              "subtitle": "CHAERYEONG"
+            }
+          }
+        },
+        {
+          "id": "q_502",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Time is the best medicine.",
+              "subtitle": "YUNA"
+            },
+            "zh-Hans": {
+              "title": "「时间就是最好的良药。」",
+              "subtitle": "- 申有娜"
+            },
+            "zh-Hant": {
+              "title": "「時間就是最好的良藥。」",
+              "subtitle": "- 申有娜"
+            },
+            "es": {
+              "title": "El tiempo es la mejor medicina.",
+              "subtitle": "YUNA"
+            },
+            "pt": {
+              "title": "O tempo é o melhor remédio.",
+              "subtitle": "YUNA"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "itzy_yeji",
+      "name": "YEJI",
+      "quotes": [
+        {
+          "id": "q_498",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Believe in yourself. When you believe in yourself, others will believe in you too.",
+              "subtitle": "YEJI"
+            },
+            "zh-Hans": {
+              "title": "「相信自己。当你相信自己的时候，连别人也会跟着相信你。」",
+              "subtitle": "- 黄礼志"
+            },
+            "zh-Hant": {
+              "title": "「相信自己。當你相信自己的時候，連別人也會跟著相信你。」",
+              "subtitle": "- 黃禮志"
+            },
+            "es": {
+              "title": "Cree en ti. Cuando crees en ti mismo, los demás también creerán en ti.",
+              "subtitle": "YEJI"
+            },
+            "pt": {
+              "title": "Acredite em você. Quando você acredita em si mesmo, os outros também vão acreditar em você.",
+              "subtitle": "YEJI"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "itzy_lia",
+      "name": "LIA",
+      "quotes": [
+        {
+          "id": "q_499",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "It's okay to take a break. You don't have to keep rushing just because others are running. Slowing down doesn't mean you're falling behind.",
+              "subtitle": "LIA"
+            },
+            "zh-Hans": {
+              "title": "「休息一下也没关系，不需要因为别人在奔跑就逼着自己一直冲。放慢脚步并不代表你落后了。」",
+              "subtitle": "- 崔智秀"
+            },
+            "zh-Hant": {
+              "title": "「休息一下也沒關係，不需要因為別人在奔跑就逼著自己一直衝。放慢腳步並不代表你落後了。」",
+              "subtitle": "- 崔智秀"
+            },
+            "es": {
+              "title": "Está bien tomarse un descanso. No tienes que apresurarte solo porque otros estén corriendo. Bajar el ritmo no significa que te estés quedando atrás.",
+              "subtitle": "LIA"
+            },
+            "pt": {
+              "title": "Tudo bem fazer uma pausa. Você não precisa se apressar só porque os outros estão correndo. Diminuir o ritmo não significa que você ficou para trás.",
+              "subtitle": "LIA"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "itzy_ryujin",
+      "name": "RYUJIN",
+      "quotes": [
+        {
+          "id": "q_500",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Everyone has doubts and insecurities inside. Truly believing in and loving yourself means facing and overcoming all of them.",
+              "subtitle": "RYUJIN"
+            },
+            "zh-Hans": {
+              "title": "「每个人内心都会有怀疑和不安，真正相信并爱自己，就是要直面并战胜这一切。」",
+              "subtitle": "- 申留真"
+            },
+            "zh-Hant": {
+              "title": "「每個人內心都會有懷疑和不安，真正相信並愛自己，就是要直面並戰勝這一切。」",
+              "subtitle": "- 申留眞"
+            },
+            "es": {
+              "title": "Todos tenemos dudas e inseguridades por dentro. Creer en ti y amarte de verdad significa enfrentarlas y superarlas todas.",
+              "subtitle": "RYUJIN"
+            },
+            "pt": {
+              "title": "Todo mundo tem dúvidas e inseguranças por dentro. Acreditar em si mesmo e se amar de verdade significa enfrentar e superar tudo isso.",
+              "subtitle": "RYUJIN"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "itzy_chaeryeong",
+      "name": "CHAERYEONG",
+      "quotes": [
+        {
+          "id": "q_501",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Whenever MIDZY feel tired or have a hard time, I hope my presence can be a space where you can catch your breath.",
+              "subtitle": "CHAERYEONG"
+            },
+            "zh-Hans": {
+              "title": "「在 MIDZY 感到辛苦、疲惫的时候，希望我的存在能成为你们稍微喘口气的空间。」",
+              "subtitle": "- 李彩领"
+            },
+            "zh-Hant": {
+              "title": "「在 MIDZY 感到辛苦、疲憊的時候，希望我的存在能成為你們稍微喘口氣的空間。」",
+              "subtitle": "- 李彩領"
+            },
+            "es": {
+              "title": "Cuando MIDZY se sienta cansado o pasando por un momento difícil, espero que mi existencia pueda ser un espacio donde puedan tomar un respiro.",
+              "subtitle": "CHAERYEONG"
+            },
+            "pt": {
+              "title": "Sempre que os MIDZY se sentirem cansados ou passando por momentos difíceis, espero que a minha existência seja um espaço onde vocês possam respirar um pouco.",
+              "subtitle": "CHAERYEONG"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "itzy_yuna",
+      "name": "YUNA",
+      "quotes": [
+        {
+          "id": "q_502",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Time is the best medicine.",
+              "subtitle": "YUNA"
+            },
+            "zh-Hans": {
+              "title": "「时间就是最好的良药。」",
+              "subtitle": "- 申有娜"
+            },
+            "zh-Hant": {
+              "title": "「時間就是最好的良藥。」",
+              "subtitle": "- 申有娜"
+            },
+            "es": {
+              "title": "El tiempo es la mejor medicina.",
+              "subtitle": "YUNA"
+            },
+            "pt": {
+              "title": "O tempo é o melhor remédio.",
+              "subtitle": "YUNA"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    }
+  ]
+}
