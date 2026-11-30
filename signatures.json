@@ -985,5 +985,250 @@
     "traditional": "咲哉",
     "en": "SAKUYA",
     "group": "NCT WISH"
+  },
+  {
+    "path": "yunah_sign_1",
+    "simplified": "卢玧我",
+    "traditional": "盧玧我",
+    "en": "YUNAH",
+    "group": "ILLIT"
+  },
+  {
+    "path": "minju_sign_1",
+    "simplified": "朴慜柱",
+    "traditional": "朴慜柱",
+    "en": "MINJU",
+    "group": "ILLIT"
+  },
+  {
+    "path": "moka_sign_1",
+    "simplified": "境萌花",
+    "traditional": "境萌花",
+    "en": "MOKA",
+    "group": "ILLIT"
+  },
+  {
+    "path": "wonhee_sign_1",
+    "simplified": "李沅禧",
+    "traditional": "李沅禧",
+    "en": "WONHEE",
+    "group": "ILLIT"
+  },
+  {
+    "path": "iroha_sign_1",
+    "simplified": "外园彩羽",
+    "traditional": "外園彩羽",
+    "en": "IROHA",
+    "group": "ILLIT"
+  },
+  {
+    "path": "ruka_sign_1",
+    "simplified": "RUKA",
+    "traditional": "RUKA",
+    "en": "RUKA",
+    "group": "BABYMONSTER"
+  },
+  {
+    "path": "pharita_sign_1",
+    "simplified": "PHARITA",
+    "traditional": "PHARITA",
+    "en": "PHARITA",
+    "group": "BABYMONSTER"
+  },
+  {
+    "path": "asa_sign_1",
+    "simplified": "ASA",
+    "traditional": "ASA",
+    "en": "ASA",
+    "group": "BABYMONSTER"
+  },
+  {
+    "path": "ahyeon_sign_1",
+    "simplified": "AHYEON",
+    "traditional": "AHYEON",
+    "en": "AHYEON",
+    "group": "BABYMONSTER"
+  },
+  {
+    "path": "rami_sign_1",
+    "simplified": "RAMI",
+    "traditional": "RAMI",
+    "en": "RAMI",
+    "group": "BABYMONSTER"
+  },
+  {
+    "path": "rora_sign_1",
+    "simplified": "RORA",
+    "traditional": "RORA",
+    "en": "RORA",
+    "group": "BABYMONSTER"
+  },
+  {
+    "path": "chiquita_sign_1",
+    "simplified": "CHIQUITA",
+    "traditional": "CHIQUITA",
+    "en": "CHIQUITA",
+    "group": "BABYMONSTER"
+  },
+  {
+    "path": "jiwoong_sign_1",
+    "simplified": "金地雄",
+    "traditional": "金地雄",
+    "en": "JIWOONG",
+    "group": "ZEROBASEONE"
+  },
+  {
+    "path": "hanbin_sign_1",
+    "simplified": "成韩彬",
+    "traditional": "成韓彬",
+    "en": "HANBIN",
+    "group": "ZEROBASEONE"
+  },
+  {
+    "path": "matthew_sign_1",
+    "simplified": "石马修",
+    "traditional": "石馬修",
+    "en": "MATTHEW",
+    "group": "ZEROBASEONE"
+  },
+  {
+    "path": "taerae_sign_1",
+    "simplified": "金泰来",
+    "traditional": "金泰來",
+    "en": "TAERAE",
+    "group": "ZEROBASEONE"
+  },
+  {
+    "path": "gunwook_sign_1",
+    "simplified": "朴乾旭",
+    "traditional": "朴乾旭",
+    "en": "GUNWOOK",
+    "group": "ZEROBASEONE"
+  },
+  {
+    "path": "zhanghao_sign_1",
+    "simplified": "章昊",
+    "traditional": "章昊",
+    "en": "ZHANGHAO",
+    "group": "AND2BLE"
+  },
+  {
+    "path": "seungeon_sign_1",
+    "simplified": "刘昇彦",
+    "traditional": "劉昇彥",
+    "en": "SEUNGEON",
+    "group": "AND2BLE"
+  },
+  {
+    "path": "ricky_sign_1",
+    "simplified": "沈泉锐",
+    "traditional": "沈泉銳",
+    "en": "RICKY",
+    "group": "AND2BLE"
+  },
+  {
+    "path": "gyuvin_sign_1",
+    "simplified": "金奎彬",
+    "traditional": "金奎彬",
+    "en": "GYUVIN",
+    "group": "AND2BLE"
+  },
+  {
+    "path": "and2ble_yujin_sign_1",
+    "simplified": "韩维辰",
+    "traditional": "韓維辰",
+    "en": "YUJIN",
+    "group": "AND2BLE"
+  },
+  {
+    "path": "ohyul_sign_1",
+    "simplified": "权五律",
+    "traditional": "權五律",
+    "en": "OHYUL",
+    "group": "LNGSHOT"
+  },
+  {
+    "path": "ryul_sign_1",
+    "simplified": "金栗",
+    "traditional": "金栗",
+    "en": "RYUL",
+    "group": "LNGSHOT"
+  },
+  {
+    "path": "woojin_sign_1",
+    "simplified": "郑宇津",
+    "traditional": "鄭宇津",
+    "en": "WOOJIN",
+    "group": "LNGSHOT"
+  },
+  {
+    "path": "louis_sign_1",
+    "simplified": "林路易",
+    "traditional": "林路易",
+    "en": "LOUIS",
+    "group": "LNGSHOT"
+  },
+  {
+    "path": "jisoo_sign_1",
+    "simplified": "金智秀",
+    "traditional": "金智秀",
+    "en": "JISOO",
+    "group": "BLACKPINK"
+  },
+  {
+    "path": "jennie_sign_1",
+    "simplified": "金珍妮",
+    "traditional": "金珍妮",
+    "en": "JENNIE",
+    "group": "BLACKPINK"
+  },
+  {
+    "path": "rose_sign_1",
+    "simplified": "朴彩英",
+    "traditional": "朴彩英",
+    "en": "ROSÉ",
+    "group": "BLACKPINK"
+  },
+  {
+    "path": "lisa_sign_1",
+    "simplified": "LISA",
+    "traditional": "LISA",
+    "en": "LISA",
+    "group": "BLACKPINK"
+  },
+  {
+    "path": "sooin_sign_1",
+    "simplified": "金粹仁",
+    "traditional": "金粹仁",
+    "en": "SOOIN",
+    "group": "MEOVV"
+  },
+  {
+    "path": "gawon_sign_1",
+    "simplified": "李嘉元",
+    "traditional": "李嘉元",
+    "en": "GAWON",
+    "group": "MEOVV"
+  },
+  {
+    "path": "anna_sign_1",
+    "simplified": "田中杏奈",
+    "traditional": "田中杏奈",
+    "en": "ANNA",
+    "group": "MEOVV"
+  },
+  {
+    "path": "narin_sign_1",
+    "simplified": "罗潾",
+    "traditional": "羅潾",
+    "en": "NARIN",
+    "group": "MEOVV"
+  },
+  {
+    "path": "ella_sign_1",
+    "simplified": "艾拉",
+    "traditional": "艾拉",
+    "en": "ELLA",
+    "group": "MEOVV"
   }
 ]
