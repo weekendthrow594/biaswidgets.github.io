@@ -108,5 +108,35 @@
     "id": "tws",
     "name": "TWS",
     "order": 22
+  },
+  {
+    "id": "triples",
+    "name": "tripleS",
+    "order": 23
+  },
+  {
+    "id": "gfriend",
+    "name": "GFRIEND",
+    "order": 24
+  },
+  {
+    "id": "suju",
+    "name": "Super Junior",
+    "order": 25
+  },
+  {
+    "id": "babymonster",
+    "name": "BABYMONSTER",
+    "order": 26
+  },
+  {
+    "id": "illit",
+    "name": "ILLIT",
+    "order": 27
+  },
+  {
+    "id": "and2ble",
+    "name": "AND2BLE",
+    "order": 28
   }
 ]
