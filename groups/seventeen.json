@@ -66,23 +66,6 @@
           }
         },
         {
-          "id": "c_002",
-          "emojiPath": "",
-          "beginDateStr": "2025/09/16",
-          "endDateStr": "2027/03/15",
-          "i18n": {
-            "en": {
-              "title": "HOSHI’s Discharge"
-            },
-            "zh-Hans": {
-              "title": "权顺荣退伍"
-            },
-            "zh-Hant": {
-              "title": "權順榮退伍"
-            }
-          }
-        },
-        {
           "id": "c_003",
           "emojiPath": "",
           "beginDateStr": "2025/09/15",
@@ -140,13 +123,13 @@
           "endDateStr": "2028/04/25",
           "i18n": {
             "en": {
-              "title": "SEUNGKWAN’s Enlistment"
+              "title": "SEUNGKWAN’s Discharge"
             },
             "zh-Hans": {
-              "title": "夫胜宽入伍"
+              "title": "夫胜宽退伍"
             },
             "zh-Hant": {
-              "title": "夫勝寬入伍"
+              "title": "夫勝寛退伍"
             }
           }
         },
@@ -174,13 +157,13 @@
           "endDateStr": "2028/04/25",
           "i18n": {
             "en": {
-              "title": "DINO’s Enlistment"
+              "title": "DINO’s Discharge"
             },
             "zh-Hans": {
               "title": "李灿退伍"
             },
             "zh-Hant": {
-              "title": "李燦入伍"
+              "title": "李燦退伍"
             }
           }
         }
@@ -547,25 +530,7 @@
           }
         }
       ],
-      "countdowns": [
-        {
-          "id": "c_002",
-          "emojiPath": "",
-          "beginDateStr": "2025/09/16",
-          "endDateStr": "2027/03/15",
-          "i18n": {
-            "en": {
-              "title": "HOSHI’s Discharge"
-            },
-            "zh-Hans": {
-              "title": "权顺荣退伍"
-            },
-            "zh-Hant": {
-              "title": "權順榮退伍"
-            }
-          }
-        }
-      ]
+      "countdowns": []
     },
     {
       "id": "seventeen_wonwoo",
@@ -1137,13 +1102,13 @@
           "endDateStr": "2028/04/25",
           "i18n": {
             "en": {
-              "title": "SEUNGKWAN’s Enlistment"
+              "title": "SEUNGKWAN’s Discharge"
             },
             "zh-Hans": {
-              "title": "夫胜宽入伍"
+              "title": "夫胜宽退伍"
             },
             "zh-Hant": {
-              "title": "夫勝寬入伍"
+              "title": "夫勝寛退伍"
             }
           }
         }
@@ -1293,13 +1258,13 @@
           "endDateStr": "2028/04/25",
           "i18n": {
             "en": {
-              "title": "DINO’s Enlistment"
+              "title": "DINO’s Discharge"
             },
             "zh-Hans": {
               "title": "李灿退伍"
             },
             "zh-Hant": {
-              "title": "李燦入伍"
+              "title": "李燦退伍"
             }
           }
         }
