@@ -1,0 +1,108 @@
+{
+  "id": "babymonster",
+  "name": "BABYMONSTER",
+  "members": [
+    {
+      "id": "babymonster_today",
+      "name": "TODAY",
+      "quotes": [
+        {
+          "id": "q_503",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "If the word \"love\" didn't exist in this world, how would you express love?\nNow I can answer—I'd give you my whole world.",
+              "subtitle": "AHYEON | 2026 TIMA"
+            },
+            "zh-Hans": {
+              "title": "「如果世界上没有“爱”这个单词的话，你会怎么表达爱？\n我现在可以回答——把我的世界都给你。」",
+              "subtitle": "- AHYEON 2026 TIMA"
+            },
+            "zh-Hant": {
+              "title": "「如果世界上沒有『愛』這個單詞的話，你會怎麼表達愛？\n我現在可以回答——把我的世界都給你。」",
+              "subtitle": "- AHYEON 2026 TIMA"
+            },
+            "es": {
+              "title": "Si la palabra «amor» no existiera en este mundo, ¿cómo expresarías el amor?\nAhora puedo responder: te daría mi mundo entero.",
+              "subtitle": "AHYEON | 2026 TIMA"
+            },
+            "pt": {
+              "title": "Se a palavra \"amor\" não existisse neste mundo, como você expressaria o amor?\nAgora eu posso responder: eu te daria o meu mundo inteiro.",
+              "subtitle": "AHYEON | 2026 TIMA"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "babymonster_ruka",
+      "name": "RUKA",
+      "quotes": [],
+      "countdowns": []
+    },
+    {
+      "id": "babymonster_pharita",
+      "name": "PHARITA",
+      "quotes": [],
+      "countdowns": []
+    },
+    {
+      "id": "babymonster_asa",
+      "name": "ASA",
+      "quotes": [],
+      "countdowns": []
+    },
+    {
+      "id": "babymonster_ahyeon",
+      "name": "AHYEON",
+      "quotes": [
+        {
+          "id": "q_503",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "If the word \"love\" didn't exist in this world, how would you express love?\nNow I can answer—I'd give you my whole world.",
+              "subtitle": "AHYEON | 2026 TIMA"
+            },
+            "zh-Hans": {
+              "title": "「如果世界上没有“爱”这个单词的话，你会怎么表达爱？\n我现在可以回答——把我的世界都给你。」",
+              "subtitle": "- AHYEON 2026 TIMA"
+            },
+            "zh-Hant": {
+              "title": "「如果世界上沒有『愛』這個單詞的話，你會怎麼表達愛？\n我現在可以回答——把我的世界都給你。」",
+              "subtitle": "- AHYEON 2026 TIMA"
+            },
+            "es": {
+              "title": "Si la palabra «amor» no existiera en este mundo, ¿cómo expresarías el amor?\nAhora puedo responder: te daría mi mundo entero.",
+              "subtitle": "AHYEON | 2026 TIMA"
+            },
+            "pt": {
+              "title": "Se a palavra \"amor\" não existisse neste mundo, como você expressaria o amor?\nAgora eu posso responder: eu te daria o meu mundo inteiro.",
+              "subtitle": "AHYEON | 2026 TIMA"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "babymonster_rami",
+      "name": "RAMI",
+      "quotes": [],
+      "countdowns": []
+    },
+    {
+      "id": "babymonster_rora",
+      "name": "RORA",
+      "quotes": [],
+      "countdowns": []
+    },
+    {
+      "id": "babymonster_chiquita",
+      "name": "CHIQUITA",
+      "quotes": [],
+      "countdowns": []
+    }
+  ]
+}
