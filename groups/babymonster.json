@@ -7,28 +7,28 @@
       "name": "TODAY",
       "quotes": [
         {
-          "id": "q_503",
+          "id": "q_504",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "If the word \"love\" didn't exist in this world, how would you express love?\nNow I can answer—I'd give you my whole world.",
-              "subtitle": "AHYEON | 2026 TIMA"
+              "title": "Give your all to everything—it's okay to fail, what matters most is trying first.\nFix what needs fixing, don't dwell on the rest, and try to think positively.",
+              "subtitle": "RUKA | smart Interview"
             },
             "zh-Hans": {
-              "title": "「如果世界上没有“爱”这个单词的话，你会怎么表达爱？\n我现在可以回答——把我的世界都给你。」",
-              "subtitle": "- AHYEON 2026 TIMA"
+              "title": "「无论什么事都全力以赴，就算失败也没关系，先去试试才是最重要的。\n该改的地方就改，其余别太在意，试着正向去想吧。」",
+              "subtitle": "- RUKA smart 专访"
             },
             "zh-Hant": {
-              "title": "「如果世界上沒有『愛』這個單詞的話，你會怎麼表達愛？\n我現在可以回答——把我的世界都給你。」",
-              "subtitle": "- AHYEON 2026 TIMA"
+              "title": "「無論什麼事都全力以赴，就算失敗也沒關係，先去試試才是最重要的。\n該改的地方就改，其餘別太在意，試著正向去想吧。」",
+              "subtitle": "- RUKA smart 專訪"
             },
             "es": {
-              "title": "Si la palabra «amor» no existiera en este mundo, ¿cómo expresarías el amor?\nAhora puedo responder: te daría mi mundo entero.",
-              "subtitle": "AHYEON | 2026 TIMA"
+              "title": "Da lo mejor de ti en todo; está bien fallar, lo más importante es intentarlo primero.\nCorrige lo que haya que corregir, no le des demasiadas vueltas al resto e intenta pensar en positivo.",
+              "subtitle": "RUKA | Entrevista smart"
             },
             "pt": {
-              "title": "Se a palavra \"amor\" não existisse neste mundo, como você expressaria o amor?\nAgora eu posso responder: eu te daria o meu mundo inteiro.",
-              "subtitle": "AHYEON | 2026 TIMA"
+              "title": "Dê o seu melhor em tudo; tudo bem falhar, o mais importante é tentar primeiro.\nCorrija o que precisa ser corrigido, não se prenda demais ao resto e tente pensar positivo.",
+              "subtitle": "RUKA | Entrevista smart"
             }
           }
         }
@@ -38,7 +38,34 @@
     {
       "id": "babymonster_ruka",
       "name": "RUKA",
-      "quotes": [],
+      "quotes": [
+        {
+          "id": "q_504",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Give your all to everything—it's okay to fail, what matters most is trying first.\nFix what needs fixing, don't dwell on the rest, and try to think positively.",
+              "subtitle": "RUKA | smart Interview"
+            },
+            "zh-Hans": {
+              "title": "「无论什么事都全力以赴，就算失败也没关系，先去试试才是最重要的。\n该改的地方就改，其余别太在意，试着正向去想吧。」",
+              "subtitle": "- RUKA smart 专访"
+            },
+            "zh-Hant": {
+              "title": "「無論什麼事都全力以赴，就算失敗也沒關係，先去試試才是最重要的。\n該改的地方就改，其餘別太在意，試著正向去想吧。」",
+              "subtitle": "- RUKA smart 專訪"
+            },
+            "es": {
+              "title": "Da lo mejor de ti en todo; está bien fallar, lo más importante es intentarlo primero.\nCorrige lo que haya que corregir, no le des demasiadas vueltas al resto e intenta pensar en positivo.",
+              "subtitle": "RUKA | Entrevista smart"
+            },
+            "pt": {
+              "title": "Dê o seu melhor em tudo; tudo bem falhar, o mais importante é tentar primeiro.\nCorrija o que precisa ser corrigido, não se prenda demais ao resto e tente pensar positivo.",
+              "subtitle": "RUKA | Entrevista smart"
+            }
+          }
+        }
+      ],
       "countdowns": []
     },
     {
