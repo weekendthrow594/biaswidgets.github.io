@@ -7,28 +7,28 @@
       "name": "TODAY",
       "quotes": [
         {
-          "id": "q_504",
+          "id": "q_505",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Give your all to everything—it's okay to fail, what matters most is trying first.\nFix what needs fixing, don't dwell on the rest, and try to think positively.",
-              "subtitle": "RUKA | smart Interview"
+              "title": "I worked hard on breathing today too 😮‍💨 That's no easy task... great job, everyone!",
+              "subtitle": "ASA | 26.09.21 WVS"
             },
             "zh-Hans": {
-              "title": "「无论什么事都全力以赴，就算失败也没关系，先去试试才是最重要的。\n该改的地方就改，其余别太在意，试着正向去想吧。」",
-              "subtitle": "- RUKA smart 专访"
+              "title": "「我也一样，今天努力呼吸了呢😮‍💨 做了这么了不起又辛苦的事……大家辛苦啦！」",
+              "subtitle": "- ASA 26.09.21 WVS"
             },
             "zh-Hant": {
-              "title": "「無論什麼事都全力以赴，就算失敗也沒關係，先去試試才是最重要的。\n該改的地方就改，其餘別太在意，試著正向去想吧。」",
-              "subtitle": "- RUKA smart 專訪"
+              "title": "「我也一樣，今天努力呼吸了呢😮‍💨 做了這麼了不起又辛苦的事……大家辛苦啦！」",
+              "subtitle": "- ASA 26.09.21 WVS"
             },
             "es": {
-              "title": "Da lo mejor de ti en todo; está bien fallar, lo más importante es intentarlo primero.\nCorrige lo que haya que corregir, no le des demasiadas vueltas al resto e intenta pensar en positivo.",
-              "subtitle": "RUKA | Entrevista smart"
+              "title": "Yo también me esforcé respirando hoy 😮‍💨 Qué tarea tan difícil... ¡buen trabajo a todos!",
+              "subtitle": "ASA | 26.09.21 WVS"
             },
             "pt": {
-              "title": "Dê o seu melhor em tudo; tudo bem falhar, o mais importante é tentar primeiro.\nCorrija o que precisa ser corrigido, não se prenda demais ao resto e tente pensar positivo.",
-              "subtitle": "RUKA | Entrevista smart"
+              "title": "Eu também me esforcei respirando hoje 😮‍💨 Que tarefa difícil... bom trabalho, pessoal!",
+              "subtitle": "ASA | 26.09.21 WVS"
             }
           }
         }
@@ -77,7 +77,34 @@
     {
       "id": "babymonster_asa",
       "name": "ASA",
-      "quotes": [],
+      "quotes": [
+        {
+          "id": "q_505",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I worked hard on breathing today too 😮‍💨 That's no easy task... great job, everyone!",
+              "subtitle": "ASA | 26.09.21 WVS"
+            },
+            "zh-Hans": {
+              "title": "「我也一样，今天努力呼吸了呢😮‍💨 做了这么了不起又辛苦的事……大家辛苦啦！」",
+              "subtitle": "- ASA 26.09.21 WVS"
+            },
+            "zh-Hant": {
+              "title": "「我也一樣，今天努力呼吸了呢😮‍💨 做了這麼了不起又辛苦的事……大家辛苦啦！」",
+              "subtitle": "- ASA 26.09.21 WVS"
+            },
+            "es": {
+              "title": "Yo también me esforcé respirando hoy 😮‍💨 Qué tarea tan difícil... ¡buen trabajo a todos!",
+              "subtitle": "ASA | 26.09.21 WVS"
+            },
+            "pt": {
+              "title": "Eu também me esforcei respirando hoje 😮‍💨 Que tarefa difícil... bom trabalho, pessoal!",
+              "subtitle": "ASA | 26.09.21 WVS"
+            }
+          }
+        }
+      ],
       "countdowns": []
     },
     {
