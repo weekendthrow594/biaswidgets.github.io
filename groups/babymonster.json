@@ -7,28 +7,28 @@
       "name": "TODAY",
       "quotes": [
         {
-          "id": "q_505",
+          "id": "q_506",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "I worked hard on breathing today too 😮‍💨 That's no easy task... great job, everyone!",
-              "subtitle": "ASA | 26.09.21 WVS"
+              "title": "I love the crisp air, the feeling of looking forward to the next spring, and winter itself, because it's a season that makes you truly feel the year coming to an end.",
+              "subtitle": "RORA |09/09/26 · Weverse"
             },
             "zh-Hans": {
-              "title": "「我也一样，今天努力呼吸了呢😮‍💨 做了这么了不起又辛苦的事……大家辛苦啦！」",
-              "subtitle": "- ASA 26.09.21 WVS"
+              "title": "「喜欢清冽的空气，喜欢期待着下一个春天的心情，也因为这是一个让人真切感受到一年即将落幕的季节，所以很喜欢冬天。」",
+              "subtitle": "- RORA |26.09.09 WVS"
             },
             "zh-Hant": {
-              "title": "「我也一樣，今天努力呼吸了呢😮‍💨 做了這麼了不起又辛苦的事……大家辛苦啦！」",
-              "subtitle": "- ASA 26.09.21 WVS"
+              "title": "「喜歡清冽的空氣，喜歡期待著下一個春天的心情，也因為這是一個讓人真切感受到一年即將落幕的季節，所以很喜歡冬天。」",
+              "subtitle": "- RORA |26.09.09 WVS"
             },
             "es": {
-              "title": "Yo también me esforcé respirando hoy 😮‍💨 Qué tarea tan difícil... ¡buen trabajo a todos!",
-              "subtitle": "ASA | 26.09.21 WVS"
+              "title": "Me gusta el aire fresco, la ilusión de esperar la próxima primavera y el invierno, porque es una estación que te hace sentir de verdad que el año está llegando a su fin.",
+              "subtitle": "RORA |09/09/26 · Weverse"
             },
             "pt": {
-              "title": "Eu também me esforcei respirando hoje 😮‍💨 Que tarefa difícil... bom trabalho, pessoal!",
-              "subtitle": "ASA | 26.09.21 WVS"
+              "title": "Gosto do ar frio e revigorante, da expectativa pela próxima primavera e do inverno, porque é uma estação que nos faz sentir de verdade que o ano está chegando ao fim.",
+              "subtitle": "RORA |09/09/26 · Weverse"
             }
           }
         }
@@ -149,7 +149,34 @@
     {
       "id": "babymonster_rora",
       "name": "RORA",
-      "quotes": [],
+      "quotes": [
+        {
+          "id": "q_506",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I love the crisp air, the feeling of looking forward to the next spring, and winter itself, because it's a season that makes you truly feel the year coming to an end.",
+              "subtitle": "RORA |09/09/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「喜欢清冽的空气，喜欢期待着下一个春天的心情，也因为这是一个让人真切感受到一年即将落幕的季节，所以很喜欢冬天。」",
+              "subtitle": "- RORA |26.09.09 WVS"
+            },
+            "zh-Hant": {
+              "title": "「喜歡清冽的空氣，喜歡期待著下一個春天的心情，也因為這是一個讓人真切感受到一年即將落幕的季節，所以很喜歡冬天。」",
+              "subtitle": "- RORA |26.09.09 WVS"
+            },
+            "es": {
+              "title": "Me gusta el aire fresco, la ilusión de esperar la próxima primavera y el invierno, porque es una estación que te hace sentir de verdad que el año está llegando a su fin.",
+              "subtitle": "RORA |09/09/26 · Weverse"
+            },
+            "pt": {
+              "title": "Gosto do ar frio e revigorante, da expectativa pela próxima primavera e do inverno, porque é uma estação que nos faz sentir de verdade que o ano está chegando ao fim.",
+              "subtitle": "RORA |09/09/26 · Weverse"
+            }
+          }
+        }
+      ],
       "countdowns": []
     },
     {
