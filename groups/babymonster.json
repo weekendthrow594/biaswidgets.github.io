@@ -7,28 +7,158 @@
       "name": "TODAY",
       "quotes": [
         {
-          "id": "q_506",
+          "id": "q_519",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "I love the crisp air, the feeling of looking forward to the next spring, and winter itself, because it's a season that makes you truly feel the year coming to an end.",
-              "subtitle": "RORA |09/09/26 · Weverse"
+              "title": "As the year comes to an end, we no longer have to let anxiety rush us. Maybe that's why the word “December” feels especially comforting. May you be as happy and loved as can be, and make lots of fun memories with good people in this final month.",
+              "subtitle": "AHYEON | 12/01/26 · Weverse"
             },
             "zh-Hans": {
-              "title": "「喜欢清冽的空气，喜欢期待着下一个春天的心情，也因为这是一个让人真切感受到一年即将落幕的季节，所以很喜欢冬天。」",
-              "subtitle": "- RORA |26.09.09 WVS"
+              "title": "「走到了这一年的尾声，不必再被焦躁追赶，所以『12月』这个数字才显得格外亲切吧。 愿你尽情幸福、尽情被爱，剩下的一个月也在好人身边留下许多有趣的回忆。」",
+              "subtitle": "- AHYEON 2026.12.01 WVS"
             },
             "zh-Hant": {
-              "title": "「喜歡清冽的空氣，喜歡期待著下一個春天的心情，也因為這是一個讓人真切感受到一年即將落幕的季節，所以很喜歡冬天。」",
-              "subtitle": "- RORA |26.09.09 WVS"
+              "title": "「走到了這一年的尾聲，不必再被焦躁追趕，所以『12月』這個數字才顯得格外親切吧。 願你盡情幸福、盡情被愛，剩下的一個月也在好人身邊留下許多有趣的回憶。」",
+              "subtitle": "- AHYEON 2026.12.01 WVS"
             },
             "es": {
-              "title": "Me gusta el aire fresco, la ilusión de esperar la próxima primavera y el invierno, porque es una estación que te hace sentir de verdad que el año está llegando a su fin.",
-              "subtitle": "RORA |09/09/26 · Weverse"
+              "title": "Al llegar al final del año, ya no tenemos que dejar que la ansiedad nos apresure. Quizá por eso la palabra «diciembre» se siente especialmente reconfortante. Que seas inmensamente feliz, recibas mucho amor y crees muchos recuerdos divertidos junto a buenas personas durante este último mes.",
+              "subtitle": "AHYEON | 01/12/26 · Weverse"
             },
             "pt": {
-              "title": "Gosto do ar frio e revigorante, da expectativa pela próxima primavera e do inverno, porque é uma estação que nos faz sentir de verdade que o ano está chegando ao fim.",
-              "subtitle": "RORA |09/09/26 · Weverse"
+              "title": "Ao chegarmos ao fim do ano, não precisamos mais deixar a ansiedade nos apressar. Talvez por isso a palavra “dezembro” pareça tão acolhedora. Que você seja muito feliz, receba muito amor e crie muitas lembranças divertidas ao lado de pessoas boas neste último mês.",
+              "subtitle": "AHYEON | 01/12/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_521",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Don't let failure or setbacks tarnish the time you spent working hard or the dreams you pursued. Whatever you do, that time is precious, and you always gain more than you lose.",
+              "subtitle": "RORA | 10/26/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「没必要用失败或挫折去染污自己努力过的时光与梦想。 无论做什么，那段时光都无比珍贵，你得到的永远比失去的更多。」",
+              "subtitle": "- RORA 2026.10.26 WVS"
+            },
+            "zh-Hant": {
+              "title": "「沒必要用失敗或挫折去玷污自己努力過的時光與夢想。 無論做什麼，那段時光都無比珍貴，你得到的永遠比失去的更多。」",
+              "subtitle": "- RORA 2026.10.26 WVS"
+            },
+            "es": {
+              "title": "No dejes que los fracasos o los obstáculos manchen el tiempo que dedicaste a esforzarte ni tus sueños. Hagas lo que hagas, ese tiempo es muy valioso y siempre ganas mucho más de lo que pierdes.",
+              "subtitle": "RORA | 26/10/26 · Weverse"
+            },
+            "pt": {
+              "title": "Não deixe que os fracassos ou obstáculos manchem o tempo que você dedicou a se esforçar nem os seus sonhos. Seja o que for que você faça, esse tempo é precioso e você sempre ganha muito mais do que perde.",
+              "subtitle": "RORA | 26/10/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_504",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Give everything your best, no matter what. It's okay to fail; what's most important is to give it a try. Change what needs to be changed, don't worry too much about the rest, and try to stay positive.",
+              "subtitle": "RUKA | smart Interview"
+            },
+            "zh-Hans": {
+              "title": "「无论什么事都全力以赴，就算失败也没关系，先去试试才是最重要的。 该改的地方就改，其余别太在意，试着正向去想吧。」",
+              "subtitle": "- RUKA smart 专访"
+            },
+            "zh-Hant": {
+              "title": "「無論什麼事都全力以赴，就算失敗也沒關係，先去試試才是最重要的。 該改的地方就改，其餘別太在意，試著正向去想吧。」",
+              "subtitle": "- RUKA smart 專訪"
+            },
+            "es": {
+              "title": "Da lo mejor de ti en todo lo que hagas. No pasa nada si fracasas; lo más importante es intentarlo. Cambia lo que tengas que cambiar, no te preocupes demasiado por lo demás e intenta pensar en positivo.",
+              "subtitle": "RUKA | Entrevista de smart"
+            },
+            "pt": {
+              "title": "Dê o seu melhor em tudo o que fizer. Não tem problema falhar; o mais importante é tentar. Mude o que precisar mudar, não se preocupe tanto com o resto e tente pensar positivo.",
+              "subtitle": "RUKA | Entrevista da smart"
+            }
+          }
+        },
+        {
+          "id": "q_531",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I want to tell myself, “You've worked so hard” and “Good job,” while happily going shopping to treat myself.",
+              "subtitle": "ASA | 09/24/26 · ORICON Interview"
+            },
+            "zh-Hans": {
+              "title": "「想一边对自己说着『已经很努力了』『辛苦啦』，一边开心地去逛街犒劳自己。」",
+              "subtitle": "- ASA 2026.09.24 ORICON 采访"
+            },
+            "zh-Hant": {
+              "title": "「想一邊對自己說著『已經很努力了』『辛苦啦』，一邊開心地去逛街犒賞自己。」",
+              "subtitle": "- ASA 2026.09.24 ORICON 採訪"
+            },
+            "es": {
+              "title": "Quiero decirme «Has trabajado mucho» y «Buen trabajo», mientras voy feliz de compras para darme un capricho.",
+              "subtitle": "ASA | 24/09/26 · Entrevista de ORICON"
+            },
+            "pt": {
+              "title": "Quero dizer a mim mesma: “Você se esforçou muito” e “Muito bem!”, enquanto saio feliz para fazer compras e me presentear.",
+              "subtitle": "ASA | 24/09/26 · Entrevista da ORICON"
+            }
+          }
+        },
+        {
+          "id": "q_507",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Let it go! Life is meant to be enjoyed!",
+              "subtitle": "CHIQUITA | 03/12/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「ปล่อยไปชีวิตเราต้องจอยย\n算啦放下吧，人生嘛，就是要开心享受才对呀！」",
+              "subtitle": "- CHIQUITA 26.03.12 WVS"
+            },
+            "zh-Hant": {
+              "title": "「ปล่อยไปชีวิตเราต้องจอยย\n算啦放下吧，人生嘛，就是要開心享受才對呀！」",
+              "subtitle": "- CHIQUITA 26.03.12 WVS"
+            },
+            "es": {
+              "title": "¡Déjalo ir! ¡La vida está para disfrutarla!",
+              "subtitle": "CHIQUITA | 12/03/26 · Weverse"
+            },
+            "pt": {
+              "title": "Deixa pra lá! A vida é para aproveitar!",
+              "subtitle": "CHIQUITA | 12/03/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_511",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "last few months are for more life plot twist 🤧",
+              "subtitle": "PHARITA | 10/04/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「一年最后的几个月，就是用来迎接更多人生反转的呀。」",
+              "subtitle": "- PHARITA 2026.10.04 WVS"
+            },
+            "zh-Hant": {
+              "title": "「一年最後的幾個月，就是用來迎接更多人生反轉的呀。」",
+              "subtitle": "- PHARITA 2026.10.04 WVS"
+            },
+            "es": {
+              "title": "last few months are for more life plot twist 🤧",
+              "subtitle": "PHARITA | 04/10/26 · Weverse"
+            },
+            "pt": {
+              "title": "last few months are for more life plot twist 🤧",
+              "subtitle": "PHARITA | 04/10/26 · Weverse"
             }
           }
         }
@@ -44,24 +174,24 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Give your all to everything—it's okay to fail, what matters most is trying first.\nFix what needs fixing, don't dwell on the rest, and try to think positively.",
+              "title": "Give everything your best, no matter what. It's okay to fail; what's most important is to give it a try. Change what needs to be changed, don't worry too much about the rest, and try to stay positive.",
               "subtitle": "RUKA | smart Interview"
             },
             "zh-Hans": {
-              "title": "「无论什么事都全力以赴，就算失败也没关系，先去试试才是最重要的。\n该改的地方就改，其余别太在意，试着正向去想吧。」",
+              "title": "「无论什么事都全力以赴，就算失败也没关系，先去试试才是最重要的。 该改的地方就改，其余别太在意，试着正向去想吧。」",
               "subtitle": "- RUKA smart 专访"
             },
             "zh-Hant": {
-              "title": "「無論什麼事都全力以赴，就算失敗也沒關係，先去試試才是最重要的。\n該改的地方就改，其餘別太在意，試著正向去想吧。」",
+              "title": "「無論什麼事都全力以赴，就算失敗也沒關係，先去試試才是最重要的。 該改的地方就改，其餘別太在意，試著正向去想吧。」",
               "subtitle": "- RUKA smart 專訪"
             },
             "es": {
-              "title": "Da lo mejor de ti en todo; está bien fallar, lo más importante es intentarlo primero.\nCorrige lo que haya que corregir, no le des demasiadas vueltas al resto e intenta pensar en positivo.",
-              "subtitle": "RUKA | Entrevista smart"
+              "title": "Da lo mejor de ti en todo lo que hagas. No pasa nada si fracasas; lo más importante es intentarlo. Cambia lo que tengas que cambiar, no te preocupes demasiado por lo demás e intenta pensar en positivo.",
+              "subtitle": "RUKA | Entrevista de smart"
             },
             "pt": {
-              "title": "Dê o seu melhor em tudo; tudo bem falhar, o mais importante é tentar primeiro.\nCorrija o que precisa ser corrigido, não se prenda demais ao resto e tente pensar positivo.",
-              "subtitle": "RUKA | Entrevista smart"
+              "title": "Dê o seu melhor em tudo o que fizer. Não tem problema falhar; o mais importante é tentar. Mude o que precisar mudar, não se preocupe tanto com o resto e tente pensar positivo.",
+              "subtitle": "RUKA | Entrevista da smart"
             }
           }
         }
@@ -71,7 +201,112 @@
     {
       "id": "babymonster_pharita",
       "name": "PHARITA",
-      "quotes": [],
+      "quotes": [
+        {
+          "id": "q_513",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "never say never",
+              "subtitle": "PHARITA | 09/19/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「never say never 永远不要说不可能 🤍」",
+              "subtitle": "- PHARITA 2026.09.19 WVS"
+            },
+            "zh-Hant": {
+              "title": "「never say never 永遠不要說不可能 🤍」",
+              "subtitle": "- PHARITA 2026.09.19 WVS"
+            },
+            "es": {
+              "title": "never say never",
+              "subtitle": "PHARITA | 19/09/26 · Weverse"
+            },
+            "pt": {
+              "title": "never say never",
+              "subtitle": "PHARITA | 19/09/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_512",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "queen never cryy",
+              "subtitle": "PHARITA | 09/24/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「queen never cryy 女王才不会哭呢」",
+              "subtitle": "- PHARITA 2026.09.24 WVS"
+            },
+            "zh-Hant": {
+              "title": "「queen never cryy 女王才不會哭呢」",
+              "subtitle": "- PHARITA 2026.09.24 WVS"
+            },
+            "es": {
+              "title": "queen never cryy",
+              "subtitle": "PHARITA | 24/09/26 · Weverse"
+            },
+            "pt": {
+              "title": "queen never cryy",
+              "subtitle": "PHARITA | 24/09/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_511",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "last few months are for more life plot twist 🤧",
+              "subtitle": "PHARITA | 10/04/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「一年最后的几个月，就是用来迎接更多人生反转的呀。」",
+              "subtitle": "- PHARITA 2026.10.04 WVS"
+            },
+            "zh-Hant": {
+              "title": "「一年最後的幾個月，就是用來迎接更多人生反轉的呀。」",
+              "subtitle": "- PHARITA 2026.10.04 WVS"
+            },
+            "es": {
+              "title": "last few months are for more life plot twist 🤧",
+              "subtitle": "PHARITA | 04/10/26 · Weverse"
+            },
+            "pt": {
+              "title": "last few months are for more life plot twist 🤧",
+              "subtitle": "PHARITA | 04/10/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_510",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "feeling like a 10😎🍓 ",
+              "subtitle": "PHARITA | 08/25/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「feeling like a 10😎🍓 」",
+              "subtitle": "- PHARITA 2026.08.25 WVS"
+            },
+            "zh-Hant": {
+              "title": "「feeling like a 10😎🍓 」",
+              "subtitle": "- PHARITA 2026.08.25 WVS"
+            },
+            "es": {
+              "title": "feeling like a 10😎🍓 ",
+              "subtitle": "PHARITA | 25/08/26 · Weverse"
+            },
+            "pt": {
+              "title": "feeling like a 10😎🍓 ",
+              "subtitle": "PHARITA | 25/08/26 · Weverse"
+            }
+          }
+        }
+      ],
       "countdowns": []
     },
     {
@@ -83,8 +318,8 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "I worked hard on breathing today too 😮‍💨 That's no easy task... great job, everyone!",
-              "subtitle": "ASA | 26.09.21 WVS"
+              "title": "I worked hard at breathing today too 😮‍💨 I did something so amazing and exhausting... Great job, everyone!",
+              "subtitle": "ASA | 09/21/26 · Weverse"
             },
             "zh-Hans": {
               "title": "「我也一样，今天努力呼吸了呢😮‍💨 做了这么了不起又辛苦的事……大家辛苦啦！」",
@@ -95,12 +330,168 @@
               "subtitle": "- ASA 26.09.21 WVS"
             },
             "es": {
-              "title": "Yo también me esforcé respirando hoy 😮‍💨 Qué tarea tan difícil... ¡buen trabajo a todos!",
-              "subtitle": "ASA | 26.09.21 WVS"
+              "title": "Hoy también me esforcé por respirar 😮‍💨 Hice algo tan increíble y agotador... ¡Buen trabajo a todos!",
+              "subtitle": "ASA | 21/09/26 · Weverse"
             },
             "pt": {
-              "title": "Eu também me esforcei respirando hoje 😮‍💨 Que tarefa difícil... bom trabalho, pessoal!",
-              "subtitle": "ASA | 26.09.21 WVS"
+              "title": "Hoje também me esforcei para respirar 😮‍💨 Fiz algo tão incrível e cansativo... Vocês também se esforçaram muito!",
+              "subtitle": "ASA | 21/09/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_528",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Please don't push yourself too hard. Always put yourself first and take good care of yourself. Even from far away, I'm always thinking of you from the bottom of my heart.",
+              "subtitle": "ASA | 08/02/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「请千万不要勉强自己，要把自己放在第一位好好珍惜。 即使相隔遥远，我也一直发自内心地惦记着你们。」",
+              "subtitle": "- ASA 2026.08.02 WVS"
+            },
+            "zh-Hant": {
+              "title": "「請千萬不要勉強自己，要把自己放在第一位好好珍惜。 即使相隔遙遠，我也一直發自內心地惦記著你們。」",
+              "subtitle": "- ASA 2026.08.02 WVS"
+            },
+            "es": {
+              "title": "Por favor, no te exijas demasiado. Ponte siempre en primer lugar y cuídate mucho. Aunque estemos lejos, siempre pienso en ustedes de todo corazón.",
+              "subtitle": "ASA | 02/08/26 · Weverse"
+            },
+            "pt": {
+              "title": "Por favor, não se esforce além dos seus limites. Coloque-se sempre em primeiro lugar e cuide bem de si. Mesmo de longe, estou sempre pensando em vocês de todo o coração.",
+              "subtitle": "ASA | 02/08/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_527",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "baby u deserve better🖤",
+              "subtitle": "ASA | 10/23/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「baby u deserve better🖤」",
+              "subtitle": "- ASA 2026.10.23 WVS"
+            },
+            "zh-Hant": {
+              "title": "「baby u deserve better🖤」",
+              "subtitle": "- ASA 2026.10.23 WVS"
+            },
+            "es": {
+              "title": "baby u deserve better🖤",
+              "subtitle": "ASA | 23/10/26 · Weverse"
+            },
+            "pt": {
+              "title": "baby u deserve better🖤",
+              "subtitle": "ASA | 23/10/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_530",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I'm the type of person who builds confidence by taking good care of myself. Putting together a cute outfit and doing my makeup helps boost my self-esteem little by little.",
+              "subtitle": "ASA | 01/12/26 · smart Web Interview"
+            },
+            "zh-Hans": {
+              "title": "「我是那种靠好好照顾自己来积攒自信的类型。 把当天穿的衣服搭得可爱一点、化个妆，让自我肯定感一点点提上去。」",
+              "subtitle": "- ASA 2026.01.12《smart Web》"
+            },
+            "zh-Hant": {
+              "title": "「我是一個會透過好好照顧自己來累積自信的人。 把當天穿的衣服搭配得可愛一點、化個妝，讓自我肯定感一點一點提升。」",
+              "subtitle": "- ASA 2026.01.12《smart Web》"
+            },
+            "es": {
+              "title": "Soy de las personas que construyen su confianza cuidándose bien. Combinar un conjunto bonito y maquillarme me ayuda a fortalecer poco a poco mi autoestima.",
+              "subtitle": "ASA | 12/01/26 · Entrevista de smart Web"
+            },
+            "pt": {
+              "title": "Sou do tipo de pessoa que constrói a autoconfiança cuidando bem de si mesma. Montar um look fofo e me maquiar me ajudam a elevar minha autoestima aos poucos.",
+              "subtitle": "ASA | 12/01/26 · Entrevista da smart Web"
+            }
+          }
+        },
+        {
+          "id": "q_531",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I want to tell myself, “You've worked so hard” and “Good job,” while happily going shopping to treat myself.",
+              "subtitle": "ASA | 09/24/26 · ORICON Interview"
+            },
+            "zh-Hans": {
+              "title": "「想一边对自己说着『已经很努力了』『辛苦啦』，一边开心地去逛街犒劳自己。」",
+              "subtitle": "- ASA 2026.09.24 ORICON 采访"
+            },
+            "zh-Hant": {
+              "title": "「想一邊對自己說著『已經很努力了』『辛苦啦』，一邊開心地去逛街犒賞自己。」",
+              "subtitle": "- ASA 2026.09.24 ORICON 採訪"
+            },
+            "es": {
+              "title": "Quiero decirme «Has trabajado mucho» y «Buen trabajo», mientras voy feliz de compras para darme un capricho.",
+              "subtitle": "ASA | 24/09/26 · Entrevista de ORICON"
+            },
+            "pt": {
+              "title": "Quero dizer a mim mesma: “Você se esforçou muito” e “Muito bem!”, enquanto saio feliz para fazer compras e me presentear.",
+              "subtitle": "ASA | 24/09/26 · Entrevista da ORICON"
+            }
+          }
+        },
+        {
+          "id": "q_529",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Don't overthink things. Even when you feel anxious, I hope you remember that there are always people by your side.",
+              "subtitle": "ASA | 11/01/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「不要想得太深，就算不安的时候，也希望你别忘了身边一直有人陪着你。」",
+              "subtitle": "- ASA 2026.11.01 WVS"
+            },
+            "zh-Hant": {
+              "title": "「不要想得太深，就算不安的時候，也希望你別忘了身邊一直有人陪著你。」",
+              "subtitle": "- ASA 2026.11.01 WVS"
+            },
+            "es": {
+              "title": "No le des tantas vueltas a las cosas. Incluso cuando sientas ansiedad, espero que no olvides que siempre hay alguien a tu lado.",
+              "subtitle": "ASA | 01/11/26 · Weverse"
+            },
+            "pt": {
+              "title": "Não pense demais. Mesmo quando estiver se sentindo inseguro, espero que não se esqueça de que sempre há alguém ao seu lado.",
+              "subtitle": "ASA | 01/11/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_532",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Success isn't measured by achieving a particular goal. It's the natural result of moving forward step by step and continually gaining experience.",
+              "subtitle": "ASA | 10/26/26 · AERA Interview"
+            },
+            "zh-Hans": {
+              "title": "「成功不是靠达成某个目标去衡量的，而是一步步往前走、不断积累经验后，自然而然到来的结果。」",
+              "subtitle": "- ASA 2026.10.26《AERA》采访"
+            },
+            "zh-Hant": {
+              "title": "「成功不是靠達成某個目標來衡量的，而是一步步向前邁進、不斷累積經驗後，自然而然到來的結果。」",
+              "subtitle": "- ASA 2026.10.26《AERA》採訪"
+            },
+            "es": {
+              "title": "El éxito no se mide por alcanzar una meta concreta, sino que llega de forma natural al avanzar paso a paso y acumular experiencias.",
+              "subtitle": "ASA | 26/10/26 · Entrevista de AERA"
+            },
+            "pt": {
+              "title": "O sucesso não é medido por alcançar uma meta específica. É o resultado natural de seguir em frente passo a passo e acumular experiências.",
+              "subtitle": "ASA | 26/10/26 · Entrevista da AERA"
             }
           }
         }
@@ -112,28 +503,184 @@
       "name": "AHYEON",
       "quotes": [
         {
+          "id": "q_519",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "As the year comes to an end, we no longer have to let anxiety rush us. Maybe that's why the word “December” feels especially comforting. May you be as happy and loved as can be, and make lots of fun memories with good people in this final month.",
+              "subtitle": "AHYEON | 12/01/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「走到了这一年的尾声，不必再被焦躁追赶，所以『12月』这个数字才显得格外亲切吧。 愿你尽情幸福、尽情被爱，剩下的一个月也在好人身边留下许多有趣的回忆。」",
+              "subtitle": "- AHYEON 2026.12.01 WVS"
+            },
+            "zh-Hant": {
+              "title": "「走到了這一年的尾聲，不必再被焦躁追趕，所以『12月』這個數字才顯得格外親切吧。 願你盡情幸福、盡情被愛，剩下的一個月也在好人身邊留下許多有趣的回憶。」",
+              "subtitle": "- AHYEON 2026.12.01 WVS"
+            },
+            "es": {
+              "title": "Al llegar al final del año, ya no tenemos que dejar que la ansiedad nos apresure. Quizá por eso la palabra «diciembre» se siente especialmente reconfortante. Que seas inmensamente feliz, recibas mucho amor y crees muchos recuerdos divertidos junto a buenas personas durante este último mes.",
+              "subtitle": "AHYEON | 01/12/26 · Weverse"
+            },
+            "pt": {
+              "title": "Ao chegarmos ao fim do ano, não precisamos mais deixar a ansiedade nos apressar. Talvez por isso a palavra “dezembro” pareça tão acolhedora. Que você seja muito feliz, receba muito amor e crie muitas lembranças divertidas ao lado de pessoas boas neste último mês.",
+              "subtitle": "AHYEON | 01/12/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_517",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "May your eyes see only beautiful things, your ears hear only gentle words, and your heart hold only pure intentions.",
+              "subtitle": "AHYEON | 02/03/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「愿你眼里只看见美好的事物，耳边只听见温柔的话语，心中只怀抱着澄澈的心意。」",
+              "subtitle": "- AHYEON 2026.02.03 WVS"
+            },
+            "zh-Hant": {
+              "title": "「願你眼裡只看見美好的事物，耳邊只聽見溫柔的話語，心中只懷抱著澄澈的心意。」",
+              "subtitle": "- AHYEON 2026.02.03 WVS"
+            },
+            "es": {
+              "title": "Que tus ojos solo vean cosas hermosas, tus oídos solo escuchen palabras dulces y tu corazón solo albergue sentimientos puros.",
+              "subtitle": "AHYEON | 03/02/26 · Weverse"
+            },
+            "pt": {
+              "title": "Que seus olhos vejam apenas coisas bonitas, seus ouvidos escutem apenas palavras gentis e seu coração guarde apenas sentimentos puros.",
+              "subtitle": "AHYEON | 03/02/26 · Weverse"
+            }
+          }
+        },
+        {
           "id": "q_503",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "If the word \"love\" didn't exist in this world, how would you express love?\nNow I can answer—I'd give you my whole world.",
+              "title": "If the word “love” didn't exist in the world, how would you express it? I can answer now — I'd give you my whole world.",
               "subtitle": "AHYEON | 2026 TIMA"
             },
             "zh-Hans": {
-              "title": "「如果世界上没有“爱”这个单词的话，你会怎么表达爱？\n我现在可以回答——把我的世界都给你。」",
+              "title": "「如果世界上没有“爱”这个单词的话，你会怎么表达爱？ 我现在可以回答——把我的世界都给你。」",
               "subtitle": "- AHYEON 2026 TIMA"
             },
             "zh-Hant": {
-              "title": "「如果世界上沒有『愛』這個單詞的話，你會怎麼表達愛？\n我現在可以回答——把我的世界都給你。」",
+              "title": "「如果世界上沒有『愛』這個單詞的話，你會怎麼表達愛？ 我現在可以回答——把我的世界都給你。」",
               "subtitle": "- AHYEON 2026 TIMA"
             },
             "es": {
-              "title": "Si la palabra «amor» no existiera en este mundo, ¿cómo expresarías el amor?\nAhora puedo responder: te daría mi mundo entero.",
+              "title": "Si la palabra «amor» no existiera en el mundo, ¿cómo expresarías el amor? Ahora puedo responder: te daría todo mi mundo.",
               "subtitle": "AHYEON | 2026 TIMA"
             },
             "pt": {
-              "title": "Se a palavra \"amor\" não existisse neste mundo, como você expressaria o amor?\nAgora eu posso responder: eu te daria o meu mundo inteiro.",
+              "title": "Se a palavra “amor” não existisse no mundo, como você expressaria o amor? Agora posso responder: eu te daria o meu mundo inteiro.",
               "subtitle": "AHYEON | 2026 TIMA"
+            }
+          }
+        },
+        {
+          "id": "q_516",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Loving someone with certainty may be the grandest kind of romance in the world.",
+              "subtitle": "AHYEON | 02/03/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「怀着笃定去喜欢一个人，大概是比世上任何事都更盛大的浪漫吧。」",
+              "subtitle": "- AHYEON 2026.02.03 WVS"
+            },
+            "zh-Hant": {
+              "title": "「懷著篤定去喜歡一個人，大概是比世上任何事都更盛大的浪漫吧。」",
+              "subtitle": "- AHYEON 2026.02.03 WVS"
+            },
+            "es": {
+              "title": "Amar a alguien con total certeza quizá sea el gesto romántico más grande del mundo.",
+              "subtitle": "AHYEON | 03/02/26 · Weverse"
+            },
+            "pt": {
+              "title": "Gostar de alguém com toda a certeza talvez seja o maior gesto de romantismo do mundo.",
+              "subtitle": "AHYEON | 03/02/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_518",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Your happiness is on my life's bucket list, so I hope you're happy all year long.",
+              "subtitle": "AHYEON | 05/06/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「因为我的人生清单就是你的幸福，所以这一整年都要幸福哦。」",
+              "subtitle": "- AHYEON 2026.05.06 WVS"
+            },
+            "zh-Hant": {
+              "title": "「因為我的人生清單就是你的幸福，所以這一整年都要幸福哦。」",
+              "subtitle": "- AHYEON 2026.05.06 WVS"
+            },
+            "es": {
+              "title": "Tu felicidad está en mi lista de deseos de vida, así que espero que seas feliz durante todo este año.",
+              "subtitle": "AHYEON | 06/05/26 · Weverse"
+            },
+            "pt": {
+              "title": "A sua felicidade está na minha lista de desejos para a vida, então espero que você seja feliz durante o ano inteiro.",
+              "subtitle": "AHYEON | 06/05/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_515",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Close your eyes and tell yourself: A week from now, I probably won't even remember how intense this feeling is right now — so just keep going. I'm here cheering you on, too. May today be better than yesterday!",
+              "subtitle": "AHYEON | 06/21/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「闭上眼睛告诉自己：一周后的我，大概连此刻这份情绪究竟有多强烈都记不清了——就这样迈过去吧。 在这里还有为你加油的我，愿你的今天比昨天更好！」",
+              "subtitle": "- AHYEON 2026.06.21 WVS"
+            },
+            "zh-Hant": {
+              "title": "「閉上眼睛告訴自己：一週後的我，大概連此刻這份情緒究竟有多強烈都記不清了——就這樣邁過去吧。 在這裡還有為你加油的我，願你的今天比昨天更好！」",
+              "subtitle": "- AHYEON 2026.06.21 WVS"
+            },
+            "es": {
+              "title": "Cierra los ojos y dite: Dentro de una semana, probablemente ni siquiera recordaré lo intenso que se siente esto ahora. Así que sigue adelante. Aquí estoy, animándote. ¡Que hoy sea mejor que ayer!",
+              "subtitle": "AHYEON | 21/06/26 · Weverse"
+            },
+            "pt": {
+              "title": "Feche os olhos e diga a si mesmo: Daqui a uma semana, provavelmente nem vou lembrar o quanto esse sentimento é intenso agora. Então, siga em frente. Eu também estou aqui torcendo por você. Que hoje seja melhor que ontem!",
+              "subtitle": "AHYEON | 21/06/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_514",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Have a beautiful day today, too. Let your eyes take in only beautiful sights 🫧",
+              "subtitle": "AHYEON | 01/30/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「今天也要度过美好的一天，眼里只装进美好的风景吧 🫧」",
+              "subtitle": "- AHYEON 2026.01.30 WVS"
+            },
+            "zh-Hant": {
+              "title": "「今天也要度過美好的一天，眼裡只裝進美好的風景吧 🫧」",
+              "subtitle": "- AHYEON 2026.01.30 WVS"
+            },
+            "es": {
+              "title": "Que hoy también tengas un día hermoso y que tus ojos solo contemplen paisajes bonitos 🫧",
+              "subtitle": "AHYEON | 30/01/26 · Weverse"
+            },
+            "pt": {
+              "title": "Tenha mais um dia lindo e deixe seus olhos contemplarem apenas belas paisagens 🫧",
+              "subtitle": "AHYEON | 30/01/26 · Weverse"
             }
           }
         }
@@ -151,28 +698,210 @@
       "name": "RORA",
       "quotes": [
         {
+          "id": "q_520",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "When you're tired, take a look at our photos, listen to one of our songs, or come talk to me.",
+              "subtitle": "RORA | 03/27/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「觉得累的时候就看一眼我们的照片，累的时候就听一首我们的歌，累的时候就来和我聊聊天吧。」",
+              "subtitle": "- RORA 2026.03.27 WVS"
+            },
+            "zh-Hant": {
+              "title": "「覺得累的時候就看一眼我們的照片，累的時候就聽一首我們的歌，累的時候就來和我聊聊天吧。」",
+              "subtitle": "- RORA 2026.03.27 WVS"
+            },
+            "es": {
+              "title": "Cuando estés cansado, mira nuestras fotos, escucha una de nuestras canciones o ven a charlar conmigo.",
+              "subtitle": "RORA | 27/03/26 · Weverse"
+            },
+            "pt": {
+              "title": "Quando bater o cansaço, olhe nossas fotos, escute uma das nossas músicas ou venha conversar comigo.",
+              "subtitle": "RORA | 27/03/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_521",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Don't let failure or setbacks tarnish the time you spent working hard or the dreams you pursued. Whatever you do, that time is precious, and you always gain more than you lose.",
+              "subtitle": "RORA | 10/26/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「没必要用失败或挫折去染污自己努力过的时光与梦想。 无论做什么，那段时光都无比珍贵，你得到的永远比失去的更多。」",
+              "subtitle": "- RORA 2026.10.26 WVS"
+            },
+            "zh-Hant": {
+              "title": "「沒必要用失敗或挫折去玷污自己努力過的時光與夢想。 無論做什麼，那段時光都無比珍貴，你得到的永遠比失去的更多。」",
+              "subtitle": "- RORA 2026.10.26 WVS"
+            },
+            "es": {
+              "title": "No dejes que los fracasos o los obstáculos manchen el tiempo que dedicaste a esforzarte ni tus sueños. Hagas lo que hagas, ese tiempo es muy valioso y siempre ganas mucho más de lo que pierdes.",
+              "subtitle": "RORA | 26/10/26 · Weverse"
+            },
+            "pt": {
+              "title": "Não deixe que os fracassos ou obstáculos manchem o tempo que você dedicou a se esforçar nem os seus sonhos. Seja o que for que você faça, esse tempo é precioso e você sempre ganha muito mais do que perde.",
+              "subtitle": "RORA | 26/10/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_522",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Whatever I do, I can do well, and I'm sure I've already done a great job. It may be confidence without any basis, but looking back, that blind confidence protected me in so many moments. You will shine brightly, too!",
+              "subtitle": "RORA | 10/26/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「无论做什么我都能做好、也一定已经做得很好了 虽然是毫无根据的自信，但回头看，正是这份盲目的自信在很多瞬间守护了我。 你一定会足够闪耀的！」",
+              "subtitle": "- RORA 2026.10.26 WVS"
+            },
+            "zh-Hant": {
+              "title": "「無論做什麼我都能做好、也一定已經做得很好了 雖然是毫無根據的自信，但回頭看，正是這份盲目的自信在很多瞬間守護了我。 你一定會足夠閃耀的！」",
+              "subtitle": "- RORA 2026.10.26 WVS"
+            },
+            "es": {
+              "title": "Haga lo que haga, puedo hacerlo bien y estoy segura de que ya lo he hecho muy bien. Puede que sea una confianza sin fundamento, pero al mirar atrás, esa confianza ciega me protegió en muchos momentos. ¡Tú también brillarás muchísimo!",
+              "subtitle": "RORA | 26/10/26 · Weverse"
+            },
+            "pt": {
+              "title": "Seja o que for que eu faça, sou capaz de fazer bem e tenho certeza de que já fiz um ótimo trabalho. Pode ser uma confiança sem fundamento, mas, olhando para trás, foi justamente essa confiança cega que me protegeu em tantos momentos. Você também vai brilhar muito!",
+              "subtitle": "RORA | 26/10/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_523",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "If you feel like crying, then cry. There's nothing shameful about it; cry until your heart feels at ease. Then go do something you love and give yourself some time to be gently comforted.",
+              "subtitle": "RORA | 10/20/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「想哭就哭吧，哭泣一点也不丢人，就哭到心里释怀为止； 然后再去做自己喜欢的事，给自己一段被温柔安慰的时光。」",
+              "subtitle": "- RORA 2026.10.20 WVS"
+            },
+            "zh-Hant": {
+              "title": "「想哭就哭吧，哭泣一點也不丟人，就哭到心裡釋懷為止； 然後再去做自己喜歡的事，給自己一段被溫柔安慰的時光。」",
+              "subtitle": "- RORA 2026.10.20 WVS"
+            },
+            "es": {
+              "title": "Si tienes ganas de llorar, llora. No hay nada de qué avergonzarse; llora hasta sentirte en paz. Después, haz algo que te guste y regálate un momento para recibir un poco de cariño y consuelo.",
+              "subtitle": "RORA | 20/10/26 · Weverse"
+            },
+            "pt": {
+              "title": "Se sentir vontade de chorar, chore. Não há motivo para ter vergonha; chore até sentir o coração mais leve. Depois, faça algo de que goste e dê a si mesmo um tempo para receber carinho e conforto.",
+              "subtitle": "RORA | 20/10/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_525",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "This exam failed to recognize how amazing you are. What's wrong with it? It's the exam's fault anyway, so don't be too sad. You did well ♡",
+              "subtitle": "RORA | 10/26/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「是这次考试没认出你有多优秀，它怎么这样呢？反正是考试的错，别太难过啦，辛苦了 ♡」",
+              "subtitle": "- RORA 2026.10.26 WVS"
+            },
+            "zh-Hant": {
+              "title": "「是這次考試沒認出你有多優秀，它怎麼這樣呢？反正是考試的錯，別太難過啦，辛苦了 ♡」",
+              "subtitle": "- RORA 2026.10.26 WVS"
+            },
+            "es": {
+              "title": "Este examen no supo reconocer lo increíble que eres. ¡Qué le pasa! De todos modos, la culpa es del examen, así que no te pongas triste. ¡Hiciste un gran esfuerzo! ♡",
+              "subtitle": "RORA | 26/10/26 · Weverse"
+            },
+            "pt": {
+              "title": "Essa prova não soube reconhecer o quanto você é incrível. O que há de errado com ela? A culpa é da prova, então não fique triste demais. Você se esforçou muito ♡",
+              "subtitle": "RORA | 26/10/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_526",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Miracles always happen ☺️",
+              "subtitle": "RORA |10/21/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「기적은 늘 일어나죠\n奇迹总是会发生的呀☺️」",
+              "subtitle": "- RORA 2026.10.21 WVS"
+            },
+            "zh-Hant": {
+              "title": "「기적은 늘 일어나죠\n奇蹟總是會發生的呀☺️」",
+              "subtitle": "- RORA 2026.10.21 WVS"
+            },
+            "es": {
+              "title": "Los milagros siempre suceden ☺️",
+              "subtitle": "RORA |21/10/26 · Weverse"
+            },
+            "pt": {
+              "title": "Milagres sempre acontecem ☺️",
+              "subtitle": "RORA |21/10/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_524",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "If you cherish every moment, it will become eternal in your heart.",
+              "subtitle": "RORA | 11/26/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「只要好好珍惜每一个瞬间，它在心里就会成为永恒。」",
+              "subtitle": "- RORA 2026.11.26 WVS"
+            },
+            "zh-Hant": {
+              "title": "「只要好好珍惜每一個瞬間，它在心裡就會成為永恆。」",
+              "subtitle": "- RORA 2026.11.26 WVS"
+            },
+            "es": {
+              "title": "Si atesoras cada momento, se volverá eterno en tu corazón.",
+              "subtitle": "RORA | 26/11/26 · Weverse"
+            },
+            "pt": {
+              "title": "Se você valorizar cada momento, ele se tornará eterno em seu coração.",
+              "subtitle": "RORA | 26/11/26 · Weverse"
+            }
+          }
+        },
+        {
           "id": "q_506",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "I love the crisp air, the feeling of looking forward to the next spring, and winter itself, because it's a season that makes you truly feel the year coming to an end.",
-              "subtitle": "RORA |09/09/26 · Weverse"
+              "title": "I love the crisp air and the feeling of looking forward to the next spring. I also love winter because it's a season that makes you truly feel the year coming to an end.",
+              "subtitle": "RORA | 09/09/26 · Weverse"
             },
             "zh-Hans": {
               "title": "「喜欢清冽的空气，喜欢期待着下一个春天的心情，也因为这是一个让人真切感受到一年即将落幕的季节，所以很喜欢冬天。」",
-              "subtitle": "- RORA |26.09.09 WVS"
+              "subtitle": "- RORA 26.09.09 WVS"
             },
             "zh-Hant": {
               "title": "「喜歡清冽的空氣，喜歡期待著下一個春天的心情，也因為這是一個讓人真切感受到一年即將落幕的季節，所以很喜歡冬天。」",
-              "subtitle": "- RORA |26.09.09 WVS"
+              "subtitle": "- RORA 26.09.09 WVS"
             },
             "es": {
-              "title": "Me gusta el aire fresco, la ilusión de esperar la próxima primavera y el invierno, porque es una estación que te hace sentir de verdad que el año está llegando a su fin.",
-              "subtitle": "RORA |09/09/26 · Weverse"
+              "title": "Me gusta el aire fresco y la ilusión de esperar la próxima primavera. También me gusta el invierno porque es una estación que te hace sentir de verdad que el año está llegando a su fin.",
+              "subtitle": "RORA | 09/09/26 · Weverse"
             },
             "pt": {
-              "title": "Gosto do ar frio e revigorante, da expectativa pela próxima primavera e do inverno, porque é uma estação que nos faz sentir de verdade que o ano está chegando ao fim.",
-              "subtitle": "RORA |09/09/26 · Weverse"
+              "title": "Gosto do ar frio e revigorante e da expectativa pela próxima primavera. Também gosto do inverno porque é uma estação que nos faz sentir de verdade que o ano está chegando ao fim.",
+              "subtitle": "RORA | 09/09/26 · Weverse"
             }
           }
         }
@@ -182,7 +911,86 @@
     {
       "id": "babymonster_chiquita",
       "name": "CHIQUITA",
-      "quotes": [],
+      "quotes": [
+        {
+          "id": "q_507",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Let it go! Life is meant to be enjoyed!",
+              "subtitle": "CHIQUITA | 03/12/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「ปล่อยไปชีวิตเราต้องจอยย\n算啦放下吧，人生嘛，就是要开心享受才对呀！」",
+              "subtitle": "- CHIQUITA 26.03.12 WVS"
+            },
+            "zh-Hant": {
+              "title": "「ปล่อยไปชีวิตเราต้องจอยย\n算啦放下吧，人生嘛，就是要開心享受才對呀！」",
+              "subtitle": "- CHIQUITA 26.03.12 WVS"
+            },
+            "es": {
+              "title": "¡Déjalo ir! ¡La vida está para disfrutarla!",
+              "subtitle": "CHIQUITA | 12/03/26 · Weverse"
+            },
+            "pt": {
+              "title": "Deixa pra lá! A vida é para aproveitar!",
+              "subtitle": "CHIQUITA | 12/03/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_508",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The words “less sugar” don't exist in my dictionary. Even if I order less sugar, I'm already 100% sweet!",
+              "subtitle": "CHIQUITA | 09/21/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「我的字典里没有『少糖』两个字，因为就算点少糖，我本身也是百分之百甜呀！」",
+              "subtitle": "- CHIQUITA 26.09.21 WVS"
+            },
+            "zh-Hant": {
+              "title": "「我的字典裡沒有少糖兩個字，因為就算點少糖，我本身也是百分之百甜呀！」",
+              "subtitle": "- CHIQUITA 26.09.21 WVS"
+            },
+            "es": {
+              "title": "Las palabras «menos azúcar» no existen en mi diccionario. ¡Aunque pida menos azúcar, yo ya soy 100 % dulce!",
+              "subtitle": "CHIQUITA | 21/09/26 · Weverse"
+            },
+            "pt": {
+              "title": "As palavras “menos açúcar” não existem no meu dicionário. Mesmo pedindo menos açúcar, eu já sou 100% doce!",
+              "subtitle": "CHIQUITA | 21/09/26 · Weverse"
+            }
+          }
+        },
+        {
+          "id": "q_509",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Have the happiest day today! Do everything you want to do. Love you 💕",
+              "subtitle": "CHIQUITA | 08/14/26 · Weverse"
+            },
+            "zh-Hans": {
+              "title": "「今天这一整天都要超级幸福地度过，想做的事全都去做吧！爱你 💕」",
+              "subtitle": "- CHIQUITA 26.08.14 WVS"
+            },
+            "zh-Hant": {
+              "title": "「今天這一整天都要超級幸福地度過，想做的事全都去做吧！愛你 💕」",
+              "subtitle": "- CHIQUITA 26.08.14 WVS"
+            },
+            "es": {
+              "title": "¡Que hoy tengas un día súper feliz! ¡Haz todo lo que quieras hacer! Te quiero 💕",
+              "subtitle": "CHIQUITA | 14/08/26 · Weverse"
+            },
+            "pt": {
+              "title": "Tenha um dia super feliz hoje! Faça tudo o que tiver vontade de fazer. Te amo 💕",
+              "subtitle": "CHIQUITA | 14/08/26 · Weverse"
+            }
+          }
+        }
+      ],
       "countdowns": []
     }
   ]
