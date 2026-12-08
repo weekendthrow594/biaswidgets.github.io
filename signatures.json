@@ -1584,7 +1584,7 @@
   {
     "path": "junk_sign_1",
     "simplified": "金闵俊",
-    "traditional": "金閔俊",
+    "traditional": "金旼俊",
     "en": "JUN.K",
     "group": "2PM"
   },
@@ -1853,5 +1853,173 @@
     "traditional": "賀峻霖",
     "en": "JUNLIN",
     "group": "TNT"
+  },
+  {
+    "path": "sungjin_sign_1",
+    "simplified": "朴晟镇",
+    "traditional": "朴晟鎮",
+    "en": "SUNGJIN",
+    "group": "DAY6"
+  },
+  {
+    "path": "youngk_sign_1",
+    "simplified": "姜永晛",
+    "traditional": "姜永晛",
+    "en": "YOUNG K",
+    "group": "DAY6"
+  },
+  {
+    "path": "wonpil_sign_1",
+    "simplified": "金元弼",
+    "traditional": "金元弼",
+    "en": "WONPIL",
+    "group": "DAY6"
+  },
+  {
+    "path": "dowoon_sign_1",
+    "simplified": "尹度云",
+    "traditional": "尹度雲",
+    "en": "DOWOON",
+    "group": "DAY6"
+  },
+  {
+    "path": "minji_sign_1",
+    "simplified": "金玟池",
+    "traditional": "金玟池",
+    "en": "MINJI",
+    "group": "NEWJEANS"
+  },
+  {
+    "path": "hanni_sign_1",
+    "simplified": "范玉欣",
+    "traditional": "范玉欣",
+    "en": "HANNI",
+    "group": "NEWJEANS"
+  },
+  {
+    "path": "danielle_sign_1",
+    "simplified": "牟智慧",
+    "traditional": "牟智慧",
+    "en": "DANIELLE",
+    "group": "NEWJEANS"
+  },
+  {
+    "path": "haerin_sign_1",
+    "simplified": "姜谐潾",
+    "traditional": "姜諧潾",
+    "en": "HAERIN",
+    "group": "NEWJEANS"
+  },
+  {
+    "path": "hyein_sign_1",
+    "simplified": "李惠仁",
+    "traditional": "李惠仁",
+    "en": "HYEIN",
+    "group": "NEWJEANS"
+  },
+  {
+    "path": "sowon_sign_1",
+    "simplified": "金韶情",
+    "traditional": "金韶情",
+    "en": "SOWON",
+    "group": "GFRIEND"
+  },
+  {
+    "path": "yerin_sign_1",
+    "simplified": "郑睿邻",
+    "traditional": "鄭睿鄰",
+    "en": "YERIN",
+    "group": "GFRIEND"
+  },
+  {
+    "path": "eunha_sign_1",
+    "simplified": "丁恩妃",
+    "traditional": "丁恩妃",
+    "en": "EUNHA",
+    "group": "GFRIEND"
+  },
+  {
+    "path": "yuju_sign_1",
+    "simplified": "崔裕娜",
+    "traditional": "崔裕娜",
+    "en": "YUJU",
+    "group": "GFRIEND"
+  },
+  {
+    "path": "sinb_sign_1",
+    "simplified": "黄恩妃",
+    "traditional": "黃恩妃",
+    "en": "SINB",
+    "group": "GFRIEND"
+  },
+  {
+    "path": "umji_sign_1",
+    "simplified": "金艺源",
+    "traditional": "金藝源",
+    "en": "UMJI",
+    "group": "GFRIEND"
+  },
+  {
+    "path": "woni_sign_1",
+    "simplified": "郑沅乁",
+    "traditional": "鄭沅乁",
+    "en": "WONI",
+    "group": "RESCENE"
+  },
+  {
+    "path": "liv_sign_1",
+    "simplified": "陈京訚",
+    "traditional": "陳京誾",
+    "en": "LIV",
+    "group": "RESCENE"
+  },
+  {
+    "path": "minami_sign_1",
+    "simplified": "伊藤南美",
+    "traditional": "伊藤南美",
+    "en": "MINAMI",
+    "group": "RESCENE"
+  },
+  {
+    "path": "may_sign_1",
+    "simplified": "李睿彬",
+    "traditional": "李睿彬",
+    "en": "MAY",
+    "group": "RESCENE"
+  },
+  {
+    "path": "zena_sign_1",
+    "simplified": "金柯咏",
+    "traditional": "金柯詠",
+    "en": "ZENA",
+    "group": "RESCENE"
+  },
+  {
+    "path": "dujun_sign_1",
+    "simplified": "尹斗俊",
+    "traditional": "尹斗俊",
+    "en": "DUJUN",
+    "group": "HIGHLIGHT"
+  },
+  {
+    "path": "yoseop_sign_1",
+    "simplified": "梁耀燮",
+    "traditional": "梁耀燮",
+    "en": "YOSEOP",
+    "group": "HIGHLIGHT"
+  },
+  {
+    "path": "gikwang_sign_1",
+    "simplified": "李起光",
+    "traditional": "李起光",
+    "en": "GIKWANG",
+    "group": "HIGHLIGHT"
+  },
+  {
+    "path": "dongwoon_sign_1",
+    "simplified": "孙东云",
+    "traditional": "孫東雲",
+    "en": "DONGWOON",
+    "group": "HIGHLIGHT"
   }
 ]
