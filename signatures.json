@@ -674,7 +674,7 @@
   {
     "path": "seungkwan_sign_1",
     "simplified": "夫胜宽",
-    "traditional": "夫勝寬",
+    "traditional": "夫勝寛",
     "en": "SEUNGKWAN",
     "group": "SEVENTEEN"
   },
@@ -1230,5 +1230,628 @@
     "traditional": "艾拉",
     "en": "ELLA",
     "group": "MEOVV"
+  },
+  {
+    "path": "hyunsuk_sign_1",
+    "simplified": "崔玹硕",
+    "traditional": "崔玹碩",
+    "en": "HYUNSUK",
+    "group": "TREASURE"
+  },
+  {
+    "path": "parkjihoon_sign_1",
+    "simplified": "朴志焄",
+    "traditional": "朴志焄",
+    "en": "JIHOON",
+    "group": "TREASURE"
+  },
+  {
+    "path": "yoshi_sign_1",
+    "simplified": "金本芳典",
+    "traditional": "金本芳典",
+    "en": "YOSHI",
+    "group": "TREASURE"
+  },
+  {
+    "path": "junkyu_sign_1",
+    "simplified": "金俊奎",
+    "traditional": "金俊奎",
+    "en": "JUNKYU",
+    "group": "TREASURE"
+  },
+  {
+    "path": "jaehyuk_sign_1",
+    "simplified": "尹材赫",
+    "traditional": "尹材赫",
+    "en": "JAEHYUK",
+    "group": "TREASURE"
+  },
+  {
+    "path": "asahi_sign_1",
+    "simplified": "滨田朝光",
+    "traditional": "濱田朝光",
+    "en": "ASAHI",
+    "group": "TREASURE"
+  },
+  {
+    "path": "doyoung_sign_1",
+    "simplified": "金道荣",
+    "traditional": "金道榮",
+    "en": "DOYOUNG",
+    "group": "TREASURE"
+  },
+  {
+    "path": "haruto_sign_1",
+    "simplified": "渡边温斗",
+    "traditional": "渡邊溫斗",
+    "en": "HARUTO",
+    "group": "TREASURE"
+  },
+  {
+    "path": "jeongwoo_sign_1",
+    "simplified": "朴炡禹",
+    "traditional": "朴炡禹",
+    "en": "JEONGWOO",
+    "group": "TREASURE"
+  },
+  {
+    "path": "junghwan_sign_1",
+    "simplified": "苏庭焕",
+    "traditional": "蘇庭煥",
+    "en": "JUNGHWAN",
+    "group": "TREASURE"
+  },
+  {
+    "path": "serim_sign_1",
+    "simplified": "朴世琳",
+    "traditional": "朴世琳",
+    "en": "SERIM",
+    "group": "CRAVITY"
+  },
+  {
+    "path": "allen_sign_1",
+    "simplified": "马莳权",
+    "traditional": "馬蒔權",
+    "en": "ALLEN",
+    "group": "CRAVITY"
+  },
+  {
+    "path": "jungmo_sign_1",
+    "simplified": "具廷谟",
+    "traditional": "具廷謨",
+    "en": "JUNGMO",
+    "group": "CRAVITY"
+  },
+  {
+    "path": "woobin_sign_1",
+    "simplified": "徐宇瑸",
+    "traditional": "徐宇璸",
+    "en": "WOOBIN",
+    "group": "CRAVITY"
+  },
+  {
+    "path": "wonjin_sign_1",
+    "simplified": "咸元进",
+    "traditional": "咸元進",
+    "en": "WONJIN",
+    "group": "CRAVITY"
+  },
+  {
+    "path": "minhee_sign_1",
+    "simplified": "姜珉熙",
+    "traditional": "姜珉熙",
+    "en": "MINHEE",
+    "group": "CRAVITY"
+  },
+  {
+    "path": "hyeongjun_sign_1",
+    "simplified": "宋刑准",
+    "traditional": "宋刑準",
+    "en": "HYEONGJUN",
+    "group": "CRAVITY"
+  },
+  {
+    "path": "taeyoung_sign_1",
+    "simplified": "金太荣",
+    "traditional": "金太榮",
+    "en": "TAEYOUNG",
+    "group": "CRAVITY"
+  },
+  {
+    "path": "seongmin_sign_1",
+    "simplified": "安性珉",
+    "traditional": "安性珉",
+    "en": "SEONGMIN",
+    "group": "CRAVITY"
+  },
+  {
+    "path": "iu_sign_1",
+    "simplified": "李知恩",
+    "traditional": "李知恩",
+    "en": "IU",
+    "group": "IU"
+  },
+  {
+    "path": "evan_sign_1",
+    "simplified": "李羲承",
+    "traditional": "李羲承",
+    "en": "EVAN",
+    "group": "EVAN"
+  },
+  {
+    "path": "taeyeon_sign_1",
+    "simplified": "金泰妍",
+    "traditional": "金太妍",
+    "en": "TAEYEON",
+    "group": "TAEYEON"
+  },
+  {
+    "path": "minwook_sign_1",
+    "simplified": "全珉稶",
+    "traditional": "全珉稶",
+    "en": "MINWOOK",
+    "group": "CLOSE YOUR EYES"
+  },
+  {
+    "path": "yeojun_sign_1",
+    "simplified": "张汝遵",
+    "traditional": "張汝遵",
+    "en": "YEOJUN",
+    "group": "CLOSE YOUR EYES"
+  },
+  {
+    "path": "sungmin_sign_1",
+    "simplified": "金成旼",
+    "traditional": "金成旼",
+    "en": "SUNGMIN",
+    "group": "CLOSE YOUR EYES"
+  },
+  {
+    "path": "seungho_sign_1",
+    "simplified": "宋承浩",
+    "traditional": "宋承浩",
+    "en": "SEUNGHO",
+    "group": "CLOSE YOUR EYES"
+  },
+  {
+    "path": "kenshin_sign_1",
+    "simplified": "樱田健真",
+    "traditional": "櫻田健真",
+    "en": "KENSHIN",
+    "group": "CLOSE YOUR EYES"
+  },
+  {
+    "path": "kyoungbae_sign_1",
+    "simplified": "徐竟培",
+    "traditional": "徐竟培",
+    "en": "KYOUNGBAE",
+    "group": "CLOSE YOUR EYES"
+  },
+  {
+    "path": "suho_sign_1",
+    "simplified": "金俊勉",
+    "traditional": "金俊勉",
+    "en": "SUHO",
+    "group": "EXO"
+  },
+  {
+    "path": "lay_sign_1",
+    "simplified": "张艺兴",
+    "traditional": "張藝興",
+    "en": "LAY",
+    "group": "EXO"
+  },
+  {
+    "path": "chanyeol_sign_1",
+    "simplified": "朴灿烈",
+    "traditional": "朴燦烈",
+    "en": "CHANYEOL",
+    "group": "EXO"
+  },
+  {
+    "path": "do_sign_1",
+    "simplified": "都敬秀",
+    "traditional": "都敬秀",
+    "en": "D.O.",
+    "group": "EXO"
+  },
+  {
+    "path": "kai_sign_1",
+    "simplified": "金钟仁",
+    "traditional": "金鍾仁",
+    "en": "KAI",
+    "group": "EXO"
+  },
+  {
+    "path": "sehun_sign_1",
+    "simplified": "吴世勋",
+    "traditional": "吳世勳",
+    "en": "SEHUN",
+    "group": "EXO"
+  },
+  {
+    "path": "xiumin_sign_1",
+    "simplified": "金珉锡",
+    "traditional": "金珉錫",
+    "en": "XIUMIN",
+    "group": "CBX"
+  },
+  {
+    "path": "baekhyun_sign_2",
+    "simplified": "边伯贤",
+    "traditional": "邊伯賢",
+    "en": "BAEKHYUN",
+    "group": "CBX"
+  },
+  {
+    "path": "baekhyun_sign_1",
+    "simplified": "边伯贤",
+    "traditional": "邊伯賢",
+    "en": "BAEKHYUN",
+    "group": "CBX"
+  },
+  {
+    "path": "chen_sign_1",
+    "simplified": "金钟大",
+    "traditional": "金鍾大",
+    "en": "CHEN",
+    "group": "CBX"
+  },
+  {
+    "path": "chorong_sign_1",
+    "simplified": "朴初珑",
+    "traditional": "朴初瓏",
+    "en": "CHORONG",
+    "group": "APINK"
+  },
+  {
+    "path": "bomi_sign_1",
+    "simplified": "尹普美",
+    "traditional": "尹普美",
+    "en": "BOMI",
+    "group": "APINK"
+  },
+  {
+    "path": "eunji_sign_1",
+    "simplified": "郑恩地",
+    "traditional": "鄭恩地",
+    "en": "EUNJI",
+    "group": "APINK"
+  },
+  {
+    "path": "namjoo_sign_1",
+    "simplified": "金南珠",
+    "traditional": "金南珠",
+    "en": "NAMJOO",
+    "group": "APINK"
+  },
+  {
+    "path": "hayoung_sign_1",
+    "simplified": "吴夏荣",
+    "traditional": "吳夏榮",
+    "en": "HAYOUNG",
+    "group": "APINK"
+  },
+  {
+    "path": "gdragon_sign_4",
+    "simplified": "权志龙",
+    "traditional": "權志龍",
+    "en": "G-DRAGON",
+    "group": "BIGBANG"
+  },
+  {
+    "path": "gdragon_sign_3",
+    "simplified": "权志龙",
+    "traditional": "權志龍",
+    "en": "G-DRAGON",
+    "group": "BIGBANG"
+  },
+  {
+    "path": "gdragon_sign_2",
+    "simplified": "权志龙",
+    "traditional": "權志龍",
+    "en": "G-DRAGON",
+    "group": "BIGBANG"
+  },
+  {
+    "path": "gdragon_sign_1",
+    "simplified": "权志龙",
+    "traditional": "權志龍",
+    "en": "G-DRAGON",
+    "group": "BIGBANG"
+  },
+  {
+    "path": "taeyang_sign_1",
+    "simplified": "东永裴",
+    "traditional": "東永裴",
+    "en": "TAEYANG",
+    "group": "BIGBANG"
+  },
+  {
+    "path": "daesung_sign_1",
+    "simplified": "姜大声",
+    "traditional": "姜大聲",
+    "en": "DAESUNG",
+    "group": "BIGBANG"
+  },
+  {
+    "path": "top_sign_1",
+    "simplified": "崔胜铉",
+    "traditional": "崔勝鉉",
+    "en": "T.O.P",
+    "group": "TOP"
+  },
+  {
+    "path": "junk_sign_1",
+    "simplified": "金闵俊",
+    "traditional": "金閔俊",
+    "en": "JUN.K",
+    "group": "2PM"
+  },
+  {
+    "path": "nichkhun_sign_1",
+    "simplified": "尼坤",
+    "traditional": "尼坤",
+    "en": "NICHKHUN",
+    "group": "2PM"
+  },
+  {
+    "path": "taecyeon_sign_1",
+    "simplified": "玉泽演",
+    "traditional": "玉澤演",
+    "en": "TAECYEON",
+    "group": "2PM"
+  },
+  {
+    "path": "jangwooyoung_sign_1",
+    "simplified": "张祐荣",
+    "traditional": "張祐榮",
+    "en": "WOOYOUNG",
+    "group": "2PM"
+  },
+  {
+    "path": "junho_sign_1",
+    "simplified": "李俊昊",
+    "traditional": "李俊昊",
+    "en": "JUNHO",
+    "group": "2PM"
+  },
+  {
+    "path": "chansung_sign_1",
+    "simplified": "黄灿盛",
+    "traditional": "黃燦盛",
+    "en": "CHANSUNG",
+    "group": "2PM"
+  },
+  {
+    "path": "liyu_sign_1",
+    "simplified": "崔立于",
+    "traditional": "崔立于",
+    "en": "LIYU",
+    "group": "FLARE U"
+  },
+  {
+    "path": "kangwoojin_sign_1",
+    "simplified": "姜玗进",
+    "traditional": "姜玗進",
+    "en": "WOOJIN",
+    "group": "FLARE U"
+  },
+  {
+    "path": "junsu_sign_1",
+    "simplified": "金俊秀",
+    "traditional": "金俊秀",
+    "en": "JUNSU",
+    "group": "JX"
+  },
+  {
+    "path": "jaejoong_sign_1",
+    "simplified": "金在中",
+    "traditional": "金在中",
+    "en": "JAEJOONG",
+    "group": "JX"
+  },
+  {
+    "path": "greghsu_sign_1",
+    "simplified": "许光汉",
+    "traditional": "許光漢",
+    "en": "GREG HSU",
+    "group": "許光漢"
+  },
+  {
+    "path": "solar_sign_1",
+    "simplified": "金容仙",
+    "traditional": "金容仙",
+    "en": "SOLAR",
+    "group": "MAMAMOO"
+  },
+  {
+    "path": "moonbyul_sign_1",
+    "simplified": "文星伊",
+    "traditional": "文星伊",
+    "en": "MOONBYUL",
+    "group": "MAMAMOO"
+  },
+  {
+    "path": "wheein_sign_1",
+    "simplified": "丁辉人",
+    "traditional": "丁輝人",
+    "en": "WHEEIN",
+    "group": "MAMAMOO"
+  },
+  {
+    "path": "hwasa_sign_1",
+    "simplified": "安惠真",
+    "traditional": "安惠真",
+    "en": "HWASA",
+    "group": "MAMAMOO"
+  },
+  {
+    "path": "mirror_alton_sign_1",
+    "simplified": "王智德",
+    "traditional": "王智德",
+    "en": "ALTON",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_ansonkong_sign_1",
+    "simplified": "江𤒹生",
+    "traditional": "江𤒹生",
+    "en": "ANSON KONG",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_ansonlo_sign_1",
+    "simplified": "卢瀚霆",
+    "traditional": "盧瀚霆",
+    "en": "ANSON LO",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_edan_sign_1",
+    "simplified": "吕爵安",
+    "traditional": "呂爵安",
+    "en": "EDAN",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_frankie_sign_1",
+    "simplified": "陈瑞辉",
+    "traditional": "陳瑞輝",
+    "en": "FRANKIE",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_ian_sign_1",
+    "simplified": "陈卓贤",
+    "traditional": "陳卓賢",
+    "en": "IAN",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_jer_sign_1",
+    "simplified": "柳应廷",
+    "traditional": "柳應廷",
+    "en": "JER",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_jeremy_sign_1",
+    "simplified": "李骏杰",
+    "traditional": "李駿傑",
+    "en": "JEREMY",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_keungto_sign_1",
+    "simplified": "姜涛",
+    "traditional": "姜濤",
+    "en": "KEUNG TO",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_lokman_sign_1",
+    "simplified": "杨乐文",
+    "traditional": "楊樂文",
+    "en": "LOKMAN",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_stanley_sign_1",
+    "simplified": "邱士缙",
+    "traditional": "邱士縉",
+    "en": "STANLEY",
+    "group": "MIRROR"
+  },
+  {
+    "path": "mirror_tiger_sign_1",
+    "simplified": "邱傲然",
+    "traditional": "邱傲然",
+    "en": "TIGER",
+    "group": "MIRROR"
+  },
+  {
+    "path": "yejun_sign_1",
+    "simplified": "南艺俊",
+    "traditional": "南藝俊",
+    "en": "YEJUN",
+    "group": "PLAVE"
+  },
+  {
+    "path": "noah_sign_1",
+    "simplified": "韩诺亚",
+    "traditional": "韓諾亞",
+    "en": "NOAH",
+    "group": "PLAVE"
+  },
+  {
+    "path": "bamby_sign_1",
+    "simplified": "蔡斑比",
+    "traditional": "蔡斑比",
+    "en": "BAMBY",
+    "group": "PLAVE"
+  },
+  {
+    "path": "eunho_sign_1",
+    "simplified": "都银虎",
+    "traditional": "都銀虎",
+    "en": "EUNHO",
+    "group": "PLAVE"
+  },
+  {
+    "path": "hamin_sign_1",
+    "simplified": "柳河玟",
+    "traditional": "柳河玟",
+    "en": "HAMIN",
+    "group": "PLAVE"
+  },
+  {
+    "path": "jiaqi_sign_1",
+    "simplified": "马嘉祺",
+    "traditional": "馬嘉祺",
+    "en": "JIAQI",
+    "group": "TNT"
+  },
+  {
+    "path": "chengxin_sign_1",
+    "simplified": "丁程鑫",
+    "traditional": "丁程鑫",
+    "en": "CHENGXIN",
+    "group": "TNT"
+  },
+  {
+    "path": "yaxuan_sign_1",
+    "simplified": "宋亚轩",
+    "traditional": "宋亞軒",
+    "en": "YAXUAN",
+    "group": "TNT"
+  },
+  {
+    "path": "yaowen_sign_1",
+    "simplified": "刘耀文",
+    "traditional": "劉耀文",
+    "en": "YAOWEN",
+    "group": "TNT"
+  },
+  {
+    "path": "zhenyuan_sign_1",
+    "simplified": "张真源",
+    "traditional": "張真源",
+    "en": "ZHENYUAN",
+    "group": "TNT"
+  },
+  {
+    "path": "haoxiang_sign_1",
+    "simplified": "严浩翔",
+    "traditional": "嚴浩翔",
+    "en": "HAOXIANG",
+    "group": "TNT"
+  },
+  {
+    "path": "junlin_sign_1",
+    "simplified": "贺峻霖",
+    "traditional": "賀峻霖",
+    "en": "JUNLIN",
+    "group": "TNT"
   }
 ]
