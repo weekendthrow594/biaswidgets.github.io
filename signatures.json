@@ -1884,36 +1884,36 @@
   },
   {
     "path": "minji_sign_1",
-    "simplified": "金玟池",
-    "traditional": "金玟池",
+    "simplified": "MINJI",
+    "traditional": "MINJI",
     "en": "MINJI",
     "group": "NEWJEANS"
   },
   {
     "path": "hanni_sign_1",
-    "simplified": "范玉欣",
-    "traditional": "范玉欣",
+    "simplified": "HANNI",
+    "traditional": "HANNI",
     "en": "HANNI",
     "group": "NEWJEANS"
   },
   {
     "path": "danielle_sign_1",
-    "simplified": "牟智慧",
-    "traditional": "牟智慧",
+    "simplified": "DANIELLE",
+    "traditional": "DANIELLE",
     "en": "DANIELLE",
     "group": "NEWJEANS"
   },
   {
     "path": "haerin_sign_1",
-    "simplified": "姜谐潾",
-    "traditional": "姜諧潾",
+    "simplified": "HAERIN",
+    "traditional": "HAERIN",
     "en": "HAERIN",
     "group": "NEWJEANS"
   },
   {
     "path": "hyein_sign_1",
-    "simplified": "李惠仁",
-    "traditional": "李惠仁",
+    "simplified": "HYEIN",
+    "traditional": "HYEIN",
     "en": "HYEIN",
     "group": "NEWJEANS"
   },
@@ -2021,5 +2021,229 @@
     "traditional": "孫東雲",
     "en": "DONGWOON",
     "group": "HIGHLIGHT"
+  },
+  {
+    "path": "seunghyub_sign_1",
+    "simplified": "李承协",
+    "traditional": "李承協",
+    "en": "SEUNGHYUB",
+    "group": "N.FLYING"
+  },
+  {
+    "path": "chahun_sign_1",
+    "simplified": "车勋",
+    "traditional": "車勳",
+    "en": "CHA HUN",
+    "group": "N.FLYING"
+  },
+  {
+    "path": "kimjaehyun_sign_1",
+    "simplified": "金宰铉",
+    "traditional": "金宰鉉",
+    "en": "JAEHYUN",
+    "group": "N.FLYING"
+  },
+  {
+    "path": "hweseung_sign_1",
+    "simplified": "柳会胜",
+    "traditional": "柳會勝",
+    "en": "HWESEUNG",
+    "group": "N.FLYING"
+  },
+  {
+    "path": "dongsung_sign_1",
+    "simplified": "徐东成",
+    "traditional": "徐東成",
+    "en": "DONGSUNG",
+    "group": "N.FLYING"
+  },
+  {
+    "path": "zeus_sign_1",
+    "simplified": "ZEUS",
+    "traditional": "ZEUS",
+    "en": "ZEUS",
+    "group": "T1"
+  },
+  {
+    "path": "oner_sign_1",
+    "simplified": "ONER",
+    "traditional": "ONER",
+    "en": "ONER",
+    "group": "T1"
+  },
+  {
+    "path": "faker_sign_1",
+    "simplified": "FAKER",
+    "traditional": "FAKER",
+    "en": "FAKER",
+    "group": "T1"
+  },
+  {
+    "path": "peyz_sign_1",
+    "simplified": "PEYZ",
+    "traditional": "PEYZ",
+    "en": "PEYZ",
+    "group": "T1"
+  },
+  {
+    "path": "keria_sign_1",
+    "simplified": "KERIA",
+    "traditional": "KERIA",
+    "en": "KERIA",
+    "group": "T1"
+  },
+  {
+    "path": "sabrina_sign_1",
+    "simplified": "胡恂舞",
+    "traditional": "胡恂舞",
+    "en": "SABRINA",
+    "group": "SABRINA"
+  },
+  {
+    "path": "iu_sign_2",
+    "simplified": "李知恩",
+    "traditional": "李知恩",
+    "en": "IU",
+    "group": "IU"
+  },
+  {
+    "path": "junghaein_sign_1",
+    "simplified": "丁海寅",
+    "traditional": "丁海寅",
+    "en": "JUNG HAEIN",
+    "group": "JUNG HAEIN"
+  },
+  {
+    "path": "hoshimachi_suisei_sign_1",
+    "simplified": "星街すいせい",
+    "traditional": "星街すいせい",
+    "en": "HOSHIMACHI",
+    "group": "HOSHIMACHI"
+  },
+  {
+    "path": "kiof_julie_sign_1",
+    "simplified": "朱莉",
+    "traditional": "朱莉",
+    "en": "JULIE",
+    "group": "KISS OF LIFE"
+  },
+  {
+    "path": "kiof_natty_sign_1",
+    "simplified": "NATTY",
+    "traditional": "NATTY",
+    "en": "NATTY",
+    "group": "KISS OF LIFE"
+  },
+  {
+    "path": "kiof_belle_sign_1",
+    "simplified": "BELLE",
+    "traditional": "BELLE",
+    "en": "BELLE",
+    "group": "KISS OF LIFE"
+  },
+  {
+    "path": "kiof_haneul_sign_1",
+    "simplified": "元天空",
+    "traditional": "元天空",
+    "en": "HANEUL",
+    "group": "KISS OF LIFE"
+  },
+  {
+    "path": "chodan_sign_1",
+    "simplified": "Chodan",
+    "traditional": "Chodan",
+    "en": "CHODAN",
+    "group": "QWER"
+  },
+  {
+    "path": "magenta_sign_1",
+    "simplified": "Magenta",
+    "traditional": "Magenta",
+    "en": "MAGENTA",
+    "group": "QWER"
+  },
+  {
+    "path": "hina_sign_1",
+    "simplified": "Hina",
+    "traditional": "Hina",
+    "en": "HINA",
+    "group": "QWER"
+  },
+  {
+    "path": "siyeon_sign_1",
+    "simplified": "李始燕",
+    "traditional": "李始燕",
+    "en": "SIYEON",
+    "group": "QWER"
+  },
+  {
+    "path": "junseo_sign_1",
+    "simplified": "金俊抒",
+    "traditional": "金俊抒",
+    "en": "JUNSEO",
+    "group": "ALPHA DRIVE ONE"
+  },
+  {
+    "path": "arno_sign_1",
+    "simplified": "张家豪",
+    "traditional": "張家豪",
+    "en": "ARNO",
+    "group": "ALPHA DRIVE ONE"
+  },
+  {
+    "path": "leo_sign_1",
+    "simplified": "李理悟",
+    "traditional": "李理悟",
+    "en": "LEO",
+    "group": "ALPHA DRIVE ONE"
+  },
+  {
+    "path": "geonwoo_sign_1",
+    "simplified": "金虔佑",
+    "traditional": "金虔佑",
+    "en": "GEONWOO",
+    "group": "ALPHA DRIVE ONE"
+  },
+  {
+    "path": "sangwon_sign_1",
+    "simplified": "李相沅",
+    "traditional": "李相沅",
+    "en": "SANGWON",
+    "group": "ALPHA DRIVE ONE"
+  },
+  {
+    "path": "xinlong_sign_1",
+    "simplified": "贺鑫隆",
+    "traditional": "賀鑫隆",
+    "en": "XINLONG",
+    "group": "ALPHA DRIVE ONE"
+  },
+  {
+    "path": "anxin_sign_1",
+    "simplified": "周安信",
+    "traditional": "周安信",
+    "en": "ANXIN",
+    "group": "ALPHA DRIVE ONE"
+  },
+  {
+    "path": "sanghyeon_sign_1",
+    "simplified": "郑相炫",
+    "traditional": "鄭相炫",
+    "en": "SANGHYEON",
+    "group": "ALPHA DRIVE ONE"
+  },
+  {
+    "path": "juniormark_junior_sign_1",
+    "simplified": "Junior",
+    "traditional": "Junior",
+    "en": "JUNIOR",
+    "group": "JUNIORMARK"
+  },
+  {
+    "path": "juniormark_mark_sign_1",
+    "simplified": "Mark",
+    "traditional": "Mark",
+    "en": "MARK",
+    "group": "JUNIORMARK"
   }
 ]
