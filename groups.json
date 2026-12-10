@@ -138,5 +138,10 @@
     "id": "and2ble",
     "name": "AND2BLE",
     "order": 28
+  },
+  {
+    "id": "tnt",
+    "name": "TNT",
+    "order": 29
   }
 ]
