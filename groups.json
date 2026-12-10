@@ -140,8 +140,13 @@
     "order": 28
   },
   {
+    "id": "taeyeon",
+    "name": "TAEYEON",
+    "order": 29
+  },
+  {
     "id": "tnt",
     "name": "TNT",
-    "order": 29
+    "order": 30
   }
 ]
