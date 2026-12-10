@@ -1,0 +1,195 @@
+{
+  "id": "taeyeon",
+  "name": "TAEYEON",
+  "members": [
+    {
+      "id": "taeyeon",
+      "name": "TAEYEON",
+      "quotes": [
+        {
+          "id": "q_604",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Every sunset is different, and so are the moon and sun.\nNo two days are alike, because each day we live is different.",
+              "subtitle": "TAEYEON"
+            },
+            "zh-Hans": {
+              "title": "「每天的晚霞都不一样，月亮和太阳也是。\n没有任何一天是完全相同的，因为我们每天都在度过不一样的人生。」",
+              "subtitle": "- 金太妍"
+            },
+            "zh-Hant": {
+              "title": "「每天的晚霞都不一樣，月亮和太陽也是。\n沒有任何一天是完全相同的，因為我們每天都在度過不一樣的人生。」",
+              "subtitle": "- 金太妍"
+            },
+            "es": {
+              "title": "Cada atardecer es distinto, al igual que la luna y el sol.\nNo hay dos días iguales, porque cada día vivimos algo diferente.",
+              "subtitle": "TAEYEON"
+            },
+            "pt": {
+              "title": "Cada pôr do sol é diferente, assim como a lua e o sol.\nNão há dois dias iguais, pois vivemos algo diferente a cada dia.",
+              "subtitle": "TAEYEON"
+            }
+          }
+        },
+        {
+          "id": "q_606",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "A dream changes your attitude.\nWith a vision, you won't hesitate; with a clear goal, you won't lose your way.\nYou can do it too, right now.",
+              "subtitle": "TAEYEON"
+            },
+            "zh-Hans": {
+              "title": "「有了梦想，态度就会改变；\n心怀愿景，就不会犹豫；目标明确，就不会迷失方向。\n现在的你也能做到。」",
+              "subtitle": "- 金太妍"
+            },
+            "zh-Hant": {
+              "title": "「有了夢想，態度就會改變；\n心懷願景，就不會猶豫；目標明確，就不會迷失方向。\n現在的你也能做到。」",
+              "subtitle": "- 金太妍"
+            },
+            "es": {
+              "title": "Un sueño cambia tu actitud.\nCon una visión, no dudarás; con una meta clara, no perderás el rumbo.\nTú también puedes hacerlo ahora mismo.",
+              "subtitle": "TAEYEON"
+            },
+            "pt": {
+              "title": "Um sonho muda sua atitude.\nCom uma visão, você não hesita; com um objetivo claro, não perde o rumo.\nVocê também consegue, agora mesmo.",
+              "subtitle": "TAEYEON"
+            }
+          }
+        },
+        {
+          "id": "q_608",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Thirty is just the appetizer 😳\nThere's still so much left to taste.\nIt's too early to feel sad.",
+              "subtitle": "TAEYEON"
+            },
+            "zh-Hans": {
+              "title": "「三十岁不过是道开胃菜而已呀 😳\n还有好多东西等着你去品尝呢，\n可不能这么早就开始难过哦。」",
+              "subtitle": "- 金太妍"
+            },
+            "zh-Hant": {
+              "title": "「三十歲不過是道開胃菜而已呀 😳\n還有好多東西等著你去品嚐呢，\n可不能這麼早就開始難過喔。」",
+              "subtitle": "- 金太妍"
+            },
+            "es": {
+              "title": "Los treinta son solo el aperitivo 😳\nAún queda mucho por saborear.\nEs demasiado pronto para ponerse triste.",
+              "subtitle": "TAEYEON"
+            },
+            "pt": {
+              "title": "Os trinta são só a entrada 😳\nAinda há tanto para saborear.\nÉ cedo demais para ficar triste.",
+              "subtitle": "TAEYEON"
+            }
+          }
+        },
+        {
+          "id": "q_603",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I don't expect too much from others.\nInstead, I have high expectations for myself.",
+              "subtitle": "TAEYEON"
+            },
+            "zh-Hans": {
+              "title": "「我不会对别人抱有太大的期待，\n而是对自己抱有很大的期待。」",
+              "subtitle": "- 金太妍"
+            },
+            "zh-Hant": {
+              "title": "「我不會對別人抱有太大的期待，\n而是對自己抱有很大的期待。」",
+              "subtitle": "- 金太妍"
+            },
+            "es": {
+              "title": "No espero demasiado de los demás.\nEn cambio, espero mucho de mí misma.",
+              "subtitle": "TAEYEON"
+            },
+            "pt": {
+              "title": "Não espero muito dos outros.\nEm vez disso, espero muito de mim mesma.",
+              "subtitle": "TAEYEON"
+            }
+          }
+        },
+        {
+          "id": "q_609",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "You can do it!\nIt may take countless tries, or you might get lucky on your first try.\nEither way, you'll find your direction and new opportunities.\nKeep going.",
+              "subtitle": "TAEYEON"
+            },
+            "zh-Hans": {
+              "title": "「你一定能做得很好！\n也许需要尝试无数次，也可能一次就遇上好运。\n无论如何，总会找到方向，也会迎来机会。\n加油哦。」",
+              "subtitle": "- 金太妍"
+            },
+            "zh-Hant": {
+              "title": "「你一定能做得很好！\n也許需要嘗試無數次，也可能一次就遇上好運。\n無論如何，總會找到方向，也會迎來機會。\n加油喔。」",
+              "subtitle": "- 金太妍"
+            },
+            "es": {
+              "title": "¡Tú puedes!\nQuizá necesites muchos intentos o tengas suerte a la primera.\nDe cualquier modo, encontrarás tu rumbo y nuevas oportunidades.\nÁnimo.",
+              "subtitle": "TAEYEON"
+            },
+            "pt": {
+              "title": "Você consegue!\nTalvez precise tentar inúmeras vezes ou tenha sorte logo de primeira.\nDe qualquer forma, encontrará seu rumo e novas oportunidades.\nForça.",
+              "subtitle": "TAEYEON"
+            }
+          }
+        },
+        {
+          "id": "q_607",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Remember to make time to rest.\nAnd plan ahead from now on.\n...A reminder to myself, too.",
+              "subtitle": "TAEYEON"
+            },
+            "zh-Hans": {
+              "title": "「要记得抽空休息哦，\n还有，以后要提前做好计划。\n……这也是对我自己说的话。」",
+              "subtitle": "- 金太妍"
+            },
+            "zh-Hant": {
+              "title": "「要記得抽空休息喔，\n還有，以後要提前做好計畫。\n……這也是對我自己說的話。」",
+              "subtitle": "- 金太妍"
+            },
+            "es": {
+              "title": "Recuerda sacar tiempo para descansar.\nY de ahora en adelante, planifica con antelación.\n...También me lo digo a mí misma.",
+              "subtitle": "TAEYEON"
+            },
+            "pt": {
+              "title": "Lembre-se de reservar um tempo para descansar.\nE, daqui em diante, planeje com antecedência.\n...Um lembrete para mim mesma também.",
+              "subtitle": "TAEYEON"
+            }
+          }
+        },
+        {
+          "id": "q_605",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Whatever it may be,\nwhile we can still love and be loved,\nlet's cherish it.",
+              "subtitle": "TAEYEON"
+            },
+            "zh-Hans": {
+              "title": "「无论是什么，\n趁着还能去爱、还能被爱的时候，\n好好珍惜吧。」",
+              "subtitle": "- 金太妍"
+            },
+            "zh-Hant": {
+              "title": "「無論是什麼，\n趁著還能去愛、還能被愛的時候，\n好好珍惜吧。」",
+              "subtitle": "- 金太妍"
+            },
+            "es": {
+              "title": "Sea lo que sea,\nmientras podamos amar y recibir amor,\nvalorémoslo.",
+              "subtitle": "TAEYEON"
+            },
+            "pt": {
+              "title": "Seja o que for,\nenquanto pudermos amar e receber amor,\nvamos valorizar isso.",
+              "subtitle": "TAEYEON"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    }
+  ]
+}
