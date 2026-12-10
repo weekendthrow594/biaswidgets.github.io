@@ -1,0 +1,1875 @@
+{
+  "id": "tnt",
+  "name": "TNT",
+  "members": [
+    {
+      "id": "TNT_JIAQI",
+      "name": "马嘉祺",
+      "quotes": [
+        {
+          "id": "q_542",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Because we've met, we'll meet again someday.",
+              "subtitle": "MA JIAQI"
+            },
+            "zh-Hans": {
+              "title": "「因为相遇了，所以终会重逢。」",
+              "subtitle": "- 马嘉祺"
+            },
+            "zh-Hant": {
+              "title": "「因為相遇了，所以終會重逢。」",
+              "subtitle": "- 馬嘉祺"
+            },
+            "es": {
+              "title": "Porque nos encontramos, algún día volveremos a vernos.",
+              "subtitle": "MA JIAQI"
+            },
+            "pt": {
+              "title": "Porque nos encontramos, um dia nos reencontraremos.",
+              "subtitle": "MA JIAQI"
+            }
+          }
+        },
+        {
+          "id": "q_536",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Pursuing your dreams is like chasing the light.",
+              "subtitle": "MA JIAQI"
+            },
+            "zh-Hans": {
+              "title": "「人朝着理想奋斗的过程，就很像追光者。」",
+              "subtitle": "- 马嘉祺"
+            },
+            "zh-Hant": {
+              "title": "「人朝著理想奮鬥的過程，就很像追光者。」",
+              "subtitle": "- 馬嘉祺"
+            },
+            "es": {
+              "title": "Luchar por tus sueños es como perseguir la luz.",
+              "subtitle": "MA JIAQI"
+            },
+            "pt": {
+              "title": "Lutar pelos seus sonhos é como perseguir a luz.",
+              "subtitle": "MA JIAQI"
+            }
+          }
+        },
+        {
+          "id": "q_533",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Dreams never run away. We're the ones who do.",
+              "subtitle": "MA JIAQI"
+            },
+            "zh-Hans": {
+              "title": "「梦想不会逃跑，会逃跑的永远都是自己。」",
+              "subtitle": "- 马嘉祺"
+            },
+            "zh-Hant": {
+              "title": "「夢想不會逃跑，會逃跑的永遠都是自己。」",
+              "subtitle": "- 馬嘉祺"
+            },
+            "es": {
+              "title": "Los sueños nunca huyen, somos nosotros quienes lo hacemos.",
+              "subtitle": "MA JIAQI"
+            },
+            "pt": {
+              "title": "Os sonhos nunca fogem. Somos nós que fugimos.",
+              "subtitle": "MA JIAQI"
+            }
+          }
+        },
+        {
+          "id": "q_540",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Having something to work toward is a kind of happiness.",
+              "subtitle": "MA JIAQI"
+            },
+            "zh-Hans": {
+              "title": "「有奋斗目标的人，其实都很幸福。」",
+              "subtitle": "- 马嘉祺"
+            },
+            "zh-Hant": {
+              "title": "「有奮鬥目標的人，其實都很幸福。」",
+              "subtitle": "- 馬嘉祺"
+            },
+            "es": {
+              "title": "Tener una meta por la que luchar es una forma de felicidad.",
+              "subtitle": "MA JIAQI"
+            },
+            "pt": {
+              "title": "Ter um objetivo pelo qual lutar é uma forma de felicidade.",
+              "subtitle": "MA JIAQI"
+            }
+          }
+        },
+        {
+          "id": "q_534",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Effort alone isn't enough. You need dedication.",
+              "subtitle": "MA JIAQI"
+            },
+            "zh-Hans": {
+              "title": "「光努力没用，要刻苦。」",
+              "subtitle": "- 马嘉祺"
+            },
+            "zh-Hant": {
+              "title": "「光努力沒用，要刻苦。」",
+              "subtitle": "- 馬嘉祺"
+            },
+            "es": {
+              "title": "Esforzarse no basta, hace falta dedicación.",
+              "subtitle": "MA JIAQI"
+            },
+            "pt": {
+              "title": "Esforçar-se não basta, é preciso dedicação.",
+              "subtitle": "MA JIAQI"
+            }
+          }
+        },
+        {
+          "id": "q_541",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Only those who work hard enough deserve good luck and happiness.",
+              "subtitle": "MA JIAQI"
+            },
+            "zh-Hans": {
+              "title": "「只有足够努力的人，才配得上好运与幸福。」",
+              "subtitle": "- 马嘉祺"
+            },
+            "zh-Hant": {
+              "title": "「只有足夠努力的人，才配得上好運與幸福。」",
+              "subtitle": "- 馬嘉祺"
+            },
+            "es": {
+              "title": "Solo quienes se esfuerzan lo suficiente merecen suerte y felicidad.",
+              "subtitle": "MA JIAQI"
+            },
+            "pt": {
+              "title": "Só quem se esforça o suficiente merece sorte e felicidade.",
+              "subtitle": "MA JIAQI"
+            }
+          }
+        },
+        {
+          "id": "q_539",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Focus on the present and take responsibility for the one life you have.",
+              "subtitle": "MA JIAQI"
+            },
+            "zh-Hans": {
+              "title": "「专注当下，为自己仅有的一生负责。」",
+              "subtitle": "- 马嘉祺"
+            },
+            "zh-Hant": {
+              "title": "「專注當下，為自己僅有的一生負責。」",
+              "subtitle": "- 馬嘉祺"
+            },
+            "es": {
+              "title": "Céntrate en el presente y hazte responsable de tu única vida.",
+              "subtitle": "MA JIAQI"
+            },
+            "pt": {
+              "title": "Foque no presente e assuma a responsabilidade pela única vida que você tem.",
+              "subtitle": "MA JIAQI"
+            }
+          }
+        },
+        {
+          "id": "q_537",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Live in the moment. If you're happy now, the future will be bright too.",
+              "subtitle": "MA JIAQI"
+            },
+            "zh-Hans": {
+              "title": "「活在当下，现在活得开心，以后肯定也不会差。」",
+              "subtitle": "- 马嘉祺"
+            },
+            "zh-Hant": {
+              "title": "「活在當下，現在活得開心，以後肯定也不會差。」",
+              "subtitle": "- 馬嘉祺"
+            },
+            "es": {
+              "title": "Vive el presente. Si eres feliz ahora, el futuro también irá bien.",
+              "subtitle": "MA JIAQI"
+            },
+            "pt": {
+              "title": "Viva o presente. Se você é feliz agora, o futuro também será bom.",
+              "subtitle": "MA JIAQI"
+            }
+          }
+        },
+        {
+          "id": "q_538",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Do your best to avoid future regrets.",
+              "subtitle": "MA JIAQI"
+            },
+            "zh-Hans": {
+              "title": "「尽量消灭未来可能出现的遗憾。」",
+              "subtitle": "- 马嘉祺"
+            },
+            "zh-Hant": {
+              "title": "「盡量消滅未來可能出現的遺憾。」",
+              "subtitle": "- 馬嘉祺"
+            },
+            "es": {
+              "title": "Haz lo posible por evitar futuros arrepentimientos.",
+              "subtitle": "MA JIAQI"
+            },
+            "pt": {
+              "title": "Faça o possível para evitar arrependimentos futuros.",
+              "subtitle": "MA JIAQI"
+            }
+          }
+        },
+        {
+          "id": "q_535",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "May our future always hold a spark of light.",
+              "subtitle": "MA JIAQI"
+            },
+            "zh-Hans": {
+              "title": "「希望我们的未来，总有星火。」",
+              "subtitle": "- 马嘉祺"
+            },
+            "zh-Hant": {
+              "title": "「希望我們的未來，總有星火。」",
+              "subtitle": "- 馬嘉祺"
+            },
+            "es": {
+              "title": "Que nuestro futuro siempre tenga una chispa de luz.",
+              "subtitle": "MA JIAQI"
+            },
+            "pt": {
+              "title": "Que nosso futuro sempre tenha uma centelha de luz.",
+              "subtitle": "MA JIAQI"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "TNT_CHENGXIN",
+      "name": "丁程鑫",
+      "quotes": [
+        {
+          "id": "q_548",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Leave uncertainty to time and take charge of what you know for sure.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "zh-Hans": {
+              "title": "「把不确定交给时间，把确定交给自己。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "zh-Hant": {
+              "title": "「把不確定交給時間，把確定交給自己。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "es": {
+              "title": "Deja lo incierto al tiempo y toma las riendas de lo que tienes claro.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "pt": {
+              "title": "Deixe as incertezas com o tempo e assuma o controle das suas certezas.",
+              "subtitle": "DING CHENGXIN"
+            }
+          }
+        },
+        {
+          "id": "q_547",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Life goes by quickly. May we share its glory together.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "zh-Hans": {
+              "title": "「人生匆匆，愿我们共享光荣。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "zh-Hant": {
+              "title": "「人生匆匆，願我們共享光榮。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "es": {
+              "title": "La vida pasa deprisa. Que compartamos la gloria.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "pt": {
+              "title": "A vida passa depressa. Que possamos compartilhar a glória.",
+              "subtitle": "DING CHENGXIN"
+            }
+          }
+        },
+        {
+          "id": "q_549",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "If you want others to like you, learn to love yourself first.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "zh-Hans": {
+              "title": "「想被别人喜欢，首先要好好喜欢自己。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "zh-Hant": {
+              "title": "「想被別人喜歡，首先要好好喜歡自己。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "es": {
+              "title": "Si quieres agradar a los demás, aprende primero a quererte.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "pt": {
+              "title": "Se quer que os outros gostem de você, aprenda a se amar primeiro.",
+              "subtitle": "DING CHENGXIN"
+            }
+          }
+        },
+        {
+          "id": "q_544",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Don't let the outcome dim the light in your heart.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "zh-Hans": {
+              "title": "「不要被结果操控原本灿烂的心。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "zh-Hant": {
+              "title": "「不要被結果操控原本燦爛的心。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "es": {
+              "title": "No dejes que los resultados apaguen la luz de tu corazón.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "pt": {
+              "title": "Não deixe que os resultados apaguem a luz do seu coração.",
+              "subtitle": "DING CHENGXIN"
+            }
+          }
+        },
+        {
+          "id": "q_551",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "What you missed wasn't necessarily the best. Better things lie ahead.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "zh-Hans": {
+              "title": "「错过的不一定是最好的，更好的都在后头。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "zh-Hant": {
+              "title": "「錯過的不一定是最好的，更好的都在後頭。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "es": {
+              "title": "Lo que perdiste no era necesariamente lo mejor. Vendrán cosas mejores.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "pt": {
+              "title": "O que você perdeu não era necessariamente o melhor. Coisas melhores estão por vir.",
+              "subtitle": "DING CHENGXIN"
+            }
+          }
+        },
+        {
+          "id": "q_550",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The past can't be changed, and the future can't be predicted.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "zh-Hans": {
+              "title": "「过去无法更改，未来无法预判。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "zh-Hant": {
+              "title": "「過去無法更改，未來無法預判。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "es": {
+              "title": "El pasado no se puede cambiar ni el futuro predecir.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "pt": {
+              "title": "O passado não pode ser mudado, nem o futuro previsto.",
+              "subtitle": "DING CHENGXIN"
+            }
+          }
+        },
+        {
+          "id": "q_546",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Alone, you can go fast. Together, you can go further.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "zh-Hans": {
+              "title": "「一个人可以走得很快，但一群人才能走得更远。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "zh-Hant": {
+              "title": "「一個人可以走得很快，但一群人才能走得更遠。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "es": {
+              "title": "Puedes avanzar rápido a solas, pero en compañía llegarás más lejos.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "pt": {
+              "title": "Sozinho, você pode ir rápido. Juntos, podemos ir mais longe.",
+              "subtitle": "DING CHENGXIN"
+            }
+          }
+        },
+        {
+          "id": "q_545",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "My life, my rules.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "zh-Hans": {
+              "title": "「我的人生，我自己说了算。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "zh-Hant": {
+              "title": "「我的人生，我自己說了算。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "es": {
+              "title": "Mi vida, mis reglas.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "pt": {
+              "title": "Minha vida, minhas regras.",
+              "subtitle": "DING CHENGXIN"
+            }
+          }
+        },
+        {
+          "id": "q_543",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I hate regret more than failure.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "zh-Hans": {
+              "title": "「比起失败，我更讨厌后悔。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "zh-Hant": {
+              "title": "「比起失敗，我更討厭後悔。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "es": {
+              "title": "Odio más arrepentirme que fracasar.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "pt": {
+              "title": "Odeio mais me arrepender do que fracassar.",
+              "subtitle": "DING CHENGXIN"
+            }
+          }
+        },
+        {
+          "id": "q_552",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "A new me, with dreams that never grow old.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "zh-Hans": {
+              "title": "「新的我，梦想永远不会变旧。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "zh-Hant": {
+              "title": "「新的我，夢想永遠不會變舊。」",
+              "subtitle": "- 丁程鑫"
+            },
+            "es": {
+              "title": "Una nueva versión de mí, con sueños que nunca envejecen.",
+              "subtitle": "DING CHENGXIN"
+            },
+            "pt": {
+              "title": "Uma nova versão de mim, com sonhos que nunca envelhecem.",
+              "subtitle": "DING CHENGXIN"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "TNT_YAXUAN",
+      "name": "宋亚轩",
+      "quotes": [
+        {
+          "id": "q_553",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The sun isn't the only one that can shine. You can too.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "zh-Hans": {
+              "title": "「发光从来不是太阳的专属权利，你也可以。」",
+              "subtitle": "- 宋亚轩"
+            },
+            "zh-Hant": {
+              "title": "「發光從來不是太陽的專屬權利，你也可以。」",
+              "subtitle": "- 宋亞軒"
+            },
+            "es": {
+              "title": "El sol no es el único que puede brillar. Tú también puedes.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "pt": {
+              "title": "O sol não é o único que pode brilhar. Você também pode.",
+              "subtitle": "SONG YAXUAN"
+            }
+          }
+        },
+        {
+          "id": "q_558",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Being tired isn't scary. Letting expectations down is.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "zh-Hans": {
+              "title": "「累不可怕，可怕的是辜负期待。」",
+              "subtitle": "- 宋亚轩"
+            },
+            "zh-Hant": {
+              "title": "「累不可怕，可怕的是辜負期待。」",
+              "subtitle": "- 宋亞軒"
+            },
+            "es": {
+              "title": "El cansancio no da miedo. Lo que da miedo es decepcionar.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "pt": {
+              "title": "O cansaço não assusta. O que assusta é decepcionar.",
+              "subtitle": "SONG YAXUAN"
+            }
+          }
+        },
+        {
+          "id": "q_554",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Why give up so easily on something you love?",
+              "subtitle": "SONG YAXUAN"
+            },
+            "zh-Hans": {
+              "title": "「自己喜欢的东西，为什么要轻易放弃。」",
+              "subtitle": "- 宋亚轩"
+            },
+            "zh-Hant": {
+              "title": "「自己喜歡的東西，為什麼要輕易放棄。」",
+              "subtitle": "- 宋亞軒"
+            },
+            "es": {
+              "title": "¿Por qué renunciar tan fácilmente a lo que amas?",
+              "subtitle": "SONG YAXUAN"
+            },
+            "pt": {
+              "title": "Por que desistir tão facilmente daquilo que você ama?",
+              "subtitle": "SONG YAXUAN"
+            }
+          }
+        },
+        {
+          "id": "q_557",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The sky is blue, the stars are bright. Always stay true to yourself.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "zh-Hans": {
+              "title": "「天空很蓝，星光很亮，永远做最真实的自己。」",
+              "subtitle": "- 宋亚轩"
+            },
+            "zh-Hant": {
+              "title": "「天空很藍，星光很亮，永遠做最真實的自己。」",
+              "subtitle": "- 宋亞軒"
+            },
+            "es": {
+              "title": "El cielo es azul, las estrellas brillan. Sé siempre fiel a ti.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "pt": {
+              "title": "O céu é azul, as estrelas brilham. Seja sempre fiel a quem você é.",
+              "subtitle": "SONG YAXUAN"
+            }
+          }
+        },
+        {
+          "id": "q_559",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Growing up means finding the courage to express yourself.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "zh-Hans": {
+              "title": "「成长就是勇敢表达自己的过程。」",
+              "subtitle": "- 宋亚轩"
+            },
+            "zh-Hant": {
+              "title": "「成長就是勇敢表達自己的過程。」",
+              "subtitle": "- 宋亞軒"
+            },
+            "es": {
+              "title": "Crecer significa encontrar el valor para expresarte.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "pt": {
+              "title": "Crescer é encontrar coragem para se expressar.",
+              "subtitle": "SONG YAXUAN"
+            }
+          }
+        },
+        {
+          "id": "q_555",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I love sunsets. All my worries fade as the sun goes down.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "zh-Hans": {
+              "title": "「喜欢日落，所有烦恼都会随着日落消散。」",
+              "subtitle": "- 宋亚轩"
+            },
+            "zh-Hant": {
+              "title": "「喜歡日落，所有煩惱都會隨著日落消散。」",
+              "subtitle": "- 宋亞軒"
+            },
+            "es": {
+              "title": "Me encantan los atardeceres. Todas mis preocupaciones se desvanecen con ellos.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "pt": {
+              "title": "Amo o pôr do sol. Todas as minhas preocupações desaparecem com ele.",
+              "subtitle": "SONG YAXUAN"
+            }
+          }
+        },
+        {
+          "id": "q_561",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Take your time. All good things will come when they're meant to.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "zh-Hans": {
+              "title": "「慢慢来，所有美好都会如期而至。」",
+              "subtitle": "- 宋亚轩"
+            },
+            "zh-Hant": {
+              "title": "「慢慢來，所有美好都會如期而至。」",
+              "subtitle": "- 宋亞軒"
+            },
+            "es": {
+              "title": "Ve con calma. Todo lo bueno llegará a su debido tiempo.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "pt": {
+              "title": "Vá com calma. Tudo de bom chegará no momento certo.",
+              "subtitle": "SONG YAXUAN"
+            }
+          }
+        },
+        {
+          "id": "q_562",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Work quietly, shine silently.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "zh-Hans": {
+              "title": "「安静努力，悄悄发光。」",
+              "subtitle": "- 宋亚轩"
+            },
+            "zh-Hant": {
+              "title": "「安靜努力，悄悄發光。」",
+              "subtitle": "- 宋亞軒"
+            },
+            "es": {
+              "title": "Esfuérzate en silencio, brilla discretamente.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "pt": {
+              "title": "Esforce-se em silêncio, brilhe discretamente.",
+              "subtitle": "SONG YAXUAN"
+            }
+          }
+        },
+        {
+          "id": "q_560",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Don't lose heart. Once you do, you'll hit rock bottom.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "zh-Hans": {
+              "title": "「不要灰心，一旦灰心就会坠入谷底。」",
+              "subtitle": "- 宋亚轩"
+            },
+            "zh-Hant": {
+              "title": "「不要灰心，一旦灰心就會墜入谷底。」",
+              "subtitle": "- 宋亞軒"
+            },
+            "es": {
+              "title": "No pierdas el ánimo. Si lo haces, tocarás fondo.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "pt": {
+              "title": "Não desanime. Se desanimar, chegará ao fundo do poço.",
+              "subtitle": "SONG YAXUAN"
+            }
+          }
+        },
+        {
+          "id": "q_556",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Youth is sincerity, fearlessness, vision, and responsibility.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "zh-Hans": {
+              "title": "「少年赤诚，少年无畏，少年遥望，少年承担。」",
+              "subtitle": "- 宋亚轩"
+            },
+            "zh-Hant": {
+              "title": "「少年赤誠，少年無畏，少年遙望，少年承擔。」",
+              "subtitle": "- 宋亞軒"
+            },
+            "es": {
+              "title": "La juventud es sinceridad, valentía, visión y responsabilidad.",
+              "subtitle": "SONG YAXUAN"
+            },
+            "pt": {
+              "title": "A juventude é sinceridade, coragem, visão e responsabilidade.",
+              "subtitle": "SONG YAXUAN"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "TNT_YAOWEN",
+      "name": "刘耀文",
+      "quotes": [
+        {
+          "id": "q_566",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Growing up means losing and gaining along the way.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "zh-Hans": {
+              "title": "「成长就是一边失去，一边收获。」",
+              "subtitle": "- 刘耀文"
+            },
+            "zh-Hant": {
+              "title": "「成長就是一邊失去，一邊收穫。」",
+              "subtitle": "- 劉耀文"
+            },
+            "es": {
+              "title": "Crecer es perder y ganar a la vez.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "pt": {
+              "title": "Crescer é perder e ganhar ao mesmo tempo.",
+              "subtitle": "LIU YAOWEN"
+            }
+          }
+        },
+        {
+          "id": "q_563",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "We can be our own spotlight. I am my own source of light.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "zh-Hans": {
+              "title": "「人本身就可以是聚光灯，我自己就是发光体。」",
+              "subtitle": "- 刘耀文"
+            },
+            "zh-Hant": {
+              "title": "「人本身就可以是聚光燈，我自己就是發光體。」",
+              "subtitle": "- 劉耀文"
+            },
+            "es": {
+              "title": "Podemos ser nuestro propio reflector. Yo soy mi propia fuente de luz.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "pt": {
+              "title": "Podemos ser nosso próprio holofote. Eu sou minha própria fonte de luz.",
+              "subtitle": "LIU YAOWEN"
+            }
+          }
+        },
+        {
+          "id": "q_565",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "We weren't born strong, but we were born determined.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "zh-Hans": {
+              "title": "「我们不是天生强大，只是天生要强。」",
+              "subtitle": "- 刘耀文"
+            },
+            "zh-Hant": {
+              "title": "「我們不是天生強大，只是天生要強。」",
+              "subtitle": "- 劉耀文"
+            },
+            "es": {
+              "title": "No nacimos fuertes, sino con ganas de superarnos.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "pt": {
+              "title": "Não nascemos fortes, mas nascemos determinados a vencer.",
+              "subtitle": "LIU YAOWEN"
+            }
+          }
+        },
+        {
+          "id": "q_568",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I want to reach the same heights, side by side with my brothers.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "zh-Hans": {
+              "title": "「我想和兄弟们并肩站在同样的高度。」",
+              "subtitle": "- 刘耀文"
+            },
+            "zh-Hant": {
+              "title": "「我想和兄弟們並肩站在同樣的高度。」",
+              "subtitle": "- 劉耀文"
+            },
+            "es": {
+              "title": "Quiero alcanzar la misma altura, hombro con hombro con mis hermanos.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "pt": {
+              "title": "Quero alcançar a mesma altura, lado a lado com meus irmãos.",
+              "subtitle": "LIU YAOWEN"
+            }
+          }
+        },
+        {
+          "id": "q_567",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "You'll never know how amazing you can be unless you try.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "zh-Hans": {
+              "title": "「不去尝试，永远不知道自己有多厉害。」",
+              "subtitle": "- 刘耀文"
+            },
+            "zh-Hant": {
+              "title": "「不去嘗試，永遠不知道自己有多厲害。」",
+              "subtitle": "- 劉耀文"
+            },
+            "es": {
+              "title": "Nunca sabrás de lo que eres capaz si no lo intentas.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "pt": {
+              "title": "Você nunca saberá do que é capaz se não tentar.",
+              "subtitle": "LIU YAOWEN"
+            }
+          }
+        },
+        {
+          "id": "q_571",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Hard work sets the stage for good luck.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "zh-Hans": {
+              "title": "「努力是幸运最好的伏笔。」",
+              "subtitle": "- 刘耀文"
+            },
+            "zh-Hant": {
+              "title": "「努力是幸運最好的伏筆。」",
+              "subtitle": "- 劉耀文"
+            },
+            "es": {
+              "title": "El esfuerzo prepara el camino para la buena suerte.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "pt": {
+              "title": "O esforço prepara o caminho para a boa sorte.",
+              "subtitle": "LIU YAOWEN"
+            }
+          }
+        },
+        {
+          "id": "q_569",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The wind is strong, so I'll work even harder.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "zh-Hans": {
+              "title": "「风很大，所以我要更加努力。」",
+              "subtitle": "- 刘耀文"
+            },
+            "zh-Hant": {
+              "title": "「風很大，所以我要更加努力。」",
+              "subtitle": "- 劉耀文"
+            },
+            "es": {
+              "title": "El viento sopla fuerte, así que me esforzaré aún más.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "pt": {
+              "title": "O vento sopra forte, por isso vou me esforçar ainda mais.",
+              "subtitle": "LIU YAOWEN"
+            }
+          }
+        },
+        {
+          "id": "q_572",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Young hearts never fear the long road ahead.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "zh-Hans": {
+              "title": "「少年从不畏惧前路漫漫。」",
+              "subtitle": "- 刘耀文"
+            },
+            "zh-Hant": {
+              "title": "「少年從不畏懼前路漫漫。」",
+              "subtitle": "- 劉耀文"
+            },
+            "es": {
+              "title": "Los jóvenes nunca temen al largo camino que tienen por delante.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "pt": {
+              "title": "Os jovens nunca temem o longo caminho pela frente.",
+              "subtitle": "LIU YAOWEN"
+            }
+          }
+        },
+        {
+          "id": "q_564",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Either don't do it, or give it your very best.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "zh-Hans": {
+              "title": "「要么不做，要做就做到最好。」",
+              "subtitle": "- 刘耀文"
+            },
+            "zh-Hant": {
+              "title": "「要麼不做，要做就做到最好。」",
+              "subtitle": "- 劉耀文"
+            },
+            "es": {
+              "title": "O no lo haces, o das lo mejor de ti.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "pt": {
+              "title": "Ou não faça, ou dê o seu melhor.",
+              "subtitle": "LIU YAOWEN"
+            }
+          }
+        },
+        {
+          "id": "q_570",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Every time we meet, I'll show you the best version of myself.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "zh-Hans": {
+              "title": "「每一次见面，都要用最好的模样。」",
+              "subtitle": "- 刘耀文"
+            },
+            "zh-Hant": {
+              "title": "「每一次見面，都要用最好的模樣。」",
+              "subtitle": "- 劉耀文"
+            },
+            "es": {
+              "title": "Cada vez que nos veamos, mostraré lo mejor de mí.",
+              "subtitle": "LIU YAOWEN"
+            },
+            "pt": {
+              "title": "A cada encontro, quero mostrar a melhor versão de mim.",
+              "subtitle": "LIU YAOWEN"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "TNT_ZHENYUAN",
+      "name": "张真源",
+      "quotes": [
+        {
+          "id": "q_581",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Every drop of sweat will turn into a future surprise.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "zh-Hans": {
+              "title": "「所有汗水，都会变成日后的惊喜。」",
+              "subtitle": "- 张真源"
+            },
+            "zh-Hant": {
+              "title": "「所有汗水，都會變成日後的驚喜。」",
+              "subtitle": "- 張真源"
+            },
+            "es": {
+              "title": "Cada gota de sudor se convertirá en una sorpresa futura.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "pt": {
+              "title": "Cada gota de suor se transformará em uma surpresa no futuro.",
+              "subtitle": "ZHANG ZHENYUAN"
+            }
+          }
+        },
+        {
+          "id": "q_573",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Instead of complaining about the darkness, light your own way forward.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "zh-Hans": {
+              "title": "「与其抱怨黑暗，不如自己提灯前行。」",
+              "subtitle": "- 张真源"
+            },
+            "zh-Hant": {
+              "title": "「與其抱怨黑暗，不如自己提燈前行。」",
+              "subtitle": "- 張真源"
+            },
+            "es": {
+              "title": "En vez de quejarte de la oscuridad, ilumina tu propio camino.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "pt": {
+              "title": "Em vez de reclamar da escuridão, ilumine seu próprio caminho.",
+              "subtitle": "ZHANG ZHENYUAN"
+            }
+          }
+        },
+        {
+          "id": "q_579",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Only those who dare seize opportunities deserve the rewards.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "zh-Hans": {
+              "title": "「敢接住机会，才配拥有结果。」",
+              "subtitle": "- 张真源"
+            },
+            "zh-Hant": {
+              "title": "「敢接住機會，才配擁有結果。」",
+              "subtitle": "- 張真源"
+            },
+            "es": {
+              "title": "Solo quien se atreve a aprovechar las oportunidades merece los frutos.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "pt": {
+              "title": "Só quem ousa aproveitar as oportunidades merece os resultados.",
+              "subtitle": "ZHANG ZHENYUAN"
+            }
+          }
+        },
+        {
+          "id": "q_575",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Opportunities wait for no one. Standing still means falling behind.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "zh-Hans": {
+              "title": "「机会从来不会等人，原地踏步就会落后。」",
+              "subtitle": "- 张真源"
+            },
+            "zh-Hant": {
+              "title": "「機會從來不會等人，原地踏步就會落後。」",
+              "subtitle": "- 張真源"
+            },
+            "es": {
+              "title": "Las oportunidades no esperan a nadie. Quedarse quieto es quedarse atrás.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "pt": {
+              "title": "As oportunidades não esperam por ninguém. Ficar parado é ficar para trás.",
+              "subtitle": "ZHANG ZHENYUAN"
+            }
+          }
+        },
+        {
+          "id": "q_576",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Hard work never lets you down.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "zh-Hans": {
+              "title": "「努力永远不会欺骗人。」",
+              "subtitle": "- 张真源"
+            },
+            "zh-Hant": {
+              "title": "「努力永遠不會欺騙人。」",
+              "subtitle": "- 張真源"
+            },
+            "es": {
+              "title": "El esfuerzo nunca te defrauda.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "pt": {
+              "title": "O esforço nunca decepciona.",
+              "subtitle": "ZHANG ZHENYUAN"
+            }
+          }
+        },
+        {
+          "id": "q_577",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Those who chase the moonlight can become the moonlight themselves.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "zh-Hans": {
+              "title": "「追月光的人，自己也可以成为月光。」",
+              "subtitle": "- 张真源"
+            },
+            "zh-Hant": {
+              "title": "「追月光的人，自己也可以成為月光。」",
+              "subtitle": "- 張真源"
+            },
+            "es": {
+              "title": "Quien persigue la luz de la luna también puede convertirse en ella.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "pt": {
+              "title": "Quem busca a luz da lua também pode se tornar essa luz.",
+              "subtitle": "ZHANG ZHENYUAN"
+            }
+          }
+        },
+        {
+          "id": "q_578",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "If your heart knows the answer, follow it.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "zh-Hans": {
+              "title": "「心里有答案，就遵从本心去做。」",
+              "subtitle": "- 张真源"
+            },
+            "zh-Hant": {
+              "title": "「心裡有答案，就遵從本心去做。」",
+              "subtitle": "- 張真源"
+            },
+            "es": {
+              "title": "Si tu corazón tiene la respuesta, síguelo.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "pt": {
+              "title": "Se o seu coração tem a resposta, siga-o.",
+              "subtitle": "ZHANG ZHENYUAN"
+            }
+          }
+        },
+        {
+          "id": "q_580",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Falling isn't failure. It's a chance to rise stronger.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "zh-Hans": {
+              "title": "「跌倒不是失败，是为了更好的站起来。」",
+              "subtitle": "- 张真源"
+            },
+            "zh-Hant": {
+              "title": "「跌倒不是失敗，是為了更好的站起來。」",
+              "subtitle": "- 張真源"
+            },
+            "es": {
+              "title": "Caer no es fracasar, es una oportunidad para levantarte con más fuerza.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "pt": {
+              "title": "Cair não é fracassar. É uma chance de se levantar com mais força.",
+              "subtitle": "ZHANG ZHENYUAN"
+            }
+          }
+        },
+        {
+          "id": "q_582",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Gentleness itself will always be the greatest strength.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "zh-Hans": {
+              "title": "「温柔本身，永远最有力量。」",
+              "subtitle": "- 张真源"
+            },
+            "zh-Hant": {
+              "title": "「溫柔本身，永遠最有力量。」",
+              "subtitle": "- 張真源"
+            },
+            "es": {
+              "title": "La ternura siempre será la mayor fuerza.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "pt": {
+              "title": "A gentileza sempre será a maior força.",
+              "subtitle": "ZHANG ZHENYUAN"
+            }
+          }
+        },
+        {
+          "id": "q_574",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Never think you're ordinary. You're already one of a kind.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "zh-Hans": {
+              "title": "「永远不要觉得自己平平无奇，你本就独一无二。」",
+              "subtitle": "- 张真源"
+            },
+            "zh-Hant": {
+              "title": "「永遠不要覺得自己平平無奇，你本就獨一無二。」",
+              "subtitle": "- 張真源"
+            },
+            "es": {
+              "title": "Nunca pienses que no tienes nada especial. No hay nadie como tú.",
+              "subtitle": "ZHANG ZHENYUAN"
+            },
+            "pt": {
+              "title": "Nunca pense que você é uma pessoa comum. Não existe ninguém como você.",
+              "subtitle": "ZHANG ZHENYUAN"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "TNT_HAOXIANG",
+      "name": "严浩翔",
+      "quotes": [
+        {
+          "id": "q_590",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Once you've chosen your path, follow it to the end without looking back.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "zh-Hans": {
+              "title": "「认定的路，就义无反顾走到底。」",
+              "subtitle": "- 严浩翔"
+            },
+            "zh-Hant": {
+              "title": "「認定的路，就義無反顧走到底。」",
+              "subtitle": "- 嚴浩翔"
+            },
+            "es": {
+              "title": "Una vez elegido tu camino, síguelo hasta el final sin mirar atrás.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "pt": {
+              "title": "Depois de escolher seu caminho, siga até o fim sem olhar para trás.",
+              "subtitle": "YAN HAOXIANG"
+            }
+          }
+        },
+        {
+          "id": "q_588",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I'm honored to be the springtime in your long journey through life.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "zh-Hans": {
+              "title": "「很荣幸成为你漫长岁月里的春天。」",
+              "subtitle": "- 严浩翔"
+            },
+            "zh-Hant": {
+              "title": "「很榮幸成為你漫長歲月裡的春天。」",
+              "subtitle": "- 嚴浩翔"
+            },
+            "es": {
+              "title": "Es un honor ser la primavera en el largo camino de tu vida.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "pt": {
+              "title": "É uma honra ser a primavera na longa jornada da sua vida.",
+              "subtitle": "YAN HAOXIANG"
+            }
+          }
+        },
+        {
+          "id": "q_587",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I'll find joy in growing through hardship.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "zh-Hans": {
+              "title": "「我会把苦难当做成长的乐趣。」",
+              "subtitle": "- 严浩翔"
+            },
+            "zh-Hant": {
+              "title": "「我會把苦難當做成長的樂趣。」",
+              "subtitle": "- 嚴浩翔"
+            },
+            "es": {
+              "title": "Encontraré alegría en crecer a través de las dificultades.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "pt": {
+              "title": "Encontrarei alegria em crescer através das dificuldades.",
+              "subtitle": "YAN HAOXIANG"
+            }
+          }
+        },
+        {
+          "id": "q_583",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Keep moving forward and looking toward the future.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "zh-Hans": {
+              "title": "「路要朝前走，人往未来看。」",
+              "subtitle": "- 严浩翔"
+            },
+            "zh-Hant": {
+              "title": "「路要朝前走，人往未來看。」",
+              "subtitle": "- 嚴浩翔"
+            },
+            "es": {
+              "title": "Sigue avanzando con la mirada puesta en el futuro.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "pt": {
+              "title": "Continue seguindo em frente, com os olhos no futuro.",
+              "subtitle": "YAN HAOXIANG"
+            }
+          }
+        },
+        {
+          "id": "q_586",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Luck takes patience, but effort is in your own hands.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "zh-Hans": {
+              "title": "「运气需要等待，但努力可以自己掌控。」",
+              "subtitle": "- 严浩翔"
+            },
+            "zh-Hant": {
+              "title": "「運氣需要等待，但努力可以自己掌控。」",
+              "subtitle": "- 嚴浩翔"
+            },
+            "es": {
+              "title": "La suerte requiere paciencia, pero el esfuerzo está en tus manos.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "pt": {
+              "title": "A sorte exige paciência, mas o esforço está nas suas mãos.",
+              "subtitle": "YAN HAOXIANG"
+            }
+          }
+        },
+        {
+          "id": "q_584",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Being yourself is always easier than explaining yourself.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "zh-Hans": {
+              "title": "「做自己，永远比解释自己轻松。」",
+              "subtitle": "- 严浩翔"
+            },
+            "zh-Hant": {
+              "title": "「做自己，永遠比解釋自己輕鬆。」",
+              "subtitle": "- 嚴浩翔"
+            },
+            "es": {
+              "title": "Ser tú siempre es más fácil que tener que explicarte.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "pt": {
+              "title": "Ser você mesmo é sempre mais fácil do que se explicar.",
+              "subtitle": "YAN HAOXIANG"
+            }
+          }
+        },
+        {
+          "id": "q_591",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Let's run toward the future that belongs to us.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "zh-Hans": {
+              "title": "「我们一起奔赴属于我们的未来。」",
+              "subtitle": "- 严浩翔"
+            },
+            "zh-Hant": {
+              "title": "「我們一起奔赴屬於我們的未來。」",
+              "subtitle": "- 嚴浩翔"
+            },
+            "es": {
+              "title": "Corramos juntos hacia el futuro que nos pertenece.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "pt": {
+              "title": "Vamos correr juntos rumo ao futuro que nos pertence.",
+              "subtitle": "YAN HAOXIANG"
+            }
+          }
+        },
+        {
+          "id": "q_589",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Follow your heart. It will never lead you astray.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "zh-Hans": {
+              "title": "「跟着心走，你的心永远不会出错。」",
+              "subtitle": "- 严浩翔"
+            },
+            "zh-Hant": {
+              "title": "「跟著心走，你的心永遠不會出錯。」",
+              "subtitle": "- 嚴浩翔"
+            },
+            "es": {
+              "title": "Sigue tu corazón. Nunca te llevará por mal camino.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "pt": {
+              "title": "Siga seu coração. Ele nunca vai te levar pelo caminho errado.",
+              "subtitle": "YAN HAOXIANG"
+            }
+          }
+        },
+        {
+          "id": "q_585",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Hard work is the only shortcut to anything.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "zh-Hans": {
+              "title": "「努力就是所有事情唯一的捷径。」",
+              "subtitle": "- 严浩翔"
+            },
+            "zh-Hant": {
+              "title": "「努力就是所有事情唯一的捷徑。」",
+              "subtitle": "- 嚴浩翔"
+            },
+            "es": {
+              "title": "El esfuerzo es el único atajo para todo.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "pt": {
+              "title": "O esforço é o único atalho para tudo.",
+              "subtitle": "YAN HAOXIANG"
+            }
+          }
+        },
+        {
+          "id": "q_592",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Take your time. There's still time for everything.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "zh-Hans": {
+              "title": "「慢慢来，一切都来得及。」",
+              "subtitle": "- 严浩翔"
+            },
+            "zh-Hant": {
+              "title": "「慢慢來，一切都來得及。」",
+              "subtitle": "- 嚴浩翔"
+            },
+            "es": {
+              "title": "Ve con calma. Aún hay tiempo para todo.",
+              "subtitle": "YAN HAOXIANG"
+            },
+            "pt": {
+              "title": "Vá com calma. Ainda dá tempo de tudo.",
+              "subtitle": "YAN HAOXIANG"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "TNT_JUNLIN",
+      "name": "贺峻霖",
+      "quotes": [
+        {
+          "id": "q_599",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "A little bad luck now and then. Good luck is waiting ahead.",
+              "subtitle": "HE JUNLIN"
+            },
+            "zh-Hans": {
+              "title": "「小事偶尔倒霉，好运都在后面等候。」",
+              "subtitle": "- 贺峻霖"
+            },
+            "zh-Hant": {
+              "title": "「小事偶爾倒霉，好運都在後面等候。」",
+              "subtitle": "- 賀峻霖"
+            },
+            "es": {
+              "title": "A veces hay pequeños contratiempos. La buena suerte te espera más adelante.",
+              "subtitle": "HE JUNLIN"
+            },
+            "pt": {
+              "title": "Às vezes, temos pequenos azares. A boa sorte está esperando mais adiante.",
+              "subtitle": "HE JUNLIN"
+            }
+          }
+        },
+        {
+          "id": "q_594",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "With passion in your heart, no mountain or sea can frighten you.",
+              "subtitle": "HE JUNLIN"
+            },
+            "zh-Hans": {
+              "title": "「只要心怀热爱，便不惧山海。」",
+              "subtitle": "- 贺峻霖"
+            },
+            "zh-Hant": {
+              "title": "「只要心懷熱愛，便不懼山海。」",
+              "subtitle": "- 賀峻霖"
+            },
+            "es": {
+              "title": "Con pasión en el corazón, no hay montaña ni mar que temer.",
+              "subtitle": "HE JUNLIN"
+            },
+            "pt": {
+              "title": "Com paixão no coração, não há montanhas nem mares a temer.",
+              "subtitle": "HE JUNLIN"
+            }
+          }
+        },
+        {
+          "id": "q_595",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "It's never wrong to smile.",
+              "subtitle": "HE JUNLIN"
+            },
+            "zh-Hans": {
+              "title": "「笑永远不会犯错。」",
+              "subtitle": "- 贺峻霖"
+            },
+            "zh-Hant": {
+              "title": "「笑永遠不會犯錯。」",
+              "subtitle": "- 賀峻霖"
+            },
+            "es": {
+              "title": "Sonreír nunca está mal.",
+              "subtitle": "HE JUNLIN"
+            },
+            "pt": {
+              "title": "Sorrir nunca é errado.",
+              "subtitle": "HE JUNLIN"
+            }
+          }
+        },
+        {
+          "id": "q_598",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Youth is about running forward with all your might, even through tears.",
+              "subtitle": "HE JUNLIN"
+            },
+            "zh-Hans": {
+              "title": "「青春就是一边流泪，也要拼命向前奔跑。」",
+              "subtitle": "- 贺峻霖"
+            },
+            "zh-Hant": {
+              "title": "「青春就是一邊流淚，也要拼命向前奔跑。」",
+              "subtitle": "- 賀峻霖"
+            },
+            "es": {
+              "title": "La juventud es correr hacia adelante con todas tus fuerzas, incluso entre lágrimas.",
+              "subtitle": "HE JUNLIN"
+            },
+            "pt": {
+              "title": "A juventude é correr em frente com todas as forças, mesmo entre lágrimas.",
+              "subtitle": "HE JUNLIN"
+            }
+          }
+        },
+        {
+          "id": "q_601",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I've always been capable. I've always been amazing.",
+              "subtitle": "HE JUNLIN"
+            },
+            "zh-Hans": {
+              "title": "「我本就可以，我本来就很厉害。」",
+              "subtitle": "- 贺峻霖"
+            },
+            "zh-Hant": {
+              "title": "「我本就可以，我本來就很厲害。」",
+              "subtitle": "- 賀峻霖"
+            },
+            "es": {
+              "title": "Siempre he sido capaz. Siempre he sido increíble.",
+              "subtitle": "HE JUNLIN"
+            },
+            "pt": {
+              "title": "Sempre fui capaz. Sempre fui incrível.",
+              "subtitle": "HE JUNLIN"
+            }
+          }
+        },
+        {
+          "id": "q_600",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Passion gives you the courage to overcome any obstacle.",
+              "subtitle": "HE JUNLIN"
+            },
+            "zh-Hans": {
+              "title": "「拥有热爱，就拥有披荆斩棘的勇气。」",
+              "subtitle": "- 贺峻霖"
+            },
+            "zh-Hant": {
+              "title": "「擁有熱愛，就擁有披荊斬棘的勇氣。」",
+              "subtitle": "- 賀峻霖"
+            },
+            "es": {
+              "title": "La pasión te da el valor para superar cualquier obstáculo.",
+              "subtitle": "HE JUNLIN"
+            },
+            "pt": {
+              "title": "A paixão te dá coragem para superar qualquer obstáculo.",
+              "subtitle": "HE JUNLIN"
+            }
+          }
+        },
+        {
+          "id": "q_593",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Everyone has different passions. That's what youth is all about.",
+              "subtitle": "HE JUNLIN"
+            },
+            "zh-Hans": {
+              "title": "「热爱各有不同，青年本该如此。」",
+              "subtitle": "- 贺峻霖"
+            },
+            "zh-Hant": {
+              "title": "「熱愛各有不同，青年本該如此。」",
+              "subtitle": "- 賀峻霖"
+            },
+            "es": {
+              "title": "Cada quien tiene sus propias pasiones. Así debe ser la juventud.",
+              "subtitle": "HE JUNLIN"
+            },
+            "pt": {
+              "title": "Cada um tem suas próprias paixões. É assim que a juventude deve ser.",
+              "subtitle": "HE JUNLIN"
+            }
+          }
+        },
+        {
+          "id": "q_602",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Stay gentle and keep shining forever.",
+              "subtitle": "HE JUNLIN"
+            },
+            "zh-Hans": {
+              "title": "「保持温柔，永远闪闪发光。」",
+              "subtitle": "- 贺峻霖"
+            },
+            "zh-Hant": {
+              "title": "「保持溫柔，永遠閃閃發光。」",
+              "subtitle": "- 賀峻霖"
+            },
+            "es": {
+              "title": "Conserva tu ternura y nunca dejes de brillar.",
+              "subtitle": "HE JUNLIN"
+            },
+            "pt": {
+              "title": "Mantenha sua gentileza e nunca deixe de brilhar.",
+              "subtitle": "HE JUNLIN"
+            }
+          }
+        },
+        {
+          "id": "q_596",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Always love yourself. Never let others define you.",
+              "subtitle": "HE JUNLIN"
+            },
+            "zh-Hans": {
+              "title": "「永远热爱自己，永远不被他人定义。」",
+              "subtitle": "- 贺峻霖"
+            },
+            "zh-Hant": {
+              "title": "「永遠熱愛自己，永遠不被他人定義。」",
+              "subtitle": "- 賀峻霖"
+            },
+            "es": {
+              "title": "Ámate siempre. Nunca dejes que otros te definan.",
+              "subtitle": "HE JUNLIN"
+            },
+            "pt": {
+              "title": "Ame-se sempre. Nunca deixe que os outros definam você.",
+              "subtitle": "HE JUNLIN"
+            }
+          }
+        },
+        {
+          "id": "q_597",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Stars shine so everyone can find their own starlight.",
+              "subtitle": "HE JUNLIN"
+            },
+            "zh-Hans": {
+              "title": "「星星发光，是为了让每个人找到属于自己的星光。」",
+              "subtitle": "- 贺峻霖"
+            },
+            "zh-Hant": {
+              "title": "「星星發光，是為了讓每個人找到屬於自己的星光。」",
+              "subtitle": "- 賀峻霖"
+            },
+            "es": {
+              "title": "Las estrellas brillan para que cada persona encuentre su propia luz.",
+              "subtitle": "HE JUNLIN"
+            },
+            "pt": {
+              "title": "As estrelas brilham para que cada pessoa encontre sua própria luz.",
+              "subtitle": "HE JUNLIN"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    }
+  ]
+}
