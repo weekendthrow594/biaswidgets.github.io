@@ -2245,5 +2245,705 @@
     "traditional": "Mark",
     "en": "MARK",
     "group": "JUNIORMARK"
+  },
+  {
+    "path": "likiya_sign_1",
+    "simplified": "LIKIYA",
+    "traditional": "LIKIYA",
+    "en": "LIKIYA",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "zin_sign_1",
+    "simplified": "阵",
+    "traditional": "陣",
+    "en": "ZIN",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "aoyamariku_sign_1",
+    "simplified": "RIKU",
+    "traditional": "RIKU",
+    "en": "RIKU",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "kenta_sign_1",
+    "simplified": "神谷健太",
+    "traditional": "神谷健太",
+    "en": "KENTA",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "yonaminerui_sign_1",
+    "simplified": "与那岭瑠唯",
+    "traditional": "與那嶺瑠唯",
+    "en": "RUI",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "yamasho_sign_1",
+    "simplified": "山本彰吾",
+    "traditional": "山本彰吾",
+    "en": "SHOGO YAMAMOTO",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "kazuma_sign_1",
+    "simplified": "川村壹马",
+    "traditional": "川村壹馬",
+    "en": "KAZUMA",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "hokuto_sign_1",
+    "simplified": "吉野北人",
+    "traditional": "吉野北人",
+    "en": "HOKUTO",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "shogo_sign_1",
+    "simplified": "岩谷翔吾",
+    "traditional": "岩谷翔吾",
+    "en": "SHOGO IWAYA",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "shohei_sign_1",
+    "simplified": "浦川翔平",
+    "traditional": "浦川翔平",
+    "en": "SHOHEI",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "itsuki_sign_1",
+    "simplified": "藤原树",
+    "traditional": "藤原樹",
+    "en": "ITSUKI",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "kaisei_sign_1",
+    "simplified": "武知海青",
+    "traditional": "武知海青",
+    "en": "KAISEI",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "makoto_sign_1",
+    "simplified": "长谷川慎",
+    "traditional": "長谷川慎",
+    "en": "MAKOTO",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "ryu_sign_1",
+    "simplified": "龙",
+    "traditional": "龍",
+    "en": "RYU",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "takahide_sign_1",
+    "simplified": "铃木昂秀",
+    "traditional": "鈴木昂秀",
+    "en": "TAKAHIDE",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "takuma_sign_1",
+    "simplified": "后藤拓磨",
+    "traditional": "後藤拓磨",
+    "en": "TAKUMA",
+    "group": "THE RAMPAGE FROM EXILE TRIBE"
+  },
+  {
+    "path": "yoonjisung_sign_1",
+    "simplified": "尹智圣",
+    "traditional": "尹智聖",
+    "en": "YOON JISUNG",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "hasungwoon_sign_1",
+    "simplified": "河成云",
+    "traditional": "河成雲",
+    "en": "HA SUNGWOON",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "hwangminhyun_sign_1",
+    "simplified": "黄旼炫",
+    "traditional": "黃旼炫",
+    "en": "HWANG MINHYUN",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "ongseongwu_sign_1",
+    "simplified": "邕圣祐",
+    "traditional": "邕聖祐",
+    "en": "ONG SEONGWU",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "kimjaehwan_sign_1",
+    "simplified": "金在奂",
+    "traditional": "金在奐",
+    "en": "KIM JAEHWAN",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "kangdaniel_sign_1",
+    "simplified": "姜丹尼尔",
+    "traditional": "姜丹尼爾",
+    "en": "KANG DANIEL",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "wannaone_parkjihoon_sign_1",
+    "simplified": "朴志训",
+    "traditional": "朴志訓",
+    "en": "PARK JIHOON",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "parkwoojin_sign_1",
+    "simplified": "朴佑镇",
+    "traditional": "朴佑鎮",
+    "en": "PARK WOOJIN",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "baejinyoung_sign_1",
+    "simplified": "裴珍映",
+    "traditional": "裴珍映",
+    "en": "BAE JINYOUNG",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "leedaehwi_sign_1",
+    "simplified": "李大辉",
+    "traditional": "李大輝",
+    "en": "LEE DAEHWI",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "laikuanlin_sign_1",
+    "simplified": "赖冠霖",
+    "traditional": "賴冠霖",
+    "en": "LAI KUANLIN",
+    "group": "WANNA ONE"
+  },
+  {
+    "path": "songhayoung_sign_1",
+    "simplified": "宋河英",
+    "traditional": "宋河英",
+    "en": "HAYOUNG",
+    "group": "FROMIS_9"
+  },
+  {
+    "path": "jiwon_sign_1",
+    "simplified": "朴池原",
+    "traditional": "朴池原",
+    "en": "JIWON",
+    "group": "FROMIS_9"
+  },
+  {
+    "path": "leechaeyoung_sign_1",
+    "simplified": "李采映",
+    "traditional": "李采映",
+    "en": "CHAEYOUNG",
+    "group": "FROMIS_9"
+  },
+  {
+    "path": "nagyung_sign_1",
+    "simplified": "李娜炅",
+    "traditional": "李娜炅",
+    "en": "NAGYUNG",
+    "group": "FROMIS_9"
+  },
+  {
+    "path": "jiheon_sign_1",
+    "simplified": "白知宪",
+    "traditional": "白知憲",
+    "en": "JIHEON",
+    "group": "FROMIS_9"
+  },
+  {
+    "path": "doran_sign_1",
+    "simplified": "DORAN",
+    "traditional": "DORAN",
+    "en": "DORAN",
+    "group": "DPLUS KIA"
+  },
+  {
+    "path": "kanavi_sign_1",
+    "simplified": "KANAVI",
+    "traditional": "KANAVI",
+    "en": "KANAVI",
+    "group": "DPLUS KIA"
+  },
+  {
+    "path": "showmaker_sign_1",
+    "simplified": "SHOWMAKER",
+    "traditional": "SHOWMAKER",
+    "en": "SHOWMAKER",
+    "group": "DPLUS KIA"
+  },
+  {
+    "path": "smash_sign_1",
+    "simplified": "SMASH",
+    "traditional": "SMASH",
+    "en": "SMASH",
+    "group": "DPLUS KIA"
+  },
+  {
+    "path": "delight_sign_1",
+    "simplified": "DELIGHT",
+    "traditional": "DELIGHT",
+    "en": "DELIGHT",
+    "group": "DPLUS KIA"
+  },
+  {
+    "path": "siwoo_sign_1",
+    "simplified": "SIWOO",
+    "traditional": "SIWOO",
+    "en": "SIWOO",
+    "group": "GEN.G"
+  },
+  {
+    "path": "sharvel_sign_1",
+    "simplified": "SHARVEL",
+    "traditional": "SHARVEL",
+    "en": "SHARVEL",
+    "group": "GEN.G"
+  },
+  {
+    "path": "chovy_sign_1",
+    "simplified": "CHOVY",
+    "traditional": "CHOVY",
+    "en": "CHOVY",
+    "group": "GEN.G"
+  },
+  {
+    "path": "ruler_sign_1",
+    "simplified": "RULER",
+    "traditional": "RULER",
+    "en": "RULER",
+    "group": "GEN.G"
+  },
+  {
+    "path": "cloud_sign_1",
+    "simplified": "CLOUD",
+    "traditional": "CLOUD",
+    "en": "CLOUD",
+    "group": "GEN.G"
+  },
+  {
+    "path": "viper_sign_1",
+    "simplified": "VIPER",
+    "traditional": "VIPER",
+    "en": "VIPER",
+    "group": "VIPER"
+  },
+  {
+    "path": "aimyon_sign_1",
+    "simplified": "爱缪",
+    "traditional": "愛繆",
+    "en": "AIMYON",
+    "group": "AIMYON"
+  },
+  {
+    "path": "aimyon_sign_2",
+    "simplified": "爱缪",
+    "traditional": "愛繆",
+    "en": "AIMYON",
+    "group": "AIMYON"
+  },
+  {
+    "path": "guei_sign_1",
+    "simplified": "高胥崴",
+    "traditional": "高胥崴",
+    "en": "GUEI",
+    "group": "U:NUS"
+  },
+  {
+    "path": "seanko_sign_1",
+    "simplified": "高有翔",
+    "traditional": "高有翔",
+    "en": "SEAN KO",
+    "group": "U:NUS"
+  },
+  {
+    "path": "auztin_sign_1",
+    "simplified": "吴昱廷",
+    "traditional": "吳昱廷",
+    "en": "AUZTIN",
+    "group": "U:NUS"
+  },
+  {
+    "path": "cy_sign_1",
+    "simplified": "蔡承祐",
+    "traditional": "蔡承祐",
+    "en": "C.Y",
+    "group": "U:NUS"
+  },
+  {
+    "path": "kiin_sign_1",
+    "simplified": "KIIN",
+    "traditional": "KIIN",
+    "en": "KIIN",
+    "group": "HLE"
+  },
+  {
+    "path": "canyon_sign_1",
+    "simplified": "CANYON",
+    "traditional": "CANYON",
+    "en": "CANYON",
+    "group": "HLE"
+  },
+  {
+    "path": "zeka_sign_1",
+    "simplified": "ZEKA",
+    "traditional": "ZEKA",
+    "en": "ZEKA",
+    "group": "HLE"
+  },
+  {
+    "path": "gumayusi_sign_1",
+    "simplified": "GUMAYUSI",
+    "traditional": "GUMAYUSI",
+    "en": "GUMAYUSI",
+    "group": "HLE"
+  },
+  {
+    "path": "career_sign_1",
+    "simplified": "CAREER",
+    "traditional": "CAREER",
+    "en": "CAREER",
+    "group": "HLE"
+  },
+  {
+    "path": "sungkyu_sign_1",
+    "simplified": "金圣圭",
+    "traditional": "金聖圭",
+    "en": "SUNGKYU",
+    "group": "INFINITE"
+  },
+  {
+    "path": "dongwoo_sign_1",
+    "simplified": "张东雨",
+    "traditional": "張東雨",
+    "en": "DONGWOO",
+    "group": "INFINITE"
+  },
+  {
+    "path": "woohyun_sign_1",
+    "simplified": "南优贤",
+    "traditional": "南優賢",
+    "en": "WOOHYUN",
+    "group": "INFINITE"
+  },
+  {
+    "path": "sungyeol_sign_1",
+    "simplified": "李成烈",
+    "traditional": "李成烈",
+    "en": "SUNGYEOL",
+    "group": "INFINITE"
+  },
+  {
+    "path": "l_sign_1",
+    "simplified": "金明洙",
+    "traditional": "金明洙",
+    "en": "L",
+    "group": "INFINITE"
+  },
+  {
+    "path": "sungjong_sign_1",
+    "simplified": "李成种",
+    "traditional": "李成種",
+    "en": "SUNGJONG",
+    "group": "INFINITE"
+  },
+  {
+    "path": "honggi_sign_1",
+    "simplified": "李洪基",
+    "traditional": "李洪基",
+    "en": "LEE HONG GI",
+    "group": "FTISLAND"
+  },
+  {
+    "path": "jaejin_sign_1",
+    "simplified": "李在真",
+    "traditional": "李在真",
+    "en": "LEE JAE JIN",
+    "group": "FTISLAND"
+  },
+  {
+    "path": "minhwan_sign_1",
+    "simplified": "崔敏焕",
+    "traditional": "崔敏煥",
+    "en": "CHOI MIN HWAN",
+    "group": "FTISLAND"
+  },
+  {
+    "path": "yonghwa_sign_1",
+    "simplified": "郑容和",
+    "traditional": "鄭容和",
+    "en": "JUNG YONG HWA",
+    "group": "CNBLUE"
+  },
+  {
+    "path": "minhyuk_sign_1",
+    "simplified": "姜敏赫",
+    "traditional": "姜敏赫",
+    "en": "KANG MIN HYUK",
+    "group": "CNBLUE"
+  },
+  {
+    "path": "jungshin_sign_1",
+    "simplified": "李正信",
+    "traditional": "李正信",
+    "en": "LEE JUNG SHIN",
+    "group": "CNBLUE"
+  },
+  {
+    "path": "ivylee_sign_1",
+    "simplified": "艾薇",
+    "traditional": "艾薇",
+    "en": "IVY LEE",
+    "group": "IVY LEE"
+  },
+  {
+    "path": "junjia_sign_1",
+    "simplified": "张钧嘉",
+    "traditional": "張鈞嘉",
+    "en": "JUNJIA",
+    "group": "F.F.O"
+  },
+  {
+    "path": "junxi_sign_1",
+    "simplified": "陈俊希",
+    "traditional": "陳俊希",
+    "en": "JUNXI",
+    "group": "F.F.O"
+  },
+  {
+    "path": "xiaoxin_sign_1",
+    "simplified": "吴砚新",
+    "traditional": "吳硯新",
+    "en": "XIAO XIN",
+    "group": "F.F.O"
+  },
+  {
+    "path": "yanxu_sign_1",
+    "simplified": "陈彦旭",
+    "traditional": "陳彥旭",
+    "en": "YANXU",
+    "group": "F.F.O"
+  },
+  {
+    "path": "shengming_sign_1",
+    "simplified": "胡胜铭",
+    "traditional": "胡勝銘",
+    "en": "SHENGMING",
+    "group": "F.F.O"
+  },
+  {
+    "path": "ryushi_sign_1",
+    "simplified": "加藤琉士",
+    "traditional": "加藤琉士",
+    "en": "RYUSHI",
+    "group": "F.F.O"
+  },
+  {
+    "path": "zhiqi_sign_1",
+    "simplified": "陈至琦",
+    "traditional": "陳至琦",
+    "en": "ZHIQI",
+    "group": "F.F.O"
+  },
+  {
+    "path": "alex_sign_1",
+    "simplified": "叶志廷",
+    "traditional": "葉志廷",
+    "en": "ALEX",
+    "group": "ARKIS"
+  },
+  {
+    "path": "arkis_jun_sign_1",
+    "simplified": "黄崇峻",
+    "traditional": "黃崇峻",
+    "en": "JUN",
+    "group": "ARKIS"
+  },
+  {
+    "path": "vin_sign_1",
+    "simplified": "黄嘉楷",
+    "traditional": "黃嘉楷",
+    "en": "VIN",
+    "group": "ARKIS"
+  },
+  {
+    "path": "brian_sign_1",
+    "simplified": "郑雕秦",
+    "traditional": "鄭彫秦",
+    "en": "BRIAN",
+    "group": "ARKIS"
+  },
+  {
+    "path": "arkis_kai_sign_1",
+    "simplified": "禾雁凯",
+    "traditional": "禾雁凱",
+    "en": "KAI",
+    "group": "ARKIS"
+  },
+  {
+    "path": "mikey_sign_1",
+    "simplified": "伍承庆",
+    "traditional": "伍承慶",
+    "en": "MIKEY",
+    "group": "ARKIS"
+  },
+  {
+    "path": "dawnie_sign_1",
+    "simplified": "李东翰",
+    "traditional": "李東翰",
+    "en": "DAWNIE",
+    "group": "ARKIS"
+  },
+  {
+    "path": "din_sign_1",
+    "simplified": "李定",
+    "traditional": "李定",
+    "en": "DIN",
+    "group": "ARKIS"
+  },
+  {
+    "path": "kimjiwon_sign_1",
+    "simplified": "金智媛",
+    "traditional": "金智媛",
+    "en": "KIM JI WON",
+    "group": "KIM JI WON"
+  },
+  {
+    "path": "kimjiwon_sign_2",
+    "simplified": "金智媛",
+    "traditional": "金智媛",
+    "en": "KIM JI WON",
+    "group": "KIM JI WON"
+  },
+  {
+    "path": "shownu_sign_1",
+    "simplified": "孙贤祐",
+    "traditional": "孫賢祐",
+    "en": "SHOWNU",
+    "group": "MONSTA X"
+  },
+  {
+    "path": "monstax_minhyuk_sign_1",
+    "simplified": "李玟赫",
+    "traditional": "李玟赫",
+    "en": "MINHYUK",
+    "group": "MONSTA X"
+  },
+  {
+    "path": "kihyun_sign_1",
+    "simplified": "柳基现",
+    "traditional": "柳基現",
+    "en": "KIHYUN",
+    "group": "MONSTA X"
+  },
+  {
+    "path": "hyungwon_sign_1",
+    "simplified": "蔡亨愿",
+    "traditional": "蔡亨願",
+    "en": "HYUNGWON",
+    "group": "MONSTA X"
+  },
+  {
+    "path": "joohoney_sign_1",
+    "simplified": "李周宪",
+    "traditional": "李周憲",
+    "en": "JOOHONEY",
+    "group": "MONSTA X"
+  },
+  {
+    "path": "im_sign_1",
+    "simplified": "任创均",
+    "traditional": "任創均",
+    "en": "I.M",
+    "group": "MONSTA X"
+  },
+  {
+    "path": "k_sign_1",
+    "simplified": "古贺祐大",
+    "traditional": "古賀祐大",
+    "en": "K",
+    "group": "&TEAM"
+  },
+  {
+    "path": "fuma_sign_1",
+    "simplified": "村田风雅",
+    "traditional": "村田風雅",
+    "en": "FUMA",
+    "group": "&TEAM"
+  },
+  {
+    "path": "nicholas_sign_1",
+    "simplified": "王奕翔",
+    "traditional": "王奕翔",
+    "en": "NICHOLAS",
+    "group": "&TEAM"
+  },
+  {
+    "path": "ej_sign_1",
+    "simplified": "边义州",
+    "traditional": "邊義州",
+    "en": "EJ",
+    "group": "&TEAM"
+  },
+  {
+    "path": "yuma_sign_1",
+    "simplified": "中耒田悠真",
+    "traditional": "中耒田悠真",
+    "en": "YUMA",
+    "group": "&TEAM"
+  },
+  {
+    "path": "jo_sign_1",
+    "simplified": "朝仓穰",
+    "traditional": "朝倉穰",
+    "en": "JO",
+    "group": "&TEAM"
+  },
+  {
+    "path": "harua_sign_1",
+    "simplified": "重田美琉爱",
+    "traditional": "重田美琉愛",
+    "en": "HARUA",
+    "group": "&TEAM"
+  },
+  {
+    "path": "taki_sign_1",
+    "simplified": "高山浬希",
+    "traditional": "高山浬希",
+    "en": "TAKI",
+    "group": "&TEAM"
+  },
+  {
+    "path": "maki_sign_1",
+    "simplified": "MAKI",
+    "traditional": "MAKI",
+    "en": "MAKI",
+    "group": "&TEAM"
+  },
+  {
+    "path": "byeonwooseok_sign_1",
+    "simplified": "边佑锡",
+    "traditional": "邊佑錫",
+    "en": "BYEON WOO SEOK",
+    "group": "BYEON WOO SEOK"
   }
 ]
