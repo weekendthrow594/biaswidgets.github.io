@@ -389,5 +389,14 @@
       "AND2BLE_header_4",
       "AND2BLE_header_5"
     ]
+  },
+  {
+    "id": "taeyeon",
+    "name": "TAEYEON",
+    "header": [
+      "TAEYEON_header_1",
+      "TAEYEON_header_2",
+      "TAEYEON_header_3"
+    ]
   }
 ]
