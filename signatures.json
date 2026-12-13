@@ -2062,35 +2062,35 @@
     "simplified": "ZEUS",
     "traditional": "ZEUS",
     "en": "ZEUS",
-    "group": "T1"
+    "group": "ZEUS"
   },
   {
     "path": "oner_sign_1",
     "simplified": "ONER",
     "traditional": "ONER",
     "en": "ONER",
-    "group": "T1"
+    "group": "ONER"
   },
   {
     "path": "faker_sign_1",
     "simplified": "FAKER",
     "traditional": "FAKER",
     "en": "FAKER",
-    "group": "T1"
+    "group": "FAKER"
   },
   {
     "path": "peyz_sign_1",
     "simplified": "PEYZ",
     "traditional": "PEYZ",
     "en": "PEYZ",
-    "group": "T1"
+    "group": "PEYZ"
   },
   {
     "path": "keria_sign_1",
     "simplified": "KERIA",
     "traditional": "KERIA",
     "en": "KERIA",
-    "group": "T1"
+    "group": "KERIA"
   },
   {
     "path": "sabrina_sign_1",
@@ -2475,70 +2475,70 @@
     "simplified": "DORAN",
     "traditional": "DORAN",
     "en": "DORAN",
-    "group": "DPLUS KIA"
+    "group": "DORAN"
   },
   {
     "path": "kanavi_sign_1",
     "simplified": "KANAVI",
     "traditional": "KANAVI",
     "en": "KANAVI",
-    "group": "DPLUS KIA"
+    "group": "KANAVI"
   },
   {
     "path": "showmaker_sign_1",
     "simplified": "SHOWMAKER",
     "traditional": "SHOWMAKER",
     "en": "SHOWMAKER",
-    "group": "DPLUS KIA"
+    "group": "SHOWMAKER"
   },
   {
     "path": "smash_sign_1",
     "simplified": "SMASH",
     "traditional": "SMASH",
     "en": "SMASH",
-    "group": "DPLUS KIA"
+    "group": "SMASH"
   },
   {
     "path": "delight_sign_1",
     "simplified": "DELIGHT",
     "traditional": "DELIGHT",
     "en": "DELIGHT",
-    "group": "DPLUS KIA"
+    "group": "DELIGHT"
   },
   {
     "path": "siwoo_sign_1",
     "simplified": "SIWOO",
     "traditional": "SIWOO",
     "en": "SIWOO",
-    "group": "GEN.G"
+    "group": "SIWOO"
   },
   {
     "path": "sharvel_sign_1",
     "simplified": "SHARVEL",
     "traditional": "SHARVEL",
     "en": "SHARVEL",
-    "group": "GEN.G"
+    "group": "SHARVEL"
   },
   {
     "path": "chovy_sign_1",
     "simplified": "CHOVY",
     "traditional": "CHOVY",
     "en": "CHOVY",
-    "group": "GEN.G"
+    "group": "CHOVY"
   },
   {
     "path": "ruler_sign_1",
     "simplified": "RULER",
     "traditional": "RULER",
     "en": "RULER",
-    "group": "GEN.G"
+    "group": "RULER"
   },
   {
     "path": "cloud_sign_1",
     "simplified": "CLOUD",
     "traditional": "CLOUD",
     "en": "CLOUD",
-    "group": "GEN.G"
+    "group": "CLOUD"
   },
   {
     "path": "viper_sign_1",
@@ -2594,35 +2594,35 @@
     "simplified": "KIIN",
     "traditional": "KIIN",
     "en": "KIIN",
-    "group": "HLE"
+    "group": "KIIN"
   },
   {
     "path": "canyon_sign_1",
     "simplified": "CANYON",
     "traditional": "CANYON",
     "en": "CANYON",
-    "group": "HLE"
+    "group": "CANYON"
   },
   {
     "path": "zeka_sign_1",
     "simplified": "ZEKA",
     "traditional": "ZEKA",
     "en": "ZEKA",
-    "group": "HLE"
+    "group": "ZEKA"
   },
   {
     "path": "gumayusi_sign_1",
     "simplified": "GUMAYUSI",
     "traditional": "GUMAYUSI",
     "en": "GUMAYUSI",
-    "group": "HLE"
+    "group": "GUMAYUSI"
   },
   {
     "path": "career_sign_1",
     "simplified": "CAREER",
     "traditional": "CAREER",
     "en": "CAREER",
-    "group": "HLE"
+    "group": "CAREER"
   },
   {
     "path": "sungkyu_sign_1",
