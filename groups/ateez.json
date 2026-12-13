@@ -7,32 +7,6 @@
       "name": "TODAY",
       "quotes": [
         {
-          "id": "q_477",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "You've come so far on this long journey. I hope you get great results.\nATEEZ will always be cheering you on!",
-              "subtitle": "YUNHO | 2027 CSAT Encouragement"
-            },
-            "zh-Hans": {
-              "title": "「你已经走过了这段漫长的旅程，希望你能取得好成绩\nATEEZ会一直为你加油！」",
-              "subtitle": "- 丁润浩 2027 高考应援"
-            },
-            "zh-Hant": {
-              "title": "「你已經走過了這段漫長的旅程，希望你能取得好成績\nATEEZ會一直為你加油！」",
-              "subtitle": "- 丁潤浩 2027 高考應援"
-            },
-            "es": {
-              "title": "Has recorrido un largo camino. Espero que obtengas excelentes resultados.\n¡ATEEZ siempre te estará animando!",
-              "subtitle": "YUNHO | Mensaje de ánimo para el CSAT 2027"
-            },
-            "pt": {
-              "title": "Você percorreu um longo caminho. Espero que consiga ótimos resultados.\nO ATEEZ sempre vai torcer por você!",
-              "subtitle": "YUNHO | Mensagem de apoio para o CSAT 2027"
-            }
-          }
-        },
-        {
           "id": "q_474",
           "emojiPath": "",
           "i18n": {
@@ -81,32 +55,6 @@
             "pt": {
               "title": "Seu esforço já te deixou um passo mais perto do sucesso!",
               "subtitle": "SAN | Mensagem de apoio para o CSAT 2027"
-            }
-          }
-        },
-        {
-          "id": "q_472",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "All your hard work has brought you this far, and it will surely bear fruit.",
-              "subtitle": "WOOYOUNG | 2027 CSAT Encouragement"
-            },
-            "zh-Hans": {
-              "title": "「你所有的努力都让你走到了今天，它们终将结出硕果」",
-              "subtitle": "- 郑友荣 2027 高考应援"
-            },
-            "zh-Hant": {
-              "title": "「你所有的努力都讓你走到了今天，它們終將結出碩果」",
-              "subtitle": "- 鄭友榮 2027 高考應援"
-            },
-            "es": {
-              "title": "Todo tu esfuerzo te ha traído hasta aquí, y sin duda dará sus frutos.",
-              "subtitle": "WOOYOUNG | Mensaje de ánimo para el CSAT 2027"
-            },
-            "pt": {
-              "title": "Todo o seu esforço te trouxe até aqui e certamente dará frutos.",
-              "subtitle": "WOOYOUNG | Mensagem de apoio para o CSAT 2027"
             }
           }
         },
@@ -161,21 +109,61 @@
               "subtitle": "SEONGHWA | Mensagem de apoio para o CSAT 2027"
             }
           }
-        }
-      ],
-      "countdowns": [
+        },
         {
-          "id": "c_010",
+          "id": "q_477",
           "emojiPath": "",
-          "beginDateStr": "2026/09/19",
-          "endDateStr": "2026/12/5",
           "i18n": {
+            "en": {
+              "title": "You've come so far on this long journey. I hope you get great results.\nATEEZ will always be cheering you on!",
+              "subtitle": "YUNHO | 2027 CSAT Encouragement"
+            },
+            "zh-Hans": {
+              "title": "「你已经走过了这段漫长的旅程，希望你能取得好成绩\nATEEZ会一直为你加油！」",
+              "subtitle": "- 丁润浩 2027 高考应援"
+            },
             "zh-Hant": {
-              "title": "AAA"
+              "title": "「你已經走過了這段漫長的旅程，希望你能取得好成績\nATEEZ會一直為你加油！」",
+              "subtitle": "- 丁潤浩 2027 高考應援"
+            },
+            "es": {
+              "title": "Has recorrido un largo camino. Espero que obtengas excelentes resultados.\n¡ATEEZ siempre te estará animando!",
+              "subtitle": "YUNHO | Mensaje de ánimo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Você percorreu um longo caminho. Espero que consiga ótimos resultados.\nO ATEEZ sempre vai torcer por você!",
+              "subtitle": "YUNHO | Mensagem de apoio para o CSAT 2027"
+            }
+          }
+        },
+        {
+          "id": "q_472",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "All your hard work has brought you this far, and it will surely bear fruit.",
+              "subtitle": "WOOYOUNG | 2027 CSAT Encouragement"
+            },
+            "zh-Hans": {
+              "title": "「你所有的努力都让你走到了今天，它们终将结出硕果」",
+              "subtitle": "- 郑友荣 2027 高考应援"
+            },
+            "zh-Hant": {
+              "title": "「你所有的努力都讓你走到了今天，它們終將結出碩果」",
+              "subtitle": "- 鄭友榮 2027 高考應援"
+            },
+            "es": {
+              "title": "Todo tu esfuerzo te ha traído hasta aquí, y sin duda dará sus frutos.",
+              "subtitle": "WOOYOUNG | Mensaje de ánimo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Todo o seu esforço te trouxe até aqui e certamente dará frutos.",
+              "subtitle": "WOOYOUNG | Mensagem de apoio para o CSAT 2027"
             }
           }
         }
-      ]
+      ],
+      "countdowns": []
     },
     {
       "id": "ateez_hongjoong",
@@ -449,19 +437,7 @@
           }
         }
       ],
-      "countdowns": [
-        {
-          "id": "c_011",
-          "emojiPath": "",
-          "beginDateStr": "2026/09/19",
-          "endDateStr": "2026/12/6",
-          "i18n": {
-            "zh-Hant": {
-              "title": "AAA"
-            }
-          }
-        }
-      ]
+      "countdowns": []
     },
     {
       "id": "ateez_yunho",
@@ -697,32 +673,6 @@
           }
         },
         {
-          "id": "q_128",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "Even if you're already good at something, don't become complacent. Keep working hard to become a better version of yourself. Those are the people I admire the most.",
-              "subtitle": "YEOSANG, Singles interview"
-            },
-            "zh-Hans": {
-              "title": "「即使已经很擅长一件事，也不要因此自满，而是持续努力，让自己变得更好。这样的人最值得敬佩。」",
-              "subtitle": "- 姜吕尚《Singles》专访"
-            },
-            "zh-Hant": {
-              "title": "「即使已經很擅長一件事，也不要因此自滿，而是持續努力，讓自己變得更好。這樣的人最值得敬佩。」",
-              "subtitle": "- 姜呂尚《Singles》專訪"
-            },
-            "es": {
-              "title": "Aunque ya seas bueno en algo, no te conformes. Sigue esforzándote para convertirte en una mejor versión de ti mismo. Esas son las personas que más admiro.",
-              "subtitle": "YEOSANG"
-            },
-            "pt": {
-              "title": "Mesmo que você já seja bom em alguma coisa, não se acomode. Continue se esforçando para se tornar uma versão melhor de si mesmo. São essas as pessoas que mais admiro.",
-              "subtitle": "YEOSANG"
-            }
-          }
-        },
-        {
           "id": "q_475",
           "emojiPath": "",
           "i18n": {
@@ -745,6 +695,32 @@
             "pt": {
               "title": "Cuide bem de você antes da prova. Todo o seu esforço será recompensado.",
               "subtitle": "YEOSANG | Mensagem de apoio para o CSAT 2027"
+            }
+          }
+        },
+        {
+          "id": "q_128",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Even if you're already good at something, don't become complacent. Keep working hard to become a better version of yourself. Those are the people I admire the most.",
+              "subtitle": "YEOSANG, Singles interview"
+            },
+            "zh-Hans": {
+              "title": "「即使已经很擅长一件事，也不要因此自满，而是持续努力，让自己变得更好。这样的人最值得敬佩。」",
+              "subtitle": "- 姜吕尚《Singles》专访"
+            },
+            "zh-Hant": {
+              "title": "「即使已經很擅長一件事，也不要因此自滿，而是持續努力，讓自己變得更好。這樣的人最值得敬佩。」",
+              "subtitle": "- 姜呂尚《Singles》專訪"
+            },
+            "es": {
+              "title": "Aunque ya seas bueno en algo, no te conformes. Sigue esforzándote para convertirte en una mejor versión de ti mismo. Esas son las personas que más admiro.",
+              "subtitle": "YEOSANG"
+            },
+            "pt": {
+              "title": "Mesmo que você já seja bom em alguma coisa, não se acomode. Continue se esforçando para se tornar uma versão melhor de si mesmo. São essas as pessoas que mais admiro.",
+              "subtitle": "YEOSANG"
             }
           }
         }
@@ -800,32 +776,6 @@
           }
         },
         {
-          "id": "q_391",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "I only have this one tattoo, and I've never regretted it.",
-              "subtitle": "SAN | 10/13/26 YouTube Salon Drip"
-            },
-            "zh-Hans": {
-              "title": "「我身上只有这一个纹身，从来没有后悔过。」",
-              "subtitle": "- 崔伞 2026.10.13 YouTube《Salon Drip》"
-            },
-            "zh-Hant": {
-              "title": "「我身上只有這一個紋身，從來沒有後悔過。」",
-              "subtitle": "- 崔傘 2026.10.13 YouTube《Salon Drip》"
-            },
-            "es": {
-              "title": "Solo tengo este tatuaje y nunca me he arrepentido de hacérmelo.",
-              "subtitle": "SAN | 13/10/26 YouTube Salon Drip"
-            },
-            "pt": {
-              "title": "Só tenho essa tatuagem e nunca me arrependi de tê-la feito.",
-              "subtitle": "SAN | 13/10/26 YouTube Salon Drip"
-            }
-          }
-        },
-        {
           "id": "q_476",
           "emojiPath": "",
           "i18n": {
@@ -848,6 +798,32 @@
             "pt": {
               "title": "Seu esforço já te deixou um passo mais perto do sucesso!",
               "subtitle": "SAN | Mensagem de apoio para o CSAT 2027"
+            }
+          }
+        },
+        {
+          "id": "q_391",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I only have this one tattoo, and I've never regretted it.",
+              "subtitle": "SAN | 10/13/26 YouTube Salon Drip"
+            },
+            "zh-Hans": {
+              "title": "「我身上只有这一个纹身，从来没有后悔过。」",
+              "subtitle": "- 崔伞 2026.10.13 YouTube《Salon Drip》"
+            },
+            "zh-Hant": {
+              "title": "「我身上只有這一個紋身，從來沒有後悔過。」",
+              "subtitle": "- 崔傘 2026.10.13 YouTube《Salon Drip》"
+            },
+            "es": {
+              "title": "Solo tengo este tatuaje y nunca me he arrepentido de hacérmelo.",
+              "subtitle": "SAN | 13/10/26 YouTube Salon Drip"
+            },
+            "pt": {
+              "title": "Só tenho essa tatuagem e nunca me arrependi de tê-la feito.",
+              "subtitle": "SAN | 13/10/26 YouTube Salon Drip"
             }
           }
         }
@@ -955,19 +931,7 @@
           }
         }
       ],
-      "countdowns": [
-        {
-          "id": "c_011",
-          "emojiPath": "",
-          "beginDateStr": "2026/09/19",
-          "endDateStr": "2026/12/6",
-          "i18n": {
-            "zh-Hant": {
-              "title": "AAA"
-            }
-          }
-        }
-      ]
+      "countdowns": []
     },
     {
       "id": "ateez_wooyoung",
@@ -1044,19 +1008,7 @@
           }
         }
       ],
-      "countdowns": [
-        {
-          "id": "c_011",
-          "emojiPath": "",
-          "beginDateStr": "2026/09/19",
-          "endDateStr": "2026/12/6",
-          "i18n": {
-            "zh-Hant": {
-              "title": "AAA"
-            }
-          }
-        }
-      ]
+      "countdowns": []
     },
     {
       "id": "ateez_jongho",

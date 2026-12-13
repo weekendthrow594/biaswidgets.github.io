@@ -33,28 +33,28 @@
           }
         },
         {
-          "id": "q_497",
+          "id": "q_495",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "As the bond between CORTIS and COER grows deeper and stronger, I feel more connected and believe we bring out the best in each other.",
-              "subtitle": "KEONHO |Weverse · COER 1st Anniversary"
+              "title": "If we've made COER smile even once over the past year, I think that alone would make me truly happy.",
+              "subtitle": "JUHOON |Weverse · COER 1st Anniversary"
             },
             "zh-Hans": {
-              "title": "「随着 CORTIS 和 COER 之间的关系越来越深厚、越来越稳固，我感受到了更深层次的羁绊，也觉得这对我们和 COER 彼此都带来了很棒的正向影响。」",
-              "subtitle": "- 安乾镐 WVS COER 一周年"
+              "title": "「这一年一路走来，只要我们哪怕有一次让 COER 们露出了笑容，我想光凭这一点我就会觉得很幸福了」",
+              "subtitle": "- 金主训 WVS COER 一周年"
             },
             "zh-Hant": {
-              "title": "「隨著 CORTIS 和 COER 之間的關係越來越深厚、越來越穩固，我感受到了更深層次的羈絆，也覺得這對我們和 COER 彼此都帶來了很棒的正向影響。」",
-              "subtitle": "- 安乾鎬 WVS COER 一週年"
+              "title": "「這一年一路走來，只要我們哪怕有一次讓 COER 們露出了笑容，我想光憑這一點我就會覺得很幸福了」",
+              "subtitle": "- 金主訓 WVS COER 一週年"
             },
             "es": {
-              "title": "A medida que el vínculo entre CORTIS y COER se hace más profundo y fuerte, siento una mayor conexión y creo que nos influimos positivamente.",
-              "subtitle": "KEONHO |Weverse · 1.er aniversario de COER"
+              "title": "Si hemos hecho sonreír a COER aunque sea una vez durante este año, creo que eso por sí solo me haría muy feliz.",
+              "subtitle": "JUHOON |Weverse · 1.er aniversario de COER"
             },
             "pt": {
-              "title": "À medida que o vínculo entre CORTIS e COER se torna mais profundo e forte, sinto uma conexão maior e acredito que fazemos bem uns aos outros.",
-              "subtitle": "KEONHO |Weverse · 1º aniversário do COER"
+              "title": "Se conseguimos fazer COER sorrir pelo menos uma vez neste ano, acho que só isso já me faria muito feliz.",
+              "subtitle": "JUHOON |Weverse · 1º aniversário do COER"
             }
           }
         },
@@ -85,28 +85,28 @@
           }
         },
         {
-          "id": "q_495",
+          "id": "q_497",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "If we've made COER smile even once over the past year, I think that alone would make me truly happy.",
-              "subtitle": "JUHOON |Weverse · COER 1st Anniversary"
+              "title": "As the bond between CORTIS and COER grows deeper and stronger, I feel more connected and believe we bring out the best in each other.",
+              "subtitle": "KEONHO |Weverse · COER 1st Anniversary"
             },
             "zh-Hans": {
-              "title": "「这一年一路走来，只要我们哪怕有一次让 COER 们露出了笑容，我想光凭这一点我就会觉得很幸福了」",
-              "subtitle": "- 金主训 WVS COER 一周年"
+              "title": "「随着 CORTIS 和 COER 之间的关系越来越深厚、越来越稳固，我感受到了更深层次的羁绊，也觉得这对我们和 COER 彼此都带来了很棒的正向影响。」",
+              "subtitle": "- 安乾镐 WVS COER 一周年"
             },
             "zh-Hant": {
-              "title": "「這一年一路走來，只要我們哪怕有一次讓 COER 們露出了笑容，我想光憑這一點我就會覺得很幸福了」",
-              "subtitle": "- 金主訓 WVS COER 一週年"
+              "title": "「隨著 CORTIS 和 COER 之間的關係越來越深厚、越來越穩固，我感受到了更深層次的羈絆，也覺得這對我們和 COER 彼此都帶來了很棒的正向影響。」",
+              "subtitle": "- 安乾鎬 WVS COER 一週年"
             },
             "es": {
-              "title": "Si hemos hecho sonreír a COER aunque sea una vez durante este año, creo que eso por sí solo me haría muy feliz.",
-              "subtitle": "JUHOON |Weverse · 1.er aniversario de COER"
+              "title": "A medida que el vínculo entre CORTIS y COER se hace más profundo y fuerte, siento una mayor conexión y creo que nos influimos positivamente.",
+              "subtitle": "KEONHO |Weverse · 1.er aniversario de COER"
             },
             "pt": {
-              "title": "Se conseguimos fazer COER sorrir pelo menos uma vez neste ano, acho que só isso já me faria muito feliz.",
-              "subtitle": "JUHOON |Weverse · 1º aniversário do COER"
+              "title": "À medida que o vínculo entre CORTIS e COER se torna mais profundo e forte, sinto uma conexão maior e acredito que fazemos bem uns aos outros.",
+              "subtitle": "KEONHO |Weverse · 1º aniversário do COER"
             }
           }
         },
@@ -137,19 +137,7 @@
           }
         }
       ],
-      "countdowns": [
-        {
-          "id": "c_011",
-          "emojiPath": "",
-          "beginDateStr": "2026/09/19",
-          "endDateStr": "2026/12/6",
-          "i18n": {
-            "zh-Hant": {
-              "title": "AAA"
-            }
-          }
-        }
-      ]
+      "countdowns": []
     },
     {
       "id": "cortis_james",
@@ -234,32 +222,6 @@
           }
         },
         {
-          "id": "q_278",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "Hang in there, take care of yourself, eat well, and don't forget to spend a lazy day in bed doing nothing once in a while.",
-              "subtitle": "JAMES | ELLE India Interview"
-            },
-            "zh-Hans": {
-              "title": "「撑下去，好好照顾自己，好好吃饭，也别忘了偶尔耍赖在床上什么都不做」",
-              "subtitle": "- 赵雨凡 ELLE India 采访"
-            },
-            "zh-Hant": {
-              "title": "「撐下去，好好照顧自己，好好吃飯，也別忘了偶爾耍賴在床上什麼都不做」",
-              "subtitle": "- 趙雨凡 ELLE India 採訪"
-            },
-            "es": {
-              "title": "Resiste, cuídate, come bien y no olvides quedarte en cama sin hacer nada de vez en cuando.",
-              "subtitle": "JAMES | Entrevista con ELLE India"
-            },
-            "pt": {
-              "title": "Aguente firme, cuide de si, coma bem e não se esqueça de ficar na cama sem fazer nada de vez em quando.",
-              "subtitle": "JAMES | Entrevista à ELLE India"
-            }
-          }
-        },
-        {
           "id": "q_314",
           "emojiPath": "",
           "i18n": {
@@ -282,6 +244,32 @@
             "pt": {
               "title": "A beleza da vida está em buscar novos desafios para evoluir e nas experiências adquiridas ao longo do caminho.",
               "subtitle": "JAMES | 24/09/26 · Vogue Korea"
+            }
+          }
+        },
+        {
+          "id": "q_278",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Hang in there, take care of yourself, eat well, and don't forget to spend a lazy day in bed doing nothing once in a while.",
+              "subtitle": "JAMES | ELLE India Interview"
+            },
+            "zh-Hans": {
+              "title": "「撑下去，好好照顾自己，好好吃饭，也别忘了偶尔耍赖在床上什么都不做」",
+              "subtitle": "- 赵雨凡 ELLE India 采访"
+            },
+            "zh-Hant": {
+              "title": "「撐下去，好好照顧自己，好好吃飯，也別忘了偶爾耍賴在床上什麼都不做」",
+              "subtitle": "- 趙雨凡 ELLE India 採訪"
+            },
+            "es": {
+              "title": "Resiste, cuídate, come bien y no olvides quedarte en cama sin hacer nada de vez en cuando.",
+              "subtitle": "JAMES | Entrevista con ELLE India"
+            },
+            "pt": {
+              "title": "Aguente firme, cuide de si, coma bem e não se esqueça de ficar na cama sem fazer nada de vez em quando.",
+              "subtitle": "JAMES | Entrevista à ELLE India"
             }
           }
         },

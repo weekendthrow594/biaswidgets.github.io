@@ -35,19 +35,7 @@
           }
         }
       ],
-      "countdowns": [
-        {
-          "id": "c_010",
-          "emojiPath": "",
-          "beginDateStr": "2026/09/19",
-          "endDateStr": "2026/12/5",
-          "i18n": {
-            "zh-Hant": {
-              "title": "AAA"
-            }
-          }
-        }
-      ]
+      "countdowns": []
     },
     {
       "id": "riize_Shotaro",

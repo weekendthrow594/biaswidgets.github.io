@@ -42,7 +42,7 @@
             },
             "zh-Hans": {
               "title": "「我不会把完美放在第一位。\n最重要的是，不要让未来的自己留下遗憾」",
-              "subtitle": "吴海嫄 2024.01.15 allkpop"
+              "subtitle": "- 吴海嫄 2024.01.15 allkpop"
             },
             "zh-Hant": {
               "title": "「我不會把完美放在第一位。\n最重要的是，不要讓未來的自己留下遺憾」",
@@ -68,11 +68,11 @@
             },
             "zh-Hans": {
               "title": "「走出熟悉的环境，再向前迈进一步吧」",
-              "subtitle": "- 金智羽 2026.02.25《W Korea》"
+              "subtitle": "- 金智佑 2026.02.25《W Korea》"
             },
             "zh-Hant": {
               "title": "「走出熟悉的環境，再向前邁進一步吧」",
-              "subtitle": "- 金智羽 2026.02.25《W Korea》"
+              "subtitle": "- 金智佑 2026.02.25《W Korea》"
             },
             "es": {
               "title": "Sal de tu entorno familiar y da un paso más hacia adelante.",
@@ -111,32 +111,6 @@
           }
         },
         {
-          "id": "q_330",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "Believe in yourself and try to stay grounded. Don’t worry too much about what other people say.",
-              "subtitle": "LILY | 11/10/22 ELLE"
-            },
-            "zh-Hans": {
-              "title": "「相信自己，试着保持平常心。\n不要太在意别人怎么说」",
-              "subtitle": "- LILY 2022.11.10《ELLE》"
-            },
-            "zh-Hant": {
-              "title": "「相信自己，試著保持平常心。\n不要太在意別人怎麼說」",
-              "subtitle": "- LILY 2022.11.10《ELLE》"
-            },
-            "es": {
-              "title": "Cree en ti y trata de mantener la calma. No te preocupes demasiado por lo que digan los demás.",
-              "subtitle": "LILY | 11/10/22 ELLE"
-            },
-            "pt": {
-              "title": "Acredite em si mesmo e tente manter a calma. Não se preocupe demais com o que os outros dizem.",
-              "subtitle": "LILY | 11/10/22 ELLE"
-            }
-          }
-        },
-        {
           "id": "q_335",
           "emojiPath": "",
           "i18n": {
@@ -146,11 +120,11 @@
             },
             "zh-Hans": {
               "title": "「明天就是 NSWER 们的努力开花结果的日子了。\n不要给自己太大压力，调整好心态很重要」",
-              "subtitle": "- 张圭真"
+              "subtitle": "- 张圭珍"
             },
             "zh-Hant": {
               "title": "「明天就是 NSWER 們的努力開花結果的日子了。\n不要給自己太大壓力，調整好心態很重要」",
-              "subtitle": "- 張圭真"
+              "subtitle": "- 張圭珍"
             },
             "es": {
               "title": "Mañana será el día en que todo el esfuerzo de NSWER finalmente dará sus frutos. No te pongas demasiada presión. Es importante mantener una buena mentalidad.",
@@ -161,21 +135,35 @@
               "subtitle": "KYUJIN | 13/11/24"
             }
           }
-        }
-      ],
-      "countdowns": [
+        },
         {
-          "id": "c_011",
+          "id": "q_354",
           "emojiPath": "",
-          "beginDateStr": "2026/09/19",
-          "endDateStr": "2026/12/6",
           "i18n": {
+            "en": {
+              "title": "Every wrinkle represents more life experience. They simply show the world how much I’ve been through. Girls, growing older doesn’t mean you have to stop loving what you love. I hope I can keep singing and dancing for a long, long time.",
+              "subtitle": "LILY"
+            },
+            "zh-Hans": {
+              "title": "「每一条皱纹都是生命赋予的更多阅历，她们只是向世界展示我经历了多少。 \n女孩们，衰老不意味着停止热爱，我希望我能长久地唱歌跳舞」",
+              "subtitle": "- 朴莉莉"
+            },
             "zh-Hant": {
-              "title": "AAA"
+              "title": "「每一條皺紋都是生命賦予的更多閱歷，她們只是向世界展示我經歷了多少。 \n女孩們，衰老不意味著停止熱愛，我希望我能長久地唱歌跳舞」",
+              "subtitle": "- 朴莉莉"
+            },
+            "es": {
+              "title": "Cada arruga representa más experiencias de vida. Simplemente le muestran al mundo todo lo que he vivido. Chicas, envejecer no significa dejar de amar lo que aman. Espero poder seguir cantando y bailando durante mucho, mucho tiempo.",
+              "subtitle": "LILY"
+            },
+            "pt": {
+              "title": "Cada arruga representa más experiencias de vida. Simplemente le muestran al mundo todo lo que he vivido. Chicas, envejecer no significa dejar de amar lo que aman. Espero poder seguir cantando y bailando durante mucho, mucho tiempo.",
+              "subtitle": "LILY"
             }
           }
         }
-      ]
+      ],
+      "countdowns": []
     },
     {
       "id": "nmixx_lily",
@@ -191,11 +179,11 @@
             },
             "zh-Hans": {
               "title": "「相信自己，试着保持平常心。\n不要太在意别人怎么说」",
-              "subtitle": "- LILY 2022.11.10《ELLE》"
+              "subtitle": "- 朴莉莉 2022.11.10《ELLE》"
             },
             "zh-Hant": {
               "title": "「相信自己，試著保持平常心。\n不要太在意別人怎麼說」",
-              "subtitle": "- LILY 2022.11.10《ELLE》"
+              "subtitle": "- 朴莉莉 2022.11.10《ELLE》"
             },
             "es": {
               "title": "Cree en ti y trata de mantener la calma. No te preocupes demasiado por lo que digan los demás.",
@@ -204,6 +192,32 @@
             "pt": {
               "title": "Acredite em si mesmo e tente manter a calma. Não se preocupe demais com o que os outros dizem.",
               "subtitle": "LILY | 11/10/22 ELLE"
+            }
+          }
+        },
+        {
+          "id": "q_354",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Every wrinkle represents more life experience. They simply show the world how much I’ve been through. Girls, growing older doesn’t mean you have to stop loving what you love. I hope I can keep singing and dancing for a long, long time.",
+              "subtitle": "LILY"
+            },
+            "zh-Hans": {
+              "title": "「每一条皱纹都是生命赋予的更多阅历，她们只是向世界展示我经历了多少。 \n女孩们，衰老不意味着停止热爱，我希望我能长久地唱歌跳舞」",
+              "subtitle": "- 朴莉莉"
+            },
+            "zh-Hant": {
+              "title": "「每一條皺紋都是生命賦予的更多閱歷，她們只是向世界展示我經歷了多少。 \n女孩們，衰老不意味著停止熱愛，我希望我能長久地唱歌跳舞」",
+              "subtitle": "- 朴莉莉"
+            },
+            "es": {
+              "title": "Cada arruga representa más experiencias de vida. Simplemente le muestran al mundo todo lo que he vivido. Chicas, envejecer no significa dejar de amar lo que aman. Espero poder seguir cantando y bailando durante mucho, mucho tiempo.",
+              "subtitle": "LILY"
+            },
+            "pt": {
+              "title": "Cada arruga representa más experiencias de vida. Simplemente le muestran al mundo todo lo que he vivido. Chicas, envejecer no significa dejar de amar lo que aman. Espero poder seguir cantando y bailando durante mucho, mucho tiempo.",
+              "subtitle": "LILY"
             }
           }
         }
@@ -224,7 +238,7 @@
             },
             "zh-Hans": {
               "title": "「我不会把完美放在第一位。\n最重要的是，不要让未来的自己留下遗憾」",
-              "subtitle": "吴海嫄 2024.01.15 allkpop"
+              "subtitle": "- 吴海嫄 2024.01.15 allkpop"
             },
             "zh-Hant": {
               "title": "「我不會把完美放在第一位。\n最重要的是，不要讓未來的自己留下遺憾」",
@@ -427,11 +441,11 @@
             },
             "zh-Hans": {
               "title": "「走出熟悉的环境，再向前迈进一步吧」",
-              "subtitle": "- 金智羽 2026.02.25《W Korea》"
+              "subtitle": "- 金智佑 2026.02.25《W Korea》"
             },
             "zh-Hant": {
               "title": "「走出熟悉的環境，再向前邁進一步吧」",
-              "subtitle": "- 金智羽 2026.02.25《W Korea》"
+              "subtitle": "- 金智佑 2026.02.25《W Korea》"
             },
             "es": {
               "title": "Sal de tu entorno familiar y da un paso más hacia adelante.",
@@ -460,11 +474,11 @@
             },
             "zh-Hans": {
               "title": "「明天就是 NSWER 们的努力开花结果的日子了。\n不要给自己太大压力，调整好心态很重要」",
-              "subtitle": "- 张圭真"
+              "subtitle": "- 张圭珍"
             },
             "zh-Hant": {
               "title": "「明天就是 NSWER 們的努力開花結果的日子了。\n不要給自己太大壓力，調整好心態很重要」",
-              "subtitle": "- 張圭真"
+              "subtitle": "- 張圭珍"
             },
             "es": {
               "title": "Mañana será el día en que todo el esfuerzo de NSWER finalmente dará sus frutos. No te pongas demasiada presión. Es importante mantener una buena mentalidad.",

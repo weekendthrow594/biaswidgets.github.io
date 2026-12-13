@@ -59,6 +59,58 @@
           }
         },
         {
+          "id": "q_440",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Emotions can't be fully defined by familiar words. Even within happiness and sadness, there are feelings without names.",
+              "subtitle": "HAN | 10/26/26 · DAZED Korea"
+            },
+            "zh-Hans": {
+              "title": "「情感不是用我们熟悉的词语就能完全定义的。即使在幸福与悲伤之中，也有许多还没有名字的情绪。」",
+              "subtitle": "- 韩知城 2026.10.26 · DAZED Korea"
+            },
+            "zh-Hant": {
+              "title": "「情感不是用我們熟悉的詞語就能完全定義的。即使在幸福與悲傷之中，也有許多還沒有名字的情緒。」",
+              "subtitle": "- 韓知城 2026.10.26 · DAZED Korea"
+            },
+            "es": {
+              "title": "Las emociones no se definen solo con palabras conocidas. Incluso entre la felicidad y la tristeza, hay sentimientos sin nombre.",
+              "subtitle": "HAN | 26/10/26 · DAZED Korea"
+            },
+            "pt": {
+              "title": "As emoções não cabem nas palavras que conhecemos. Mesmo entre a felicidade e a tristeza, há sentimentos sem nome.",
+              "subtitle": "HAN | 26/10/26 · DAZED Korea"
+            }
+          }
+        },
+        {
+          "id": "q_438",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Even if the results aren't great, I still want to keep creating because it's what I truly want to do.",
+              "subtitle": "HYUNJIN | 10/23/26 · Esquire Korea"
+            },
+            "zh-Hans": {
+              "title": "「即使最后没有做出很好的成果，我还是想继续创作，因为这本来就是我想做的事。」",
+              "subtitle": "- 黄铉辰 2026.10.23 · Esquire Korea ·"
+            },
+            "zh-Hant": {
+              "title": "「即使最後沒有做出很好的成果，我還是想繼續創作，因為這本來就是我想做的事。」",
+              "subtitle": "- 黃鉉辰 2026.10.23 · Esquire Korea ·"
+            },
+            "es": {
+              "title": "Aunque el resultado no sea bueno, quiero seguir creando porque es lo que realmente deseo hacer.",
+              "subtitle": "HYUNJIN | 23/10/26 · Esquire Korea"
+            },
+            "pt": {
+              "title": "Mesmo que o resultado não seja bom, quero continuar criando porque é isso que realmente desejo fazer.",
+              "subtitle": "HYUNJIN | 23/10/26 · Esquire Korea"
+            }
+          }
+        },
+        {
           "id": "q_437",
           "emojiPath": "",
           "i18n": {
@@ -109,93 +161,9 @@
               "subtitle": "LEE KNOW | 27/10/26 · W Korea"
             }
           }
-        },
-        {
-          "id": "q_438",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "Even if the results aren't great, I still want to keep creating because it's what I truly want to do.",
-              "subtitle": "HYUNJIN | 10/23/26 · Esquire Korea"
-            },
-            "zh-Hans": {
-              "title": "「即使最后没有做出很好的成果，我还是想继续创作，因为这本来就是我想做的事。」",
-              "subtitle": "- 黄铉辰 2026.10.23 · Esquire Korea ·"
-            },
-            "zh-Hant": {
-              "title": "「即使最後沒有做出很好的成果，我還是想繼續創作，因為這本來就是我想做的事。」",
-              "subtitle": "- 黃鉉辰 2026.10.23 · Esquire Korea ·"
-            },
-            "es": {
-              "title": "Aunque el resultado no sea bueno, quiero seguir creando porque es lo que realmente deseo hacer.",
-              "subtitle": "HYUNJIN | 23/10/26 · Esquire Korea"
-            },
-            "pt": {
-              "title": "Mesmo que o resultado não seja bom, quero continuar criando porque é isso que realmente desejo fazer.",
-              "subtitle": "HYUNJIN | 23/10/26 · Esquire Korea"
-            }
-          }
-        },
-        {
-          "id": "q_440",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "Emotions can't be fully defined by familiar words. Even within happiness and sadness, there are feelings without names.",
-              "subtitle": "HAN | 10/26/26 · DAZED Korea"
-            },
-            "zh-Hans": {
-              "title": "「情感不是用我们熟悉的词语就能完全定义的。即使在幸福与悲伤之中，也有许多还没有名字的情绪。」",
-              "subtitle": "- 韩知城 2026.10.26 · DAZED Korea"
-            },
-            "zh-Hant": {
-              "title": "「情感不是用我們熟悉的詞語就能完全定義的。即使在幸福與悲傷之中，也有許多還沒有名字的情緒。」",
-              "subtitle": "- 韓知城 2026.10.26 · DAZED Korea"
-            },
-            "es": {
-              "title": "Las emociones no se definen solo con palabras conocidas. Incluso entre la felicidad y la tristeza, hay sentimientos sin nombre.",
-              "subtitle": "HAN | 26/10/26 · DAZED Korea"
-            },
-            "pt": {
-              "title": "As emoções não cabem nas palavras que conhecemos. Mesmo entre a felicidade e a tristeza, há sentimentos sem nome.",
-              "subtitle": "HAN | 26/10/26 · DAZED Korea"
-            }
-          }
         }
       ],
-      "countdowns": [
-        {
-          "id": "c_012",
-          "emojiPath": "",
-          "beginDateStr": "2026/09/4",
-          "endDateStr": "2026/12/5",
-          "i18n": {
-            "en": {
-              "title": "<RUN IT HONG KONG>"
-            },
-            "zh-Hans": {
-              "title": "<RUN IT HONG KONG>"
-            },
-            "zh-Hant": {
-              "title": "<RUN IT HONG KONG>"
-            }
-          }
-        },
-        {
-          "id": "c_013",
-          "emojiPath": "",
-          "beginDateStr": "2026/09/17",
-          "endDateStr": "2026/12/12",
-          "i18n": {
-            "en": {
-              "title": "＜RUN IT TAIPEI＞"
-            },
-            "zh-Hant": {
-              "title": "＜RUN IT TAIPEI＞"
-            }
-          }
-        }
-      ]
+      "countdowns": []
     },
     {
       "id": "skz_bangchan",
@@ -417,32 +385,6 @@
           }
         },
         {
-          "id": "q_437",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "Don't be afraid or keep worrying. Just take a brave step forward.",
-              "subtitle": "LEE KNOW | 10/27/26 · W Korea"
-            },
-            "zh-Hans": {
-              "title": "「不要害怕，也不要一直不安，先勇敢地向前冲吧。」",
-              "subtitle": "- 李旻浩 2026.10.27 · W Korera"
-            },
-            "zh-Hant": {
-              "title": "「不要害怕，也不要一直不安，先勇敢地向前衝吧。」",
-              "subtitle": "- 李旻浩 2026.10.27 · W Korera"
-            },
-            "es": {
-              "title": "No tengas miedo ni te preocupes tanto. Atrévete a dar el primer paso.",
-              "subtitle": "LEE KNOW | 27/10/26 · W Korea"
-            },
-            "pt": {
-              "title": "Não tenha medo nem fique tão ansioso. Dê o primeiro passo com coragem.",
-              "subtitle": "LEE KNOW | 27/10/26 · W Korea"
-            }
-          }
-        },
-        {
           "id": "q_149",
           "emojiPath": "",
           "i18n": {
@@ -465,6 +407,32 @@
             "pt": {
               "title": "Você foi muito bem. É lindo. Seja feliz.",
               "subtitle": "LEE KNOW"
+            }
+          }
+        },
+        {
+          "id": "q_437",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Don't be afraid or keep worrying. Just take a brave step forward.",
+              "subtitle": "LEE KNOW | 10/27/26 · W Korea"
+            },
+            "zh-Hans": {
+              "title": "「不要害怕，也不要一直不安，先勇敢地向前冲吧。」",
+              "subtitle": "- 李旻浩 2026.10.27 · W Korera"
+            },
+            "zh-Hant": {
+              "title": "「不要害怕，也不要一直不安，先勇敢地向前衝吧。」",
+              "subtitle": "- 李旻浩 2026.10.27 · W Korera"
+            },
+            "es": {
+              "title": "No tengas miedo ni te preocupes tanto. Atrévete a dar el primer paso.",
+              "subtitle": "LEE KNOW | 27/10/26 · W Korea"
+            },
+            "pt": {
+              "title": "Não tenha medo nem fique tão ansioso. Dê o primeiro passo com coragem.",
+              "subtitle": "LEE KNOW | 27/10/26 · W Korea"
             }
           }
         },
