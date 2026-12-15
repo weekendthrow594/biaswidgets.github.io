@@ -2801,23 +2801,23 @@
   },
   {
     "path": "mikey_sign_1",
-    "simplified": "伍承庆",
-    "traditional": "伍承慶",
-    "en": "MIKEY",
-    "group": "ARKIS"
-  },
-  {
-    "path": "dawnie_sign_1",
     "simplified": "李东翰",
     "traditional": "李東翰",
     "en": "DAWNIE",
     "group": "ARKIS"
   },
   {
-    "path": "din_sign_1",
+    "path": "dawnie_sign_1",
     "simplified": "李定",
     "traditional": "李定",
     "en": "DIN",
+    "group": "ARKIS"
+  },
+  {
+    "path": "din_sign_1",
+    "simplified": "伍承庆",
+    "traditional": "伍承慶",
+    "en": "MIKEY",
     "group": "ARKIS"
   },
   {
@@ -2945,5 +2945,180 @@
     "traditional": "邊佑錫",
     "en": "BYEON WOO SEOK",
     "group": "BYEON WOO SEOK"
+  },
+  {
+    "path": "onew_sign_1",
+    "simplified": "李珍基",
+    "traditional": "李珍基",
+    "en": "ONEW",
+    "group": "SHINEE"
+  },
+  {
+    "path": "key_sign_1",
+    "simplified": "金起范",
+    "traditional": "金起範",
+    "en": "KEY",
+    "group": "SHINEE"
+  },
+  {
+    "path": "minho_sign_1",
+    "simplified": "崔珉豪",
+    "traditional": "崔珉豪",
+    "en": "MINHO",
+    "group": "SHINEE"
+  },
+  {
+    "path": "taemin_sign_1",
+    "simplified": "李泰民",
+    "traditional": "李泰民",
+    "en": "TAEMIN",
+    "group": "SHINEE"
+  },
+  {
+    "path": "irene_sign_1",
+    "simplified": "裴珠泫",
+    "traditional": "裴柱現",
+    "en": "IRENE",
+    "group": "RED VELVET"
+  },
+  {
+    "path": "seulgi_sign_1",
+    "simplified": "姜涩琪",
+    "traditional": "康瑟琪",
+    "en": "SEULGI",
+    "group": "RED VELVET"
+  },
+  {
+    "path": "wendy_sign_1",
+    "simplified": "孙承完",
+    "traditional": "孫承完",
+    "en": "WENDY",
+    "group": "RED VELVET"
+  },
+  {
+    "path": "joy_sign_1",
+    "simplified": "朴秀荣",
+    "traditional": "朴秀英",
+    "en": "JOY",
+    "group": "RED VELVET"
+  },
+  {
+    "path": "yeri_sign_1",
+    "simplified": "金艺琳",
+    "traditional": "金藝琳",
+    "en": "YERI",
+    "group": "RED VELVET"
+  },
+  {
+    "path": "hyeri_sign_1",
+    "simplified": "李惠利",
+    "traditional": "李惠利",
+    "en": "HYERI",
+    "group": "HYERI"
+  },
+  {
+    "path": "goyounjung_sign_1",
+    "simplified": "高允真",
+    "traditional": "高允貞",
+    "en": "GO YOUN JUNG",
+    "group": "GO YOUN JUNG"
+  },
+  {
+    "path": "seoho_sign_1",
+    "simplified": "李抒澔",
+    "traditional": "李抒澔",
+    "en": "SEOHO",
+    "group": "ONEUS"
+  },
+  {
+    "path": "leedo_sign_1",
+    "simplified": "金建学",
+    "traditional": "金建學",
+    "en": "LEEDO",
+    "group": "ONEUS"
+  },
+  {
+    "path": "keonhee_sign_1",
+    "simplified": "李建熙",
+    "traditional": "李建熙",
+    "en": "KEONHEE",
+    "group": "ONEUS"
+  },
+  {
+    "path": "hwanwoong_sign_1",
+    "simplified": "吕焕雄",
+    "traditional": "呂煥雄",
+    "en": "HWANWOONG",
+    "group": "ONEUS"
+  },
+  {
+    "path": "xion_sign_1",
+    "simplified": "孙东柱",
+    "traditional": "孫東柱",
+    "en": "XION",
+    "group": "ONEUS"
+  },
+  {
+    "path": "jihyun_sign_1",
+    "simplified": "崔智现",
+    "traditional": "崔智現",
+    "en": "JIHYUN",
+    "group": "HEART OF WOMAN"
+  },
+  {
+    "path": "chaei_sign_1",
+    "simplified": "尹秀寅",
+    "traditional": "尹秀寅",
+    "en": "CHAEI",
+    "group": "HEART OF WOMAN"
+  },
+  {
+    "path": "ayne_sign_1",
+    "simplified": "韩静妍",
+    "traditional": "韓靜妍",
+    "en": "AYNE",
+    "group": "HEART OF WOMAN"
+  },
+  {
+    "path": "liri_sign_1",
+    "simplified": "李多京",
+    "traditional": "李多京",
+    "en": "LIRI",
+    "group": "HEART OF WOMAN"
+  },
+  {
+    "path": "liuyin_sign_1",
+    "simplified": "潘柳尹",
+    "traditional": "潘柳尹",
+    "en": "LIUYIN",
+    "group": "HEART OF WOMAN"
+  },
+  {
+    "path": "zhouyiran_sign_1",
+    "simplified": "周翊然",
+    "traditional": "周翊然",
+    "en": "ZHOU YIRAN",
+    "group": "ZHOU YIRAN"
+  },
+  {
+    "path": "zhouyiran_sign_2",
+    "simplified": "周翊然",
+    "traditional": "周翊然",
+    "en": "ZHOU YIRAN",
+    "group": "ZHOU YIRAN"
+  },
+  {
+    "path": "liuyuning_sign_1",
+    "simplified": "刘宇宁",
+    "traditional": "劉宇寧",
+    "en": "LIU YUNING",
+    "group": "LIU YUNING"
+  },
+  {
+    "path": "centralcee_sign_1",
+    "simplified": "Central Cee",
+    "traditional": "Central Cee",
+    "en": "CENTRAL CEE",
+    "group": "CENTRAL CEE"
   }
 ]

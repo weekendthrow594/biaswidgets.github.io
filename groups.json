@@ -145,8 +145,13 @@
     "order": 29
   },
   {
+    "id": "evan",
+    "name": "EVAN",
+    "order": 30
+  },
+  {
     "id": "tnt",
     "name": "TNT",
-    "order": 30
+    "order": 31
   }
 ]
