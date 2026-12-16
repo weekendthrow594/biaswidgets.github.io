@@ -170,27 +170,79 @@
           }
         },
         {
-          "id": "q_498",
+          "id": "q_615",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Believe in yourself. When you believe in yourself, others will believe in you too.",
+              "title": "The weather is so nice. Take a walk and listen to some good music.\nEnjoy the rest of your day with peace and comfort.",
+              "subtitle": "YEJI | 10/15/22 · Bubble"
+            },
+            "zh-Hans": {
+              "title": "「天气这么好，走路也行，听听好歌。\n剩下的一天也要悠闲地治愈着度过」",
+              "subtitle": "- 黄礼志 2022.10.15 Bubble"
+            },
+            "zh-Hant": {
+              "title": "「天氣這麼好，走路也行，聽聽好歌。\n剩下的一天也要悠閒地治癒著度過」",
+              "subtitle": "- 黃禮志 2022.10.15 Bubble"
+            },
+            "es": {
+              "title": "Hace tan buen tiempo. Da un paseo y escucha buena música.\nDisfruta del resto del día con calma y bienestar.",
+              "subtitle": "YEJI | 15/10/22 · Bubble"
+            },
+            "pt": {
+              "title": "O tempo está tão bonito. Faça uma caminhada e ouça boas músicas.\nAproveite o resto do dia com calma e leveza.",
+              "subtitle": "YEJI | 15/10/22 · Bubble"
+            }
+          }
+        },
+        {
+          "id": "q_617",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I hope you know this! As I shine, you who make me shine are also shining with your own light!",
               "subtitle": "YEJI"
             },
             "zh-Hans": {
-              "title": "「相信自己。当你相信自己的时候，连别人也会跟着相信你。」",
+              "title": "「希望你一定知道！我在发光的同时，让我发光的你，也在散发着属于自己的光！」",
               "subtitle": "- 黄礼志"
             },
             "zh-Hant": {
-              "title": "「相信自己。當你相信自己的時候，連別人也會跟著相信你。」",
+              "title": "「希望你一定知道！我在發光的同時，讓我發光的你，也在散發著屬於自己的光！」",
               "subtitle": "- 黃禮志"
             },
             "es": {
-              "title": "Cree en ti. Cuando crees en ti mismo, los demás también creerán en ti.",
+              "title": "¡Espero que lo sepas! Mientras yo brillo, tú, que me haces brillar, también brillas con tu propia luz.",
               "subtitle": "YEJI"
             },
             "pt": {
-              "title": "Acredite em você. Quando você acredita em si mesmo, os outros também vão acreditar em você.",
+              "title": "Espero que você saiba! Enquanto eu brilho, você, que me faz brilhar, também brilha com sua própria luz!",
+              "subtitle": "YEJI"
+            }
+          }
+        },
+        {
+          "id": "q_616",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "If MIDZY is behind me, I'll walk backward so we can move forward face to face.\nLet's catch each other if we fall, and even if we fall together, let's get back up together.",
+              "subtitle": "YEJI"
+            },
+            "zh-Hans": {
+              "title": "「如果 MIDZY 在我身后，那我就面朝着你们倒着走，这样我们就能面对面地前行。\n跌倒了就互相扶住，即使一起跌倒，也要一起站起来吧。」",
+              "subtitle": "- 黄礼志"
+            },
+            "zh-Hant": {
+              "title": "「如果 MIDZY 在我身後，那我就面朝著你們倒著走，這樣我們就能面對面地前行。\n跌倒了就互相扶住，即使一起跌倒，也要一起站起來吧。」",
+              "subtitle": "- 黃禮志"
+            },
+            "es": {
+              "title": "Si MIDZY está detrás de mí, caminaré hacia atrás para que avancemos frente a frente.\nSi caemos, sostengámonos. Y si caemos juntos, levantémonos juntos.",
+              "subtitle": "YEJI"
+            },
+            "pt": {
+              "title": "Se MIDZY estiver atrás de mim, vou andar de costas para avançarmos frente a frente.\nSe cairmos, vamos apoiar uns aos outros. E se cairmos juntos, vamos nos levantar juntos.",
               "subtitle": "YEJI"
             }
           }
@@ -229,27 +281,53 @@
           }
         },
         {
-          "id": "q_499",
+          "id": "q_618",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "It's okay to take a break. You don't have to keep rushing just because others are running. Slowing down doesn't mean you're falling behind.",
+              "title": "MIDZY is my irreplaceable support, my sunshine after the rain. Though sometimes hidden by clouds, you're always there, shining on me.",
               "subtitle": "LIA"
             },
             "zh-Hans": {
-              "title": "「休息一下也没关系，不需要因为别人在奔跑就逼着自己一直冲。放慢脚步并不代表你落后了。」",
+              "title": "「MIDZY是我的必不可少的帮助，是雨后送来的阳光，虽然偶尔被云层遮住，但其实一直在原地照耀着我」",
               "subtitle": "- 崔智秀"
             },
             "zh-Hant": {
-              "title": "「休息一下也沒關係，不需要因為別人在奔跑就逼著自己一直衝。放慢腳步並不代表你落後了。」",
+              "title": "「MIDZY是我的必不可少的幫助，是雨後送來的陽光，雖然偶爾被雲層遮住，但其實一直在原地照耀著我」",
               "subtitle": "- 崔智秀"
             },
             "es": {
-              "title": "Está bien tomarse un descanso. No tienes que apresurarte solo porque otros estén corriendo. Bajar el ritmo no significa que te estés quedando atrás.",
+              "title": "MIDZY es mi apoyo indispensable, mi sol después de la lluvia. Aunque las nubes lo oculten a veces, siempre está ahí, iluminándome.",
               "subtitle": "LIA"
             },
             "pt": {
-              "title": "Tudo bem fazer uma pausa. Você não precisa se apressar só porque os outros estão correndo. Diminuir o ritmo não significa que você ficou para trás.",
+              "title": "MIDZY é meu apoio indispensável, meu sol depois da chuva. Mesmo quando as nuvens o escondem, ele continua ali, iluminando minha vida.",
+              "subtitle": "LIA"
+            }
+          }
+        },
+        {
+          "id": "q_619",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Making it through those times means I didn't lose.",
+              "subtitle": "LIA"
+            },
+            "zh-Hans": {
+              "title": "「撑过这些时间，也就代表我在这个时间里没有输」",
+              "subtitle": "- 崔智秀"
+            },
+            "zh-Hant": {
+              "title": "「撐過這些時間，也就代表我在這個時間裡沒有輸」",
+              "subtitle": "- 崔智秀"
+            },
+            "es": {
+              "title": "Haber superado esos momentos significa que no perdí.",
+              "subtitle": "LIA"
+            },
+            "pt": {
+              "title": "Ter superado esses momentos significa que não perdi.",
               "subtitle": "LIA"
             }
           }
@@ -288,27 +366,105 @@
           }
         },
         {
-          "id": "q_500",
+          "id": "q_621",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Everyone has doubts and insecurities inside. Truly believing in and loving yourself means facing and overcoming all of them.",
+              "title": "Eating on time may seem like a small thing, but it's one of the best ways to care for yourself. You've got this today, too!",
               "subtitle": "RYUJIN"
             },
             "zh-Hans": {
-              "title": "「每个人内心都会有怀疑和不安，真正相信并爱自己，就是要直面并战胜这一切。」",
+              "title": "「按时吃饭这件事虽然很琐碎，但却是能最切实照顾好自己的方法呐，今天一天也加油吧」",
               "subtitle": "- 申留真"
             },
             "zh-Hant": {
-              "title": "「每個人內心都會有懷疑和不安，真正相信並愛自己，就是要直面並戰勝這一切。」",
-              "subtitle": "- 申留眞"
+              "title": "「按時吃飯這件事雖然很瑣碎，但卻是能最切實照顧好自己的方法吶，今天一天也加油吧」",
+              "subtitle": "- 申留真"
             },
             "es": {
-              "title": "Todos tenemos dudas e inseguridades por dentro. Creer en ti y amarte de verdad significa enfrentarlas y superarlas todas.",
+              "title": "Comer a tus horas parece algo pequeño, pero es una de las mejores formas de cuidarte. ¡Mucho ánimo hoy también!",
               "subtitle": "RYUJIN"
             },
             "pt": {
-              "title": "Todo mundo tem dúvidas e inseguranças por dentro. Acreditar em si mesmo e se amar de verdade significa enfrentar e superar tudo isso.",
+              "title": "Comer na hora certa pode parecer algo pequeno, mas é uma das melhores formas de se cuidar. Força para hoje também!",
+              "subtitle": "RYUJIN"
+            }
+          }
+        },
+        {
+          "id": "q_623",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Even if you make mistakes, be brave and enjoy the moment!",
+              "subtitle": "RYUJIN"
+            },
+            "zh-Hans": {
+              "title": "「即使出错也勇敢地去享受吧！」",
+              "subtitle": "- 申留真"
+            },
+            "zh-Hant": {
+              "title": "「即使出錯也勇敢地去享受吧！」",
+              "subtitle": "- 申留真"
+            },
+            "es": {
+              "title": "¡Aunque te equivoques, atrévete a disfrutar del momento!",
+              "subtitle": "RYUJIN"
+            },
+            "pt": {
+              "title": "Mesmo que cometa erros, tenha coragem de aproveitar o momento!",
+              "subtitle": "RYUJIN"
+            }
+          }
+        },
+        {
+          "id": "q_622",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Thank you for loving me, even if only for a moment.",
+              "subtitle": "RYUJIN"
+            },
+            "zh-Hans": {
+              "title": "「感谢你爱我，即使只有一瞬间」",
+              "subtitle": "- 申留真"
+            },
+            "zh-Hant": {
+              "title": "「感謝你愛我，即使只有一瞬間」",
+              "subtitle": "- 申留真"
+            },
+            "es": {
+              "title": "Gracias por amarme, aunque solo sea por un instante.",
+              "subtitle": "RYUJIN"
+            },
+            "pt": {
+              "title": "Obrigada por me amar, mesmo que por um instante.",
+              "subtitle": "RYUJIN"
+            }
+          }
+        },
+        {
+          "id": "q_620",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "There are plenty of opportunities, but seizing them isn't easy.\nOpportunities aren't reserved for the prepared, but only those who are ready can seize them when they come.",
+              "subtitle": "RYUJIN"
+            },
+            "zh-Hans": {
+              "title": "「机会还有很多，但想要抓住机会，其实并不容易。\n机会并不是只留给有准备的人，而是只有做好准备的人，才能在机会来临时牢牢抓住它。」",
+              "subtitle": "- 申留真"
+            },
+            "zh-Hant": {
+              "title": "「機會還有很多，但想要抓住機會，其實並不容易。\n機會並不是只留給有準備的人，而是只有做好準備的人，才能在機會來臨時牢牢抓住它。」",
+              "subtitle": "- 申留真"
+            },
+            "es": {
+              "title": "Hay muchas oportunidades, pero aprovecharlas no es fácil.\nLas oportunidades no están reservadas a quienes se preparan, pero solo quienes están preparados pueden aprovecharlas cuando llegan.",
+              "subtitle": "RYUJIN"
+            },
+            "pt": {
+              "title": "Há muitas oportunidades, mas aproveitá-las não é fácil.\nAs oportunidades não são exclusivas de quem se prepara, mas só quem está preparado consegue aproveitá-las quando surgem.",
               "subtitle": "RYUJIN"
             }
           }
@@ -347,27 +503,53 @@
           }
         },
         {
-          "id": "q_501",
+          "id": "q_624",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Whenever MIDZY feel tired or have a hard time, I hope my presence can be a space where you can catch your breath.",
+              "title": "MIDZY, if there's something you want to do, go for it. Don't live your life worrying too much about what others think.",
               "subtitle": "CHAERYEONG"
             },
             "zh-Hans": {
-              "title": "「在 MIDZY 感到辛苦、疲惫的时候，希望我的存在能成为你们稍微喘口气的空间。」",
+              "title": "「如果MIDZY有想做的事情就去做吧，不用太看别人的眼色生活」",
               "subtitle": "- 李彩领"
             },
             "zh-Hant": {
-              "title": "「在 MIDZY 感到辛苦、疲憊的時候，希望我的存在能成為你們稍微喘口氣的空間。」",
+              "title": "「如果MIDZY有想做的事情就去做吧，不用太看別人的眼色生活」",
               "subtitle": "- 李彩領"
             },
             "es": {
-              "title": "Cuando MIDZY se sienta cansado o pasando por un momento difícil, espero que mi existencia pueda ser un espacio donde puedan tomar un respiro.",
+              "title": "MIDZY, si hay algo que quieres hacer, hazlo. No vivas pendiente de lo que piensen los demás.",
               "subtitle": "CHAERYEONG"
             },
             "pt": {
-              "title": "Sempre que os MIDZY se sentirem cansados ou passando por momentos difíceis, espero que a minha existência seja um espaço onde vocês possam respirar um pouco.",
+              "title": "MIDZY, se há algo que você quer fazer, faça. Não viva se preocupando demais com a opinião dos outros.",
+              "subtitle": "CHAERYEONG"
+            }
+          }
+        },
+        {
+          "id": "q_625",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Dance feels like an inseparable part of my life. Even when I grow tired of dancing, I want to dance as soon as the music starts.",
+              "subtitle": "CHAERYEONG"
+            },
+            "zh-Hans": {
+              "title": "「在我的人生里，舞蹈感觉像是无法剥离的一部分，就算对舞蹈变得厌倦了，一旦音乐响起来，我就会想要起舞」",
+              "subtitle": "- 李彩领"
+            },
+            "zh-Hant": {
+              "title": "「在我的人生裡，舞蹈感覺像是無法剝離的一部分，就算對舞蹈變得厭倦了，一旦音樂響起來，我就會想要起舞」",
+              "subtitle": "- 李彩領"
+            },
+            "es": {
+              "title": "La danza es una parte inseparable de mi vida. Aunque me canse de bailar, en cuanto suena la música, quiero volver a hacerlo.",
+              "subtitle": "CHAERYEONG"
+            },
+            "pt": {
+              "title": "A dança parece uma parte inseparável da minha vida. Mesmo quando me canso de dançar, basta a música começar para eu querer dançar.",
               "subtitle": "CHAERYEONG"
             }
           }
@@ -406,27 +588,131 @@
           }
         },
         {
-          "id": "q_502",
+          "id": "q_626",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Time is the best medicine.",
+              "title": "No one comes last. Everyone comes first.\nWe all pursue different kinds of beauty and different ideals. There is no first or last. We're simply walking our own paths.",
               "subtitle": "YUNA"
             },
             "zh-Hans": {
-              "title": "「时间就是最好的良药。」",
+              "title": "「没有倒数第一，都是第一。\n因为每个人追求的美不同，追求的形象不同，哪有倒数第一，哪有第一，都是走自己的路罢了」",
               "subtitle": "- 申有娜"
             },
             "zh-Hant": {
-              "title": "「時間就是最好的良藥。」",
+              "title": "「沒有倒數第一，都是第一。\n因為每個人追求的美不同，追求的形象不同，哪有倒數第一，哪有第一，都是走自己的路罷了」",
               "subtitle": "- 申有娜"
             },
             "es": {
-              "title": "El tiempo es la mejor medicina.",
+              "title": "Nadie queda en último lugar. Todos somos primeros.\nCada persona busca una belleza y una imagen distintas. No hay primeros ni últimos, solo caminos propios.",
               "subtitle": "YUNA"
             },
             "pt": {
-              "title": "O tempo é o melhor remédio.",
+              "title": "Ninguém fica em último lugar. Todos ficam em primeiro.\nCada pessoa busca uma beleza e uma imagem diferentes. Não há primeiros nem últimos. Cada um segue seu próprio caminho.",
+              "subtitle": "YUNA"
+            }
+          }
+        },
+        {
+          "id": "q_628",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Let me gain weight for you, lose sleep for you, bear your pain, get sick in your place, and endure your hardships.",
+              "subtitle": "YUNA"
+            },
+            "zh-Hans": {
+              "title": "「我来替你长胖，我来替你少睡，我来替你承担痛苦，我来替你生病，接受苦难」",
+              "subtitle": "- 申有娜"
+            },
+            "zh-Hant": {
+              "title": "「我來替你長胖，我來替你少睡，我來替你承擔痛苦，我來替你生病，接受苦難」",
+              "subtitle": "- 申有娜"
+            },
+            "es": {
+              "title": "Déjame engordar por ti, dormir menos por ti, cargar con tu dolor, enfermar en tu lugar y soportar tus penas.",
+              "subtitle": "YUNA"
+            },
+            "pt": {
+              "title": "Deixe-me engordar por você, dormir menos por você, carregar sua dor, adoecer no seu lugar e suportar suas dificuldades.",
+              "subtitle": "YUNA"
+            }
+          }
+        },
+        {
+          "id": "q_629",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The happiness of those I love is how I measure my own happiness. They'll always come first.",
+              "subtitle": "YUNA"
+            },
+            "zh-Hans": {
+              "title": "「我爱的人的幸福是衡量我自己幸福的标准，他们永远是我的第一」",
+              "subtitle": "- 申有娜"
+            },
+            "zh-Hant": {
+              "title": "「我愛的人的幸福是衡量我自己幸福的標準，他們永遠是我的第一」",
+              "subtitle": "- 申有娜"
+            },
+            "es": {
+              "title": "La felicidad de quienes amo es la medida de mi propia felicidad. Siempre serán mi prioridad.",
+              "subtitle": "YUNA"
+            },
+            "pt": {
+              "title": "A felicidade de quem amo é a medida da minha própria felicidade. Essas pessoas sempre virão em primeiro lugar.",
+              "subtitle": "YUNA"
+            }
+          }
+        },
+        {
+          "id": "q_630",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Never lose your own colors.",
+              "subtitle": "YUNA"
+            },
+            "zh-Hans": {
+              "title": "「不要失去自己的颜色」",
+              "subtitle": "- 申有娜"
+            },
+            "zh-Hant": {
+              "title": "「不要失去自己的顏色」",
+              "subtitle": "- 申有娜"
+            },
+            "es": {
+              "title": "Nunca pierdas tus propios colores.",
+              "subtitle": "YUNA"
+            },
+            "pt": {
+              "title": "Nunca perca suas próprias cores.",
+              "subtitle": "YUNA"
+            }
+          }
+        },
+        {
+          "id": "q_627",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I'm ready to love without prejudice.",
+              "subtitle": "YUNA"
+            },
+            "zh-Hans": {
+              "title": "「我准备好不带偏见地去爱」",
+              "subtitle": "- 申有娜"
+            },
+            "zh-Hant": {
+              "title": "「我準備好不帶偏見地去愛」",
+              "subtitle": "- 申有娜"
+            },
+            "es": {
+              "title": "Estoy lista para amar sin prejuicios.",
+              "subtitle": "YUNA"
+            },
+            "pt": {
+              "title": "Estou pronta para amar sem preconceitos.",
               "subtitle": "YUNA"
             }
           }
