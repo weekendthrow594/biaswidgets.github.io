@@ -7,131 +7,131 @@
       "name": "TODAY",
       "quotes": [
         {
-          "id": "q_500",
+          "id": "q_610",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Everyone has doubts and insecurities inside. Truly believing in and loving yourself means facing and overcoming all of them.",
-              "subtitle": "RYUJIN"
-            },
-            "zh-Hans": {
-              "title": "「每个人内心都会有怀疑和不安，真正相信并爱自己，就是要直面并战胜这一切。」",
-              "subtitle": "- 申留真"
-            },
-            "zh-Hant": {
-              "title": "「每個人內心都會有懷疑和不安，真正相信並愛自己，就是要直面並戰勝這一切。」",
-              "subtitle": "- 申留眞"
-            },
-            "es": {
-              "title": "Todos tenemos dudas e inseguridades por dentro. Creer en ti y amarte de verdad significa enfrentarlas y superarlas todas.",
-              "subtitle": "RYUJIN"
-            },
-            "pt": {
-              "title": "Todo mundo tem dúvidas e inseguranças por dentro. Acreditar em si mesmo e se amar de verdade significa enfrentar e superar tudo isso.",
-              "subtitle": "RYUJIN"
-            }
-          }
-        },
-        {
-          "id": "q_499",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "It's okay to take a break. You don't have to keep rushing just because others are running. Slowing down doesn't mean you're falling behind.",
-              "subtitle": "LIA"
-            },
-            "zh-Hans": {
-              "title": "「休息一下也没关系，不需要因为别人在奔跑就逼着自己一直冲。放慢脚步并不代表你落后了。」",
-              "subtitle": "- 崔智秀"
-            },
-            "zh-Hant": {
-              "title": "「休息一下也沒關係，不需要因為別人在奔跑就逼著自己一直衝。放慢腳步並不代表你落後了。」",
-              "subtitle": "- 崔智秀"
-            },
-            "es": {
-              "title": "Está bien tomarse un descanso. No tienes que apresurarte solo porque otros estén corriendo. Bajar el ritmo no significa que te estés quedando atrás.",
-              "subtitle": "LIA"
-            },
-            "pt": {
-              "title": "Tudo bem fazer uma pausa. Você não precisa se apressar só porque os outros estão correndo. Diminuir o ritmo não significa que você ficou para trás.",
-              "subtitle": "LIA"
-            }
-          }
-        },
-        {
-          "id": "q_498",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "Believe in yourself. When you believe in yourself, others will believe in you too.",
+              "title": "Yeji is my reason to lose all reason.",
               "subtitle": "YEJI"
             },
             "zh-Hans": {
-              "title": "「相信自己。当你相信自己的时候，连别人也会跟着相信你。」",
+              "title": "「为了礼志失去理智」",
               "subtitle": "- 黄礼志"
             },
             "zh-Hant": {
-              "title": "「相信自己。當你相信自己的時候，連別人也會跟著相信你。」",
+              "title": "「為了禮志失去理智」",
               "subtitle": "- 黃禮志"
             },
             "es": {
-              "title": "Cree en ti. Cuando crees en ti mismo, los demás también creerán en ti.",
+              "title": "Por Yeji, pierdo el juicio.",
               "subtitle": "YEJI"
             },
             "pt": {
-              "title": "Acredite em você. Quando você acredita em si mesmo, os outros também vão acreditar em você.",
+              "title": "Por Yeji, perco o juízo.",
               "subtitle": "YEJI"
             }
           }
         },
         {
-          "id": "q_501",
+          "id": "q_611",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Whenever MIDZY feel tired or have a hard time, I hope my presence can be a space where you can catch your breath.",
+              "title": "Who loves Lia? You, my dear!",
+              "subtitle": "LIA"
+            },
+            "zh-Hans": {
+              "title": "「爱Lia的人就是你啊」",
+              "subtitle": "- 崔智秀"
+            },
+            "zh-Hant": {
+              "title": "「愛Lia的人就是妳啊」",
+              "subtitle": "- 崔智秀"
+            },
+            "es": {
+              "title": "¿Quién ama a Lia? ¡Tú, alma mía!",
+              "subtitle": "LIA"
+            },
+            "pt": {
+              "title": "Quem ama a Lia? Você, minha alegria!",
+              "subtitle": "LIA"
+            }
+          }
+        },
+        {
+          "id": "q_612",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Into Ryujin? Tune in with your heart.",
+              "subtitle": "RYUJIN"
+            },
+            "zh-Hans": {
+              "title": "「喜欢留真的真的要留心」",
+              "subtitle": "- 申留真"
+            },
+            "zh-Hant": {
+              "title": "「喜歡留眞的真的要留心」",
+              "subtitle": "- 申留眞"
+            },
+            "es": {
+              "title": "Si amas a Ryujin, presta atención y ponle corazón.",
+              "subtitle": "RYUJIN"
+            },
+            "pt": {
+              "title": "Se gosta da Ryujin, preste atenção de coração.",
+              "subtitle": "RYUJIN"
+            }
+          }
+        },
+        {
+          "id": "q_613",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The key to cheer? Chaeryeong is here!",
               "subtitle": "CHAERYEONG"
             },
             "zh-Hans": {
-              "title": "「在 MIDZY 感到辛苦、疲惫的时候，希望我的存在能成为你们稍微喘口气的空间。」",
+              "title": "「幸福的要领是彩领」",
               "subtitle": "- 李彩领"
             },
             "zh-Hant": {
-              "title": "「在 MIDZY 感到辛苦、疲憊的時候，希望我的存在能成為你們稍微喘口氣的空間。」",
+              "title": "「幸福的要領是彩領」",
               "subtitle": "- 李彩領"
             },
             "es": {
-              "title": "Cuando MIDZY se sienta cansado o pasando por un momento difícil, espero que mi existencia pueda ser un espacio donde puedan tomar un respiro.",
+              "title": "La clave de la alegría es Chaeryeong, ¡quién lo diría!",
               "subtitle": "CHAERYEONG"
             },
             "pt": {
-              "title": "Sempre que os MIDZY se sentirem cansados ou passando por momentos difíceis, espero que a minha existência seja um espaço onde vocês possam respirar um pouco.",
+              "title": "A chave da alegria? Chaeryeong, quem diria!",
               "subtitle": "CHAERYEONG"
             }
           }
         },
         {
-          "id": "q_502",
+          "id": "q_614",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Time is the best medicine.",
+              "title": "My heart belongs to YU-na.",
               "subtitle": "YUNA"
             },
             "zh-Hans": {
-              "title": "「时间就是最好的良药。」",
+              "title": "「心有了申有娜」",
               "subtitle": "- 申有娜"
             },
             "zh-Hant": {
-              "title": "「時間就是最好的良藥。」",
+              "title": "「心有了申有娜」",
               "subtitle": "- 申有娜"
             },
             "es": {
-              "title": "El tiempo es la mejor medicina.",
+              "title": "Mi corazón es de una sola: Yuna.",
               "subtitle": "YUNA"
             },
             "pt": {
-              "title": "O tempo é o melhor remédio.",
+              "title": "Meu coração tem uma só: Yuna.",
               "subtitle": "YUNA"
             }
           }
@@ -143,6 +143,32 @@
       "id": "itzy_yeji",
       "name": "YEJI",
       "quotes": [
+        {
+          "id": "q_610",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Yeji is my reason to lose all reason.",
+              "subtitle": "YEJI"
+            },
+            "zh-Hans": {
+              "title": "「为了礼志失去理智」",
+              "subtitle": "- 黄礼志"
+            },
+            "zh-Hant": {
+              "title": "「為了禮志失去理智」",
+              "subtitle": "- 黃禮志"
+            },
+            "es": {
+              "title": "Por Yeji, pierdo el juicio.",
+              "subtitle": "YEJI"
+            },
+            "pt": {
+              "title": "Por Yeji, perco o juízo.",
+              "subtitle": "YEJI"
+            }
+          }
+        },
         {
           "id": "q_498",
           "emojiPath": "",
@@ -177,6 +203,32 @@
       "name": "LIA",
       "quotes": [
         {
+          "id": "q_611",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Who loves Lia? You, my dear!",
+              "subtitle": "LIA"
+            },
+            "zh-Hans": {
+              "title": "「爱Lia的人就是你啊」",
+              "subtitle": "- 崔智秀"
+            },
+            "zh-Hant": {
+              "title": "「愛Lia的人就是妳啊」",
+              "subtitle": "- 崔智秀"
+            },
+            "es": {
+              "title": "¿Quién ama a Lia? ¡Tú, alma mía!",
+              "subtitle": "LIA"
+            },
+            "pt": {
+              "title": "Quem ama a Lia? Você, minha alegria!",
+              "subtitle": "LIA"
+            }
+          }
+        },
+        {
           "id": "q_499",
           "emojiPath": "",
           "i18n": {
@@ -209,6 +261,32 @@
       "id": "itzy_ryujin",
       "name": "RYUJIN",
       "quotes": [
+        {
+          "id": "q_612",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Into Ryujin? Tune in with your heart.",
+              "subtitle": "RYUJIN"
+            },
+            "zh-Hans": {
+              "title": "「喜欢留真的真的要留心」",
+              "subtitle": "- 申留真"
+            },
+            "zh-Hant": {
+              "title": "「喜歡留眞的真的要留心」",
+              "subtitle": "- 申留眞"
+            },
+            "es": {
+              "title": "Si amas a Ryujin, presta atención y ponle corazón.",
+              "subtitle": "RYUJIN"
+            },
+            "pt": {
+              "title": "Se gosta da Ryujin, preste atenção de coração.",
+              "subtitle": "RYUJIN"
+            }
+          }
+        },
         {
           "id": "q_500",
           "emojiPath": "",
@@ -243,6 +321,32 @@
       "name": "CHAERYEONG",
       "quotes": [
         {
+          "id": "q_613",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The key to cheer? Chaeryeong is here!",
+              "subtitle": "CHAERYEONG"
+            },
+            "zh-Hans": {
+              "title": "「幸福的要领是彩领」",
+              "subtitle": "- 李彩领"
+            },
+            "zh-Hant": {
+              "title": "「幸福的要領是彩領」",
+              "subtitle": "- 李彩領"
+            },
+            "es": {
+              "title": "La clave de la alegría es Chaeryeong, ¡quién lo diría!",
+              "subtitle": "CHAERYEONG"
+            },
+            "pt": {
+              "title": "A chave da alegria? Chaeryeong, quem diria!",
+              "subtitle": "CHAERYEONG"
+            }
+          }
+        },
+        {
           "id": "q_501",
           "emojiPath": "",
           "i18n": {
@@ -275,6 +379,32 @@
       "id": "itzy_yuna",
       "name": "YUNA",
       "quotes": [
+        {
+          "id": "q_614",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "My heart belongs to YU-na.",
+              "subtitle": "YUNA"
+            },
+            "zh-Hans": {
+              "title": "「心有了申有娜」",
+              "subtitle": "- 申有娜"
+            },
+            "zh-Hant": {
+              "title": "「心有了申有娜」",
+              "subtitle": "- 申有娜"
+            },
+            "es": {
+              "title": "Mi corazón es de una sola: Yuna.",
+              "subtitle": "YUNA"
+            },
+            "pt": {
+              "title": "Meu coração tem uma só: Yuna.",
+              "subtitle": "YUNA"
+            }
+          }
+        },
         {
           "id": "q_502",
           "emojiPath": "",
