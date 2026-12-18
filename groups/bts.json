@@ -37,24 +37,24 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Thinking about the future and working hard to move forward are important, but what matters most is cherishing yourself, encouraging yourself, and making yourself happy.",
-              "subtitle": "JIN · UNICEF"
+              "title": "Thinking about the future and working hard to move forward are important, but what matters most is cherishing yourself, encouraging yourself and making yourself happy.",
+              "subtitle": "JIN | UN Speech"
             },
             "zh-Hans": {
               "title": "「思考未来、努力向前固然重要，但珍惜自己、鼓励自己，让自己幸福，才是最重要的」",
-              "subtitle": "- 金硕珍 UNICEF"
+              "subtitle": "- 金硕珍 联合国演讲"
             },
             "zh-Hant": {
               "title": "「思考未來、努力向前固然重要，但珍惜自己、鼓勵自己，讓自己幸福，才是最重要的」",
-              "subtitle": "- 金硕珍 UNICEF"
+              "subtitle": "- 金碩珍 聯合國演講"
             },
             "es": {
-              "title": "Pensar en el futuro y esforzarte por seguir adelante es importante, pero lo más importante es valorarte, animarte y hacerte feliz.",
-              "subtitle": "JIN · UNICEF"
+              "title": "Pensar en el futuro y esforzarte por avanzar es importante, pero lo más importante es valorarte, darte ánimos y hacerte feliz.",
+              "subtitle": "JIN | Discurso ante la ONU"
             },
             "pt": {
-              "title": "Pensar no futuro e se esforçar para seguir em frente é importante, mas o mais importante é valorizar a si mesmo, encorajar-se e fazer-se feliz.",
-              "subtitle": "JIN · UNICEF"
+              "title": "Pensar no futuro e se esforçar para seguir em frente é importante, mas o mais importante é se valorizar, se incentivar e se fazer feliz.",
+              "subtitle": "JIN | Discurso na ONU"
             }
           }
         },
@@ -337,24 +337,24 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Thinking about the future and working hard to move forward are important, but what matters most is cherishing yourself, encouraging yourself, and making yourself happy.",
-              "subtitle": "JIN · UNICEF"
+              "title": "Thinking about the future and working hard to move forward are important, but what matters most is cherishing yourself, encouraging yourself and making yourself happy.",
+              "subtitle": "JIN | UN Speech"
             },
             "zh-Hans": {
               "title": "「思考未来、努力向前固然重要，但珍惜自己、鼓励自己，让自己幸福，才是最重要的」",
-              "subtitle": "- 金硕珍 UNICEF"
+              "subtitle": "- 金硕珍 联合国演讲"
             },
             "zh-Hant": {
               "title": "「思考未來、努力向前固然重要，但珍惜自己、鼓勵自己，讓自己幸福，才是最重要的」",
-              "subtitle": "- 金硕珍 UNICEF"
+              "subtitle": "- 金碩珍 聯合國演講"
             },
             "es": {
-              "title": "Pensar en el futuro y esforzarte por seguir adelante es importante, pero lo más importante es valorarte, animarte y hacerte feliz.",
-              "subtitle": "JIN · UNICEF"
+              "title": "Pensar en el futuro y esforzarte por avanzar es importante, pero lo más importante es valorarte, darte ánimos y hacerte feliz.",
+              "subtitle": "JIN | Discurso ante la ONU"
             },
             "pt": {
-              "title": "Pensar no futuro e se esforçar para seguir em frente é importante, mas o mais importante é valorizar a si mesmo, encorajar-se e fazer-se feliz.",
-              "subtitle": "JIN · UNICEF"
+              "title": "Pensar no futuro e se esforçar para seguir em frente é importante, mas o mais importante é se valorizar, se incentivar e se fazer feliz.",
+              "subtitle": "JIN | Discurso na ONU"
             }
           }
         },
@@ -363,11 +363,11 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "I made a promise to myself: to take it slow. I’ll move forward steadily, at my own pace.",
-              "subtitle": "JIN · Dear Class of 2020"
+              "title": "Make a promise to yourself to take your time.\nKeep moving forward steadily at your own pace.",
+              "subtitle": "JIN | Dear Class of 2020"
             },
             "zh-Hans": {
-              "title": "「和自己做一个约定：慢慢来就好。用自己的步调，稳稳地往前走。」",
+              "title": "「和自己做一个约定：慢慢来就好。\n用自己的步调，稳稳地往前走。」",
               "subtitle": "- 金硕珍《Dear Class of 2020》"
             },
             "zh-Hant": {
@@ -375,12 +375,12 @@
               "subtitle": "- 金碩珍《Dear Class of 2020》"
             },
             "es": {
-              "title": "Me hice una promesa: ir despacio. Avanzaré con calma, a mi propio ritmo.",
-              "subtitle": "JIN · Dear Class of 2020"
+              "title": "Prométete que te tomarás tu tiempo.\nSigue avanzando con paso firme, a tu propio ritmo.",
+              "subtitle": "JIN | Dear Class of 2020"
             },
             "pt": {
-              "title": "Fiz uma promessa a mim mesmo: ir devagar. Vou seguir em frente com calma, no meu próprio ritmo.",
-              "subtitle": "JIN · Dear Class of 2020"
+              "title": "Prometa a si mesmo que vai com calma.\nContinue avançando com firmeza, no seu próprio ritmo.",
+              "subtitle": "JIN | Dear Class of 2020"
             }
           }
         },
@@ -388,13 +388,25 @@
           "id": "q_002",
           "emojiPath": "",
           "i18n": {
+            "en": {
+              "title": "I'll always be here, so don't go too far either.",
+              "subtitle": "JIN"
+            },
             "zh-Hans": {
               "title": "「我会一直在这里，所以你们也不要走远」",
               "subtitle": "- 金硕珍"
             },
             "zh-Hant": {
               "title": "「我會一直在這裡，所以你們也不要走遠」",
-              "subtitle": "- 金硕珍"
+              "subtitle": "- 金碩珍"
+            },
+            "es": {
+              "title": "Siempre estaré aquí, así que no se alejen demasiado.",
+              "subtitle": "JIN"
+            },
+            "pt": {
+              "title": "Sempre estarei aqui, então não se afastem demais.",
+              "subtitle": "JIN"
             }
           }
         }
