@@ -150,8 +150,13 @@
     "order": 30
   },
   {
+    "id": "apink",
+    "name": "APINK",
+    "order": 31
+  },
+  {
     "id": "tnt",
     "name": "TNT",
-    "order": 31
+    "order": 32
   }
 ]

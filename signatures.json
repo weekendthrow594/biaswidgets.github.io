@@ -3014,7 +3014,7 @@
     "simplified": "李惠利",
     "traditional": "李惠利",
     "en": "HYERI",
-    "group": "HYERI"
+    "group": "GIRL'S DAY"
   },
   {
     "path": "goyounjung_sign_1",
@@ -3120,5 +3120,306 @@
     "traditional": "Central Cee",
     "en": "CENTRAL CEE",
     "group": "CENTRAL CEE"
+  },
+  {
+    "path": "renjun_sign_1",
+    "simplified": "黄仁俊",
+    "traditional": "黃仁俊",
+    "en": "RENJUN",
+    "group": "NCT DREAM"
+  },
+  {
+    "path": "jeno_sign_1",
+    "simplified": "李帝努",
+    "traditional": "李帝努",
+    "en": "JENO",
+    "group": "NCT DREAM"
+  },
+  {
+    "path": "haechan_sign_1",
+    "simplified": "李东赫",
+    "traditional": "李東赫",
+    "en": "HAECHAN",
+    "group": "NCT DREAM"
+  },
+  {
+    "path": "jaemin_sign_1",
+    "simplified": "罗渽民",
+    "traditional": "羅渽民",
+    "en": "JAEMIN",
+    "group": "NCT DREAM"
+  },
+  {
+    "path": "chenle_sign_1",
+    "simplified": "钟辰乐",
+    "traditional": "鍾辰樂",
+    "en": "CHENLE",
+    "group": "NCT DREAM"
+  },
+  {
+    "path": "jisung_sign_1",
+    "simplified": "朴志晟",
+    "traditional": "朴志晟",
+    "en": "JISUNG",
+    "group": "NCT DREAM"
+  },
+  {
+    "path": "jiu_sign_1",
+    "simplified": "金旼祉",
+    "traditional": "金旼祉",
+    "en": "JIU",
+    "group": "DREAMCATCHER"
+  },
+  {
+    "path": "sua_sign_1",
+    "simplified": "金宝拉",
+    "traditional": "金寶拉",
+    "en": "SUA",
+    "group": "DREAMCATCHER"
+  },
+  {
+    "path": "dreamcatcher_siyeon_sign_1",
+    "simplified": "李始娟",
+    "traditional": "李始娟",
+    "en": "SIYEON",
+    "group": "DREAMCATCHER"
+  },
+  {
+    "path": "handong_sign_1",
+    "simplified": "韩东",
+    "traditional": "韓東",
+    "en": "HANDONG",
+    "group": "DREAMCATCHER"
+  },
+  {
+    "path": "yoohyeon_sign_1",
+    "simplified": "金裕贤",
+    "traditional": "金裕賢",
+    "en": "YOOHYEON",
+    "group": "DREAMCATCHER"
+  },
+  {
+    "path": "dami_sign_1",
+    "simplified": "李愈彬",
+    "traditional": "李愈彬",
+    "en": "DAMI",
+    "group": "DREAMCATCHER"
+  },
+  {
+    "path": "gahyun_sign_1",
+    "simplified": "李佳泫",
+    "traditional": "李佳泫",
+    "en": "GAHYUN",
+    "group": "DREAMCATCHER"
+  },
+  {
+    "path": "emi_sign_1",
+    "simplified": "EMI",
+    "traditional": "EMI",
+    "en": "EMI",
+    "group": "EMIBONNIE"
+  },
+  {
+    "path": "bonnie_sign_1",
+    "simplified": "Bonnie",
+    "traditional": "Bonnie",
+    "en": "BONNIE",
+    "group": "EMIBONNIE"
+  },
+  {
+    "path": "sumin_sign_1",
+    "simplified": "裴秀珉",
+    "traditional": "裴秀珉",
+    "en": "SUMIN",
+    "group": "STAYC"
+  },
+  {
+    "path": "sieun_sign_1",
+    "simplified": "朴莳恩",
+    "traditional": "朴蒔恩",
+    "en": "SIEUN",
+    "group": "STAYC"
+  },
+  {
+    "path": "isa_sign_1",
+    "simplified": "李采映",
+    "traditional": "李采映",
+    "en": "ISA",
+    "group": "STAYC"
+  },
+  {
+    "path": "seeun_sign_1",
+    "simplified": "尹势银",
+    "traditional": "尹勢銀",
+    "en": "SEEUN",
+    "group": "STAYC"
+  },
+  {
+    "path": "yoon_sign_1",
+    "simplified": "沈姿润",
+    "traditional": "沈姿潤",
+    "en": "YOON",
+    "group": "STAYC"
+  },
+  {
+    "path": "j_sign_1",
+    "simplified": "张叡恩",
+    "traditional": "張叡恩",
+    "en": "J",
+    "group": "STAYC"
+  },
+  {
+    "path": "sojin_sign_1",
+    "simplified": "朴素珍",
+    "traditional": "朴素珍",
+    "en": "SOJIN",
+    "group": "GIRL'S DAY"
+  },
+  {
+    "path": "yura_sign_1",
+    "simplified": "金亚莹",
+    "traditional": "金亞瑩",
+    "en": "YURA",
+    "group": "GIRL'S DAY"
+  },
+  {
+    "path": "minah_sign_1",
+    "simplified": "方珉雅",
+    "traditional": "方珉雅",
+    "en": "MINAH",
+    "group": "GIRL'S DAY"
+  },
+  {
+    "path": "chunji_sign_1",
+    "simplified": "李灿熺",
+    "traditional": "李燦熺",
+    "en": "CHUNJI",
+    "group": "TEEN TOP"
+  },
+  {
+    "path": "niel_sign_1",
+    "simplified": "安丹尼尔",
+    "traditional": "安丹尼爾",
+    "en": "NIEL",
+    "group": "TEEN TOP"
+  },
+  {
+    "path": "teentop_ricky_sign_1",
+    "simplified": "刘昌炫",
+    "traditional": "劉昌炫",
+    "en": "RICKY",
+    "group": "TEEN TOP"
+  },
+  {
+    "path": "changjo_sign_1",
+    "simplified": "崔钟显",
+    "traditional": "崔鐘顯",
+    "en": "CHANGJO",
+    "group": "TEEN TOP"
+  },
+  {
+    "path": "lingling_sign_1",
+    "simplified": "邝玲玲",
+    "traditional": "鄺玲玲",
+    "en": "LINGLING",
+    "group": "LINGORM"
+  },
+  {
+    "path": "orm_sign_1",
+    "simplified": "陈美铃",
+    "traditional": "陳美鈴",
+    "en": "ORM",
+    "group": "LINGORM"
+  },
+  {
+    "path": "marklee_sign_1",
+    "simplified": "李马克",
+    "traditional": "李馬克",
+    "en": "MARK LEE",
+    "group": "MARK LEE"
+  },
+  {
+    "path": "eunbi_sign_1",
+    "simplified": "权恩妃",
+    "traditional": "權恩妃",
+    "en": "EUNBI",
+    "group": "IZ*ONE"
+  },
+  {
+    "path": "hyewon_sign_1",
+    "simplified": "姜惠元",
+    "traditional": "姜惠元",
+    "en": "HYEWON",
+    "group": "IZ*ONE"
+  },
+  {
+    "path": "yena_sign_1",
+    "simplified": "崔叡娜",
+    "traditional": "崔叡娜",
+    "en": "YENA",
+    "group": "IZ*ONE"
+  },
+  {
+    "path": "chaeyeon_sign_1",
+    "simplified": "李彩演",
+    "traditional": "李彩演",
+    "en": "CHAEYEON",
+    "group": "IZ*ONE"
+  },
+  {
+    "path": "izone_minju_sign_1",
+    "simplified": "金玟周",
+    "traditional": "金玟周",
+    "en": "MINJU",
+    "group": "IZ*ONE"
+  },
+  {
+    "path": "nako_sign_1",
+    "simplified": "矢吹奈子",
+    "traditional": "矢吹奈子",
+    "en": "NAKO",
+    "group": "IZ*ONE"
+  },
+  {
+    "path": "hitomi_sign_1",
+    "simplified": "本田仁美",
+    "traditional": "本田仁美",
+    "en": "HITOMI",
+    "group": "IZ*ONE"
+  },
+  {
+    "path": "yuri_sign_1",
+    "simplified": "曺柔理",
+    "traditional": "曺柔理",
+    "en": "YURI",
+    "group": "IZ*ONE"
+  },
+  {
+    "path": "hyeyeon_sign_1",
+    "simplified": "姜蕙妍",
+    "traditional": "姜蕙姸",
+    "en": "HYEYEON",
+    "group": "BESTIE"
+  },
+  {
+    "path": "uji_sign_1",
+    "simplified": "郑有智",
+    "traditional": "鄭有智",
+    "en": "U-JI",
+    "group": "BESTIE"
+  },
+  {
+    "path": "dahye_sign_1",
+    "simplified": "宋多惠",
+    "traditional": "宋多惠",
+    "en": "DAHYE",
+    "group": "BESTIE"
+  },
+  {
+    "path": "haeryung_sign_1",
+    "simplified": "罗海岭",
+    "traditional": "羅海嶺",
+    "en": "HAERYUNG",
+    "group": "BESTIE"
   }
 ]

@@ -406,5 +406,16 @@
       "EVAN_header_1",
       "EVAN_header_2"
     ]
+  },
+  {
+    "id": "apink",
+    "name": "APINK",
+    "header": [
+      "APINK_header_1",
+      "APINK_header_2",
+      "APINK_header_3",
+      "APINK_header_4",
+      "APINK_header_5"
+    ]
   }
 ]
