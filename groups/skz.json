@@ -7,158 +7,210 @@
       "name": "TODAY",
       "quotes": [
         {
-          "id": "q_435",
+          "id": "q_632",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "As long as we're together, nothing is impossible.",
-              "subtitle": "BANG CHAN | 10/06/26 · ELLE"
+              "title": "Got your ID and exam ticket? Don't be nervous. Go do your best!\nI'll be cheering you on the whole time!",
+              "subtitle": "LEE KNOW | 2027 CSAT Support"
             },
             "zh-Hans": {
-              "title": "「只要我们在一起，就没有什么是不可能的。」",
-              "subtitle": "- 方灿 2026.10.06 · ELLE"
+              "title": "「身份证和准考证都带好了吧？不要紧张，好好考完再回来哦。\n我会一直为你加油的！」",
+              "subtitle": "- 李旻浩 2027高考应援"
             },
             "zh-Hant": {
-              "title": "「只要我們在一起，就沒有什麼是不可能的。」",
-              "subtitle": "- 方燦 2026.10.06 · ELLE"
+              "title": "「身分證和准考證都帶好了吧？不要緊張，好好考完再回來喔。\n我會一直為你加油的！」",
+              "subtitle": "- 李旻浩 2027高考應援"
             },
             "es": {
-              "title": "Mientras estemos juntos, nada es imposible.",
-              "subtitle": "BANG CHAN | 06/10/26 · ELLE"
+              "title": "¿Llevas tu identificación y tu pase de examen? No te pongas nervioso, ¡da lo mejor de ti!\n¡Estaré animándote todo el tiempo!",
+              "subtitle": "LEE KNOW | Apoyo para el CSAT 2027"
             },
             "pt": {
-              "title": "Enquanto estivermos juntos, nada é impossível.",
-              "subtitle": "BANG CHAN | 06/10/26 · ELLE"
+              "title": "Pegou seu documento e o cartão de prova? Não fique nervoso, dê o seu melhor!\nEstarei torcendo por você o tempo todo!",
+              "subtitle": "LEE KNOW | Apoio para o CSAT 2027"
             }
           }
         },
         {
-          "id": "q_439",
+          "id": "q_637",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Even if I think I can't do it, I'll still give it a try.",
-              "subtitle": "HAN | 10/26/26 · DAZED Korea"
+              "title": "You must be nervous, right?\nKeep going until the very end, just like you always have. You've got this!",
+              "subtitle": "SEUNGMIN | 2027 CSAT Support"
             },
             "zh-Hans": {
-              "title": "「即使觉得可能做不到，我还是会先尝试看看。」",
-              "subtitle": "- 韩知城 2026.10.26 · DAZED Korea"
+              "title": "「现在一定很紧张吧？\n就像一路以来那样，坚持到最后一刻吧。加油！」",
+              "subtitle": "- 金昇玟 2027高考应援"
             },
             "zh-Hant": {
-              "title": "「即使覺得可能做不到，我還是會先嘗試看看。」",
-              "subtitle": "- 韓知城 2026.10.26 · DAZED Korea"
+              "title": "「現在一定很緊張吧？\n就像一路以來那樣，堅持到最後一刻吧。加油！」",
+              "subtitle": "- 金昇玟 2027高考應援"
             },
             "es": {
-              "title": "Aunque crea que no puedo hacerlo, lo intentaré de todos modos.",
-              "subtitle": "HAN | 26/10/26 · DAZED Korea"
+              "title": "Seguro que sientes muchos nervios, ¿verdad?\nSigue adelante hasta el final, como lo has hecho hasta ahora. ¡Ánimo!",
+              "subtitle": "SEUNGMIN | Apoyo para el CSAT 2027"
             },
             "pt": {
-              "title": "Mesmo achando que não consigo, vou tentar assim mesmo.",
-              "subtitle": "HAN | 26/10/26 · DAZED Korea"
+              "title": "Deve estar batendo aquele nervosismo, né?\nContinue firme até o fim, como sempre fez. Você consegue!",
+              "subtitle": "SEUNGMIN | Apoio para o CSAT 2027"
             }
           }
         },
         {
-          "id": "q_440",
+          "id": "q_638",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Emotions can't be fully defined by familiar words. Even within happiness and sadness, there are feelings without names.",
-              "subtitle": "HAN | 10/26/26 · DAZED Korea"
+              "title": "Once the exam is over, go do everything you've been wanting to do. Just a little longer, you've got this!",
+              "subtitle": "I.N | 2027 CSAT Support"
             },
             "zh-Hans": {
-              "title": "「情感不是用我们熟悉的词语就能完全定义的。即使在幸福与悲伤之中，也有许多还没有名字的情绪。」",
-              "subtitle": "- 韩知城 2026.10.26 · DAZED Korea"
+              "title": "「高考结束后，想做的事就全部去做吧。再加把劲！」",
+              "subtitle": "- 梁精寅 2027高考应援"
             },
             "zh-Hant": {
-              "title": "「情感不是用我們熟悉的詞語就能完全定義的。即使在幸福與悲傷之中，也有許多還沒有名字的情緒。」",
-              "subtitle": "- 韓知城 2026.10.26 · DAZED Korea"
+              "title": "「高考結束後，想做的事就全部去做吧。再加把勁！」",
+              "subtitle": "- 梁精寅 2027高考應援"
             },
             "es": {
-              "title": "Las emociones no se definen solo con palabras conocidas. Incluso entre la felicidad y la tristeza, hay sentimientos sin nombre.",
-              "subtitle": "HAN | 26/10/26 · DAZED Korea"
+              "title": "Cuando termine el examen, haz todo lo que tengas ganas de hacer. ¡Un último esfuerzo!",
+              "subtitle": "I.N | Apoyo para el CSAT 2027"
             },
             "pt": {
-              "title": "As emoções não cabem nas palavras que conhecemos. Mesmo entre a felicidade e a tristeza, há sentimentos sem nome.",
-              "subtitle": "HAN | 26/10/26 · DAZED Korea"
+              "title": "Quando a prova acabar, faça tudo o que estiver com vontade de fazer. Só mais um pouquinho de força!",
+              "subtitle": "I.N | Apoio para o CSAT 2027"
             }
           }
         },
         {
-          "id": "q_438",
+          "id": "q_631",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Even if the results aren't great, I still want to keep creating because it's what I truly want to do.",
-              "subtitle": "HYUNJIN | 10/23/26 · Esquire Korea"
+              "title": "You've worked so hard to prepare for this, and I'm sure it'll pay off. Luck is on your side!",
+              "subtitle": "BANG CHAN | 2027 CSAT Support"
             },
             "zh-Hans": {
-              "title": "「即使最后没有做出很好的成果，我还是想继续创作，因为这本来就是我想做的事。」",
-              "subtitle": "- 黄铉辰 2026.10.23 · Esquire Korea ·"
+              "title": "「一路以来你这么努力地准备，一定会有好结果的。好运属于你！」",
+              "subtitle": "- 方灿 2027高考应援"
             },
             "zh-Hant": {
-              "title": "「即使最後沒有做出很好的成果，我還是想繼續創作，因為這本來就是我想做的事。」",
-              "subtitle": "- 黃鉉辰 2026.10.23 · Esquire Korea ·"
+              "title": "「一路以來你這麼努力地準備，一定會有好結果的。好運屬於你！」",
+              "subtitle": "- 方燦 2027高考應援"
             },
             "es": {
-              "title": "Aunque el resultado no sea bueno, quiero seguir creando porque es lo que realmente deseo hacer.",
-              "subtitle": "HYUNJIN | 23/10/26 · Esquire Korea"
+              "title": "Te has esforzado mucho para prepararte y seguro que dará sus frutos. ¡La suerte está de tu lado!",
+              "subtitle": "BANG CHAN | Apoyo para el CSAT 2027"
             },
             "pt": {
-              "title": "Mesmo que o resultado não seja bom, quero continuar criando porque é isso que realmente desejo fazer.",
-              "subtitle": "HYUNJIN | 23/10/26 · Esquire Korea"
+              "title": "Você se esforçou tanto para se preparar que com certeza terá bons resultados. A sorte está do seu lado!",
+              "subtitle": "BANG CHAN | Apoio para o CSAT 2027"
             }
           }
         },
         {
-          "id": "q_437",
+          "id": "q_634",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Don't be afraid or keep worrying. Just take a brave step forward.",
-              "subtitle": "LEE KNOW | 10/27/26 · W Korea"
+              "title": "The exam is no big deal. You're going to do great, so don't stress too much. If you're stuck, pick number 3!",
+              "subtitle": "HYUNJIN | 2027 CSAT Support"
             },
             "zh-Hans": {
-              "title": "「不要害怕，也不要一直不安，先勇敢地向前冲吧。」",
-              "subtitle": "- 李旻浩 2026.10.27 · W Korera"
+              "title": "「高考也没什么大不了的嘛。你一定会考得很棒，别太紧张，实在不会就选 3 号！」",
+              "subtitle": "- 黄铉辰 2027高考应援"
             },
             "zh-Hant": {
-              "title": "「不要害怕，也不要一直不安，先勇敢地向前衝吧。」",
-              "subtitle": "- 李旻浩 2026.10.27 · W Korera"
+              "title": "「高考也沒什麼大不了的嘛。你一定會考得很棒，別太緊張，實在不會就選 3 號！」",
+              "subtitle": "- 黃鉉辰 2027高考應援"
             },
             "es": {
-              "title": "No tengas miedo ni te preocupes tanto. Atrévete a dar el primer paso.",
-              "subtitle": "LEE KNOW | 27/10/26 · W Korea"
+              "title": "El examen no es para tanto. Te va a ir genial, así que no te agobies. ¡Si no sabes la respuesta, elige la opción 3!",
+              "subtitle": "HYUNJIN | Apoyo para el CSAT 2027"
             },
             "pt": {
-              "title": "Não tenha medo nem fique tão ansioso. Dê o primeiro passo com coragem.",
-              "subtitle": "LEE KNOW | 27/10/26 · W Korea"
+              "title": "A prova não é nenhum bicho de sete cabeças. Você vai arrasar, então relaxe. Se não souber a resposta, marque a opção 3!",
+              "subtitle": "HYUNJIN | Apoio para o CSAT 2027"
             }
           }
         },
         {
-          "id": "q_436",
+          "id": "q_633",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Consistent effort never lets you down. Even small steps will take you far someday.",
-              "subtitle": "LEE KNOW | 10/27/26 · W Korea"
+              "title": "Your results will reflect all the hard work you've put in.\nChangbin is cheering you on! Enjoy lots of delicious food afterward!",
+              "subtitle": "CHANGBIN | 2027 CSAT Support"
             },
             "zh-Hans": {
-              "title": "「持续努力是不会背叛你的。即使每次只累积一点点，总有一天也能走到很远的地方。」",
-              "subtitle": "- 李旻浩 2026.10.27 · W Korea"
+              "title": "「你付出了多少努力，就一定能考得有多好。\n彰彬会为你加油的！考完记得多吃点好吃的！」",
+              "subtitle": "- 徐彰彬 2027高考应援"
             },
             "zh-Hant": {
-              "title": "「持續努力是不會背叛你的。即使每次只累積一點點，總有一天也能走到很遠的地方。」",
-              "subtitle": "- 李旻浩 2026.10.27 · W Korea"
+              "title": "「你付出了多少努力，就一定能考得有多好。\n彰彬會為你加油的！考完記得多吃點好吃的！」",
+              "subtitle": "- 徐彰彬 2027高考應援"
             },
             "es": {
-              "title": "El esfuerzo constante nunca te falla. Incluso los pequeños pasos te llevarán lejos algún día.",
-              "subtitle": "LEE KNOW | 27/10/26 · W Korea"
+              "title": "Tus resultados reflejarán todo el esfuerzo que has hecho.\n¡Changbin te está animando! ¡Come muchas cosas ricas después!",
+              "subtitle": "CHANGBIN | Apoyo para el CSAT 2027"
             },
             "pt": {
-              "title": "O esforço contínuo nunca te decepciona. Mesmo pequenos passos vão te levar longe um dia.",
-              "subtitle": "LEE KNOW | 27/10/26 · W Korea"
+              "title": "Seus resultados vão refletir todo o seu esforço.\nO Changbin está torcendo por você! Coma muitas coisas gostosas depois!",
+              "subtitle": "CHANGBIN | Apoio para o CSAT 2027"
+            }
+          }
+        },
+        {
+          "id": "q_635",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "You've got this! You've already come this far.\nThis is nothing you can't handle. Go crush that exam!",
+              "subtitle": "HAN | 2027 CSAT Support"
+            },
+            "zh-Hans": {
+              "title": "「加油，你都已经走到这里了。\n这点小事根本不算什么，去把高考拿下吧！」",
+              "subtitle": "- 韩知城 2027高考应援"
+            },
+            "zh-Hant": {
+              "title": "「加油，你都已經走到這裡了。\n這點小事根本不算什麼，去把高考拿下吧！」",
+              "subtitle": "- 韓知城 2027高考應援"
+            },
+            "es": {
+              "title": "¡Ánimo, ya has llegado hasta aquí!\nEsto no es nada para ti. ¡Ve y arrasa en el examen!",
+              "subtitle": "HAN | Apoyo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Força, você já chegou até aqui!\nIsso não é nada para você. Vá lá e arrase na prova!",
+              "subtitle": "HAN | Apoio para o CSAT 2027"
+            }
+          }
+        },
+        {
+          "id": "q_636",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "You're all going to do great. Take all my energy with you!",
+              "subtitle": "FELIX | 2027 CSAT Support"
+            },
+            "zh-Hans": {
+              "title": "「大家一定都能做得很好。把我的能量全部带走吧！」",
+              "subtitle": "- 李龙馥 2027高考应援"
+            },
+            "zh-Hant": {
+              "title": "「大家一定都能做得很好。把我的能量全部帶走吧！」",
+              "subtitle": "- 李龍馥 2027高考應援"
+            },
+            "es": {
+              "title": "Todos lo van a hacer genial. ¡Llévense toda mi energía!",
+              "subtitle": "FELIX | Apoyo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Vocês vão se sair muito bem. Levem toda a minha energia com vocês!",
+              "subtitle": "FELIX | Apoio para o CSAT 2027"
             }
           }
         }
@@ -270,6 +322,32 @@
             "pt": {
               "title": "Você tem cicatrizes, e eu também. Não precisa se arrepender delas nem se reprimir por causa delas. Cada cicatriz tem seu próprio significado.",
               "subtitle": "BANG CHAN"
+            }
+          }
+        },
+        {
+          "id": "q_631",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "You've worked so hard to prepare for this, and I'm sure it'll pay off. Luck is on your side!",
+              "subtitle": "BANG CHAN | 2027 CSAT Support"
+            },
+            "zh-Hans": {
+              "title": "「一路以来你这么努力地准备，一定会有好结果的。好运属于你！」",
+              "subtitle": "- 方灿 2027高考应援"
+            },
+            "zh-Hant": {
+              "title": "「一路以來你這麼努力地準備，一定會有好結果的。好運屬於你！」",
+              "subtitle": "- 方燦 2027高考應援"
+            },
+            "es": {
+              "title": "Te has esforzado mucho para prepararte y seguro que dará sus frutos. ¡La suerte está de tu lado!",
+              "subtitle": "BANG CHAN | Apoyo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Você se esforçou tanto para se preparar que com certeza terá bons resultados. A sorte está do seu lado!",
+              "subtitle": "BANG CHAN | Apoio para o CSAT 2027"
             }
           }
         }
@@ -385,32 +463,6 @@
           }
         },
         {
-          "id": "q_149",
-          "emojiPath": "",
-          "i18n": {
-            "en": {
-              "title": "You did well. You're beautiful. Be happy.",
-              "subtitle": "LEE KNOW"
-            },
-            "zh-Hans": {
-              "title": "「做得很好，很漂亮，要幸福。」",
-              "subtitle": "- 李旻浩"
-            },
-            "zh-Hant": {
-              "title": "「做得好，很漂亮，要幸福。」",
-              "subtitle": "- 李旻浩"
-            },
-            "es": {
-              "title": "Lo hiciste bien. Eres hermoso. Sé feliz.",
-              "subtitle": "LEE KNOW"
-            },
-            "pt": {
-              "title": "Você foi muito bem. É lindo. Seja feliz.",
-              "subtitle": "LEE KNOW"
-            }
-          }
-        },
-        {
           "id": "q_437",
           "emojiPath": "",
           "i18n": {
@@ -437,6 +489,32 @@
           }
         },
         {
+          "id": "q_632",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Got your ID and exam ticket? Don't be nervous. Go do your best!\nI'll be cheering you on the whole time!",
+              "subtitle": "LEE KNOW | 2027 CSAT Support"
+            },
+            "zh-Hans": {
+              "title": "「身份证和准考证都带好了吧？不要紧张，好好考完再回来哦。\n我会一直为你加油的！」",
+              "subtitle": "- 李旻浩 2027高考应援"
+            },
+            "zh-Hant": {
+              "title": "「身分證和准考證都帶好了吧？不要緊張，好好考完再回來喔。\n我會一直為你加油的！」",
+              "subtitle": "- 李旻浩 2027高考應援"
+            },
+            "es": {
+              "title": "¿Llevas tu identificación y tu pase de examen? No te pongas nervioso, ¡da lo mejor de ti!\n¡Estaré animándote todo el tiempo!",
+              "subtitle": "LEE KNOW | Apoyo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Pegou seu documento e o cartão de prova? Não fique nervoso, dê o seu melhor!\nEstarei torcendo por você o tempo todo!",
+              "subtitle": "LEE KNOW | Apoio para o CSAT 2027"
+            }
+          }
+        },
+        {
           "id": "q_436",
           "emojiPath": "",
           "i18n": {
@@ -459,6 +537,32 @@
             "pt": {
               "title": "O esforço contínuo nunca te decepciona. Mesmo pequenos passos vão te levar longe um dia.",
               "subtitle": "LEE KNOW | 27/10/26 · W Korea"
+            }
+          }
+        },
+        {
+          "id": "q_149",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "You did well. You're beautiful. Be happy.",
+              "subtitle": "LEE KNOW"
+            },
+            "zh-Hans": {
+              "title": "「做得很好，很漂亮，要幸福。」",
+              "subtitle": "- 李旻浩"
+            },
+            "zh-Hant": {
+              "title": "「做得好，很漂亮，要幸福。」",
+              "subtitle": "- 李旻浩"
+            },
+            "es": {
+              "title": "Lo hiciste bien. Eres hermoso. Sé feliz.",
+              "subtitle": "LEE KNOW"
+            },
+            "pt": {
+              "title": "Você foi muito bem. É lindo. Seja feliz.",
+              "subtitle": "LEE KNOW"
             }
           }
         }
@@ -520,6 +624,32 @@
               "subtitle": "CHANGBIN | 20/10/20《SKZ-TALKER》EP.33"
             }
           }
+        },
+        {
+          "id": "q_633",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Your results will reflect all the hard work you've put in.\nChangbin is cheering you on! Enjoy lots of delicious food afterward!",
+              "subtitle": "CHANGBIN | 2027 CSAT Support"
+            },
+            "zh-Hans": {
+              "title": "「你付出了多少努力，就一定能考得有多好。\n彰彬会为你加油的！考完记得多吃点好吃的！」",
+              "subtitle": "- 徐彰彬 2027高考应援"
+            },
+            "zh-Hant": {
+              "title": "「你付出了多少努力，就一定能考得有多好。\n彰彬會為你加油的！考完記得多吃點好吃的！」",
+              "subtitle": "- 徐彰彬 2027高考應援"
+            },
+            "es": {
+              "title": "Tus resultados reflejarán todo el esfuerzo que has hecho.\n¡Changbin te está animando! ¡Come muchas cosas ricas después!",
+              "subtitle": "CHANGBIN | Apoyo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Seus resultados vão refletir todo o seu esforço.\nO Changbin está torcendo por você! Coma muitas coisas gostosas depois!",
+              "subtitle": "CHANGBIN | Apoio para o CSAT 2027"
+            }
+          }
         }
       ],
       "countdowns": []
@@ -551,6 +681,32 @@
             "pt": {
               "title": "Como acertar em tudo na primeira tentativa? Tudo bem sentir vergonha.",
               "subtitle": "HYUNJIN"
+            }
+          }
+        },
+        {
+          "id": "q_634",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The exam is no big deal. You're going to do great, so don't stress too much. If you're stuck, pick number 3!",
+              "subtitle": "HYUNJIN | 2027 CSAT Support"
+            },
+            "zh-Hans": {
+              "title": "「高考也没什么大不了的嘛。你一定会考得很棒，别太紧张，实在不会就选 3 号！」",
+              "subtitle": "- 黄铉辰 2027高考应援"
+            },
+            "zh-Hant": {
+              "title": "「高考也沒什麼大不了的嘛。你一定會考得很棒，別太緊張，實在不會就選 3 號！」",
+              "subtitle": "- 黃鉉辰 2027高考應援"
+            },
+            "es": {
+              "title": "El examen no es para tanto. Te va a ir genial, así que no te agobies. ¡Si no sabes la respuesta, elige la opción 3!",
+              "subtitle": "HYUNJIN | Apoyo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "A prova não é nenhum bicho de sete cabeças. Você vai arrasar, então relaxe. Se não souber a resposta, marque a opção 3!",
+              "subtitle": "HYUNJIN | Apoio para o CSAT 2027"
             }
           }
         },
@@ -742,6 +898,32 @@
               "subtitle": "HAN | 26/10/26 · DAZED Korea"
             }
           }
+        },
+        {
+          "id": "q_635",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "You've got this! You've already come this far.\nThis is nothing you can't handle. Go crush that exam!",
+              "subtitle": "HAN | 2027 CSAT Support"
+            },
+            "zh-Hans": {
+              "title": "「加油，你都已经走到这里了。\n这点小事根本不算什么，去把高考拿下吧！」",
+              "subtitle": "- 韩知城 2027高考应援"
+            },
+            "zh-Hant": {
+              "title": "「加油，你都已經走到這裡了。\n這點小事根本不算什麼，去把高考拿下吧！」",
+              "subtitle": "- 韓知城 2027高考應援"
+            },
+            "es": {
+              "title": "¡Ánimo, ya has llegado hasta aquí!\nEsto no es nada para ti. ¡Ve y arrasa en el examen!",
+              "subtitle": "HAN | Apoyo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Força, você já chegou até aqui!\nIsso não é nada para você. Vá lá e arrase na prova!",
+              "subtitle": "HAN | Apoio para o CSAT 2027"
+            }
+          }
         }
       ],
       "countdowns": []
@@ -827,6 +1009,32 @@
               "subtitle": "FELIX"
             }
           }
+        },
+        {
+          "id": "q_636",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "You're all going to do great. Take all my energy with you!",
+              "subtitle": "FELIX | 2027 CSAT Support"
+            },
+            "zh-Hans": {
+              "title": "「大家一定都能做得很好。把我的能量全部带走吧！」",
+              "subtitle": "- 李龙馥 2027高考应援"
+            },
+            "zh-Hant": {
+              "title": "「大家一定都能做得很好。把我的能量全部帶走吧！」",
+              "subtitle": "- 李龍馥 2027高考應援"
+            },
+            "es": {
+              "title": "Todos lo van a hacer genial. ¡Llévense toda mi energía!",
+              "subtitle": "FELIX | Apoyo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Vocês vão se sair muito bem. Levem toda a minha energia com vocês!",
+              "subtitle": "FELIX | Apoio para o CSAT 2027"
+            }
+          }
         }
       ],
       "countdowns": []
@@ -858,6 +1066,32 @@
             "pt": {
               "title": "Esperei e suportei tantas coisas… e, em meio a tudo isso, continuei tentando encontrar a felicidade.",
               "subtitle": "SEUNGMIN | 09/22/26 Birthday Live"
+            }
+          }
+        },
+        {
+          "id": "q_637",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "You must be nervous, right?\nKeep going until the very end, just like you always have. You've got this!",
+              "subtitle": "SEUNGMIN | 2027 CSAT Support"
+            },
+            "zh-Hans": {
+              "title": "「现在一定很紧张吧？\n就像一路以来那样，坚持到最后一刻吧。加油！」",
+              "subtitle": "- 金昇玟 2027高考应援"
+            },
+            "zh-Hant": {
+              "title": "「現在一定很緊張吧？\n就像一路以來那樣，堅持到最後一刻吧。加油！」",
+              "subtitle": "- 金昇玟 2027高考應援"
+            },
+            "es": {
+              "title": "Seguro que sientes muchos nervios, ¿verdad?\nSigue adelante hasta el final, como lo has hecho hasta ahora. ¡Ánimo!",
+              "subtitle": "SEUNGMIN | Apoyo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Deve estar batendo aquele nervosismo, né?\nContinue firme até o fim, como sempre fez. Você consegue!",
+              "subtitle": "SEUNGMIN | Apoio para o CSAT 2027"
             }
           }
         },
@@ -917,6 +1151,32 @@
             "pt": {
               "title": "Eu valorizo muito dizer \"eu te amo\", porque não quero que essas palavras percam o seu verdadeiro significado.",
               "subtitle": "I.N"
+            }
+          }
+        },
+        {
+          "id": "q_638",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Once the exam is over, go do everything you've been wanting to do. Just a little longer, you've got this!",
+              "subtitle": "I.N | 2027 CSAT Support"
+            },
+            "zh-Hans": {
+              "title": "「高考结束后，想做的事就全部去做吧。再加把劲！」",
+              "subtitle": "- 梁精寅 2027高考应援"
+            },
+            "zh-Hant": {
+              "title": "「高考結束後，想做的事就全部去做吧。再加把勁！」",
+              "subtitle": "- 梁精寅 2027高考應援"
+            },
+            "es": {
+              "title": "Cuando termine el examen, haz todo lo que tengas ganas de hacer. ¡Un último esfuerzo!",
+              "subtitle": "I.N | Apoyo para el CSAT 2027"
+            },
+            "pt": {
+              "title": "Quando a prova acabar, faça tudo o que estiver com vontade de fazer. Só mais um pouquinho de força!",
+              "subtitle": "I.N | Apoio para o CSAT 2027"
             }
           }
         }
