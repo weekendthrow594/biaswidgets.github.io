@@ -7,44 +7,132 @@
       "name": "TODAY",
       "quotes": [
         {
+          "id": "q_639",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "In this moment when the wind briefly fell still among the thorns, I became more myself and more beautiful.",
+              "subtitle": "YEONJUN | 04/29/26 WVS"
+            },
+            "zh-Hans": {
+              "title": "「在荆棘丛中，风暂时停歇的这一刻，我变得更像自己，也变得更加美丽了。」",
+              "subtitle": "- 崔然竣 2026.04.29 WVS"
+            },
+            "zh-Hant": {
+              "title": "「在荊棘叢中，風暫時停歇的這一刻，我變得更像自己，也變得更加美麗了。」",
+              "subtitle": "- 崔然竣 2026.04.29 WVS"
+            },
+            "es": {
+              "title": "En este instante en que el viento se detuvo entre las espinas, me volví más yo mismo y más bello.",
+              "subtitle": "YEONJUN | 29/04/26 WVS"
+            },
+            "pt": {
+              "title": "Neste instante em que o vento se acalmou entre os espinhos, tornei-me mais eu mesmo e mais bonito.",
+              "subtitle": "YEONJUN | 29/04/26 WVS"
+            }
+          }
+        },
+        {
+          "id": "q_641",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "It takes courage to keep going, and it takes courage to let go, too.",
+              "subtitle": "TAEHYUN | 10/21/26 WVS"
+            },
+            "zh-Hans": {
+              "title": "「坚持下去是勇气，选择放弃也是勇气。」",
+              "subtitle": "- 姜太显 2026.10.21 WVS"
+            },
+            "zh-Hant": {
+              "title": "「堅持下去是勇氣，選擇放棄也是勇氣。」",
+              "subtitle": "- 姜太顯 2026.10.21 WVS"
+            },
+            "es": {
+              "title": "Hace falta valor para seguir adelante, y también para decidir dejarlo ir.",
+              "subtitle": "TAEHYUN | 21/10/26 WVS"
+            },
+            "pt": {
+              "title": "É preciso coragem para continuar, e também para decidir desistir.",
+              "subtitle": "TAEHYUN | 21/10/26 WVS"
+            }
+          }
+        },
+        {
+          "id": "q_640",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Let's stay together like this, one day after another, for the rest of our lives ❤️",
+              "subtitle": "BEOMGYU | 04/27/26 WVS"
+            },
+            "zh-Hans": {
+              "title": "「我们就这样一天加上一天，一辈子在一起吧 ❤️」",
+              "subtitle": "- 崔杋圭 2026.04.27 WVS"
+            },
+            "zh-Hant": {
+              "title": "「我們就這樣一天加上一天，一輩子在一起吧 ❤️」",
+              "subtitle": "- 崔杋圭 2026.04.27 WVS"
+            },
+            "es": {
+              "title": "Sigamos juntos así, día tras día, por el resto de nuestras vidas ❤️",
+              "subtitle": "BEOMGYU | 27/04/26 WVS"
+            },
+            "pt": {
+              "title": "Vamos continuar juntos assim, dia após dia, pelo resto das nossas vidas ❤️",
+              "subtitle": "BEOMGYU | 27/04/26 WVS"
+            }
+          }
+        },
+        {
+          "id": "q_642",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I'm here for you",
+              "subtitle": "HUENINGKAI | 04/13/26"
+            },
+            "zh-Hans": {
+              "title": "I'm here for you",
+              "subtitle": "- 休宁凯 2026.04.13"
+            },
+            "zh-Hant": {
+              "title": "I'm here for you",
+              "subtitle": "- 休寧凱 2026.04.13"
+            },
+            "es": {
+              "title": "I'm here for you",
+              "subtitle": "HUENINGKAI | 13/04/26"
+            },
+            "pt": {
+              "title": "I'm here for you",
+              "subtitle": "HUENINGKAI | 13/04/26"
+            }
+          }
+        },
+        {
           "id": "q_336",
           "emojiPath": "",
           "i18n": {
+            "en": {
+              "title": "Let's have a day filled with love～\nLife's been tough, hasn't it? I'm always grateful for you, and I love you. I'll cheer you on every single day.",
+              "subtitle": "SOOBIN | 09/13/26 WVS DM"
+            },
             "zh-Hans": {
               "title": "「让我们度过充满爱的一天吧～\n生活很辛苦吧？我一直都很感谢你，也爱你，我会为你的每一天加油」",
-              "subtitle": "- 崔秀彬 9/13 Weverse DM"
+              "subtitle": "- 崔秀彬 2026.9.13 WVS DM"
             },
             "zh-Hant": {
               "title": "「讓我們度過充滿愛的一天吧～\n生活很辛苦吧？我一直都很感謝你，也愛你，我會為你的每一天加油」",
-              "subtitle": "- 崔秀彬 9/13 Weverse DM"
-            }
-          }
-        },
-        {
-          "id": "q_339",
-          "emojiPath": "",
-          "i18n": {
-            "zh-Hans": {
-              "title": "「希望今后的日子里，也只有幸福的事情满满发生！！」",
-              "subtitle": "- 姜太显 9/13 TXT Members SNS"
+              "subtitle": "- 崔秀彬 2026.9.13 WVS DM"
             },
-            "zh-Hant": {
-              "title": "「希望今後的日子裡，也只有幸福的事情滿滿發生！！」",
-              "subtitle": "- 姜太顯 9/13 TXT Members SNS"
-            }
-          }
-        },
-        {
-          "id": "q_340",
-          "emojiPath": "",
-          "i18n": {
-            "zh-Hans": {
-              "title": "「不要为了改变什么而太过努力，跟着自己的心去行动。」",
-              "subtitle": "- 休宁凯 9/28《25ans》采访"
+            "es": {
+              "title": "Pasemos un día lleno de amor～\nLa vida es difícil, ¿verdad? Siempre te estoy agradecido y te quiero. Te animaré cada día.",
+              "subtitle": "SOOBIN | 13/09/26 WVS DM"
             },
-            "zh-Hant": {
-              "title": "「不要為了改變什麼而太過努力，跟著自己的心去行動。」",
-              "subtitle": "- 休寧凱 9/28《25ans》採訪"
+            "pt": {
+              "title": "Vamos passar um dia cheio de amor～\nA vida é difícil, né? Sempre sou grato por ter você e te amo. Vou torcer por você todos os dias.",
+              "subtitle": "SOOBIN | 13/09/26 WVS DM"
             }
           }
         }
@@ -56,11 +144,63 @@
       "name": "YEONJUN",
       "quotes": [
         {
+          "id": "q_639",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "In this moment when the wind briefly fell still among the thorns, I became more myself and more beautiful.",
+              "subtitle": "YEONJUN | 04/29/26 WVS"
+            },
+            "zh-Hans": {
+              "title": "「在荆棘丛中，风暂时停歇的这一刻，我变得更像自己，也变得更加美丽了。」",
+              "subtitle": "- 崔然竣 2026.04.29 WVS"
+            },
+            "zh-Hant": {
+              "title": "「在荊棘叢中，風暫時停歇的這一刻，我變得更像自己，也變得更加美麗了。」",
+              "subtitle": "- 崔然竣 2026.04.29 WVS"
+            },
+            "es": {
+              "title": "En este instante en que el viento se detuvo entre las espinas, me volví más yo mismo y más bello.",
+              "subtitle": "YEONJUN | 29/04/26 WVS"
+            },
+            "pt": {
+              "title": "Neste instante em que o vento se acalmou entre os espinhos, tornei-me mais eu mesmo e mais bonito.",
+              "subtitle": "YEONJUN | 29/04/26 WVS"
+            }
+          }
+        },
+        {
+          "id": "q_209",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "My love for you in one word — YEONJUN.",
+              "subtitle": "YEONJUN"
+            },
+            "zh-Hans": {
+              "title": "「我对你的爱，一言然竣」",
+              "subtitle": "- 崔然竣"
+            },
+            "zh-Hant": {
+              "title": "「我對你的愛，一言然竣」",
+              "subtitle": "- 崔然竣"
+            },
+            "es": {
+              "title": "Mi amor por ti en una palabra — YEONJUN.",
+              "subtitle": "YEONJUN"
+            },
+            "pt": {
+              "title": "Meu amor por você em uma palavra — YEONJUN.",
+              "subtitle": "YEONJUN"
+            }
+          }
+        },
+        {
           "id": "q_049",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Every day, there is definitely something beautiful hidden inside.",
+              "title": "There's always something beautiful hidden in every day.",
               "subtitle": "YEONJUN × UNICEF"
             },
             "zh-Hans": {
@@ -72,11 +212,11 @@
               "subtitle": "- 崔然竣 × UNICEF"
             },
             "es": {
-              "title": "En cada día, seguro hay algo hermoso escondido.",
+              "title": "Cada día esconde algo hermoso.",
               "subtitle": "YEONJUN × UNICEF"
             },
             "pt": {
-              "title": "Em cada dia, com certeza existe algo bonito escondido.",
+              "title": "Cada dia esconde algo bonito.",
               "subtitle": "YEONJUN × UNICEF"
             }
           }
@@ -86,11 +226,11 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "You are not alone. We will tune ourselves to the frequency of your heart and wait for you.",
+              "title": "You're not alone.\nWe'll tune in to the rhythm of your heart and wait for you.",
               "subtitle": "YEONJUN × UNICEF"
             },
             "zh-Hans": {
-              "title": "「你不是一个人我们会配合你心灵的频率，并等待着你」",
+              "title": "「你不是一个人\n我们会配合你心灵的频率，并等待着你」",
               "subtitle": "- 崔然竣 × UNICEF"
             },
             "zh-Hant": {
@@ -98,11 +238,11 @@
               "subtitle": "- 崔然竣 × UNICEF"
             },
             "es": {
-              "title": "No estás solo. Nos ajustaremos a la frecuencia de tu corazón y te esperaremos.",
+              "title": "No estás solo.\nNos sintonizaremos con el ritmo de tu corazón y te esperaremos.",
               "subtitle": "YEONJUN × UNICEF"
             },
             "pt": {
-              "title": "Você não está sozinho. Vamos nos ajustar à frequência do seu coração e esperar por você.",
+              "title": "Você não está sozinho.\nVamos entrar em sintonia com o ritmo do seu coração e esperar por você.",
               "subtitle": "YEONJUN × UNICEF"
             }
           }
@@ -112,7 +252,7 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "No matter what, the path of my life will lead to you.",
+              "title": "No matter what, every path in my life leads to you.",
               "subtitle": "YEONJUN"
             },
             "zh-Hans": {
@@ -124,11 +264,11 @@
               "subtitle": "- 崔然竣"
             },
             "es": {
-              "title": "Pase lo que pase, el camino de mi vida me llevará hasta ti.",
+              "title": "Pase lo que pase, todos los caminos de mi vida me llevan a ti.",
               "subtitle": "YEONJUN"
             },
             "pt": {
-              "title": "Não importa o que aconteça, o caminho da minha vida vai me levar até você.",
+              "title": "Aconteça o que acontecer, todos os caminhos da minha vida me levam até você.",
               "subtitle": "YEONJUN"
             }
           }
@@ -138,11 +278,11 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "You said we'd be together tomorrow. And when tomorrow comes, we'll still be together.",
+              "title": "You said we'd be together tomorrow, and tomorrow we'll still be together.",
               "subtitle": "YEONJUN"
             },
             "zh-Hans": {
-              "title": "「你说，明天我们会在一起；到了明天，我们依然会在一起。」",
+              "title": "「你说明天我们在一起，明天我们还会在一起。」",
               "subtitle": "- 崔然竣"
             },
             "zh-Hant": {
@@ -150,11 +290,11 @@
               "subtitle": "- 崔然竣"
             },
             "es": {
-              "title": "Dijiste que mañana estaríamos juntos. Y cuando llegue ese mañana, seguiremos juntos.",
+              "title": "Dijiste que mañana estaríamos juntos, y mañana seguiremos juntos.",
               "subtitle": "YEONJUN"
             },
             "pt": {
-              "title": "Você disse que amanhã estaríamos juntos. E quando o amanhã chegar, ainda estaremos juntos.",
+              "title": "Você disse que amanhã estaríamos juntos, e amanhã continuaremos juntos.",
               "subtitle": "YEONJUN"
             }
           }
@@ -164,7 +304,7 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "It’s not that you were lucky to meet good people. It’s because you are a good person yourself, so good people gather around you.",
+              "title": "It's not luck that brings good people into your life. You're surrounded by good people because you're a wonderful person yourself.",
               "subtitle": "YEONJUN"
             },
             "zh-Hans": {
@@ -176,26 +316,12 @@
               "subtitle": "- 崔然竣"
             },
             "es": {
-              "title": "No es que tuvieras suerte de conocer a buenas personas. Es porque tú mismo eres una buena persona, por eso buenas personas se reúnen a tu alrededor.",
+              "title": "No es cuestión de suerte que encuentres buenas personas. Estás rodeado de ellas porque tú también eres una persona maravillosa.",
               "subtitle": "YEONJUN"
             },
             "pt": {
-              "title": "Não é que você tenha tido sorte de encontrar boas pessoas. É porque você mesmo é uma boa pessoa, por isso boas pessoas se reúnem ao seu redor.",
+              "title": "Não é por sorte que você encontra pessoas boas. Você está cercado delas porque também é uma pessoa maravilhosa.",
               "subtitle": "YEONJUN"
-            }
-          }
-        },
-        {
-          "id": "q_209",
-          "emojiPath": "",
-          "i18n": {
-            "zh-Hans": {
-              "title": "「我对你的爱，一言然竣」",
-              "subtitle": "- 崔然竣"
-            },
-            "zh-Hant": {
-              "title": "「我對你的愛，一言然竣」",
-              "subtitle": "- 崔然竣"
             }
           }
         }
@@ -211,7 +337,7 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "It is enough to shine as yourself. You don’t need to compare yourself with anyone.",
+              "title": "Just shine as yourself. You don't need to compare yourself to anyone.",
               "subtitle": "SOOBIN × UNICEF"
             },
             "zh-Hans": {
@@ -223,11 +349,11 @@
               "subtitle": "- 崔秀彬 × UNICEF"
             },
             "es": {
-              "title": "Basta con brillar siendo tú mismo. No necesitas compararte con nadie.",
+              "title": "Simplemente brilla siendo tú. No necesitas compararte con nadie.",
               "subtitle": "SOOBIN × UNICEF"
             },
             "pt": {
-              "title": "Basta brilhar sendo você mesmo. Você não precisa se comparar com ninguém.",
+              "title": "Apenas brilhe sendo você. Não precisa se comparar com ninguém.",
               "subtitle": "SOOBIN × UNICEF"
             }
           }
@@ -236,13 +362,25 @@
           "id": "q_336",
           "emojiPath": "",
           "i18n": {
+            "en": {
+              "title": "Let's have a day filled with love～\nLife's been tough, hasn't it? I'm always grateful for you, and I love you. I'll cheer you on every single day.",
+              "subtitle": "SOOBIN | 09/13/26 WVS DM"
+            },
             "zh-Hans": {
               "title": "「让我们度过充满爱的一天吧～\n生活很辛苦吧？我一直都很感谢你，也爱你，我会为你的每一天加油」",
-              "subtitle": "- 崔秀彬 9/13 Weverse DM"
+              "subtitle": "- 崔秀彬 2026.9.13 WVS DM"
             },
             "zh-Hant": {
               "title": "「讓我們度過充滿愛的一天吧～\n生活很辛苦吧？我一直都很感謝你，也愛你，我會為你的每一天加油」",
-              "subtitle": "- 崔秀彬 9/13 Weverse DM"
+              "subtitle": "- 崔秀彬 2026.9.13 WVS DM"
+            },
+            "es": {
+              "title": "Pasemos un día lleno de amor～\nLa vida es difícil, ¿verdad? Siempre te estoy agradecido y te quiero. Te animaré cada día.",
+              "subtitle": "SOOBIN | 13/09/26 WVS DM"
+            },
+            "pt": {
+              "title": "Vamos passar um dia cheio de amor～\nA vida é difícil, né? Sempre sou grato por ter você e te amo. Vou torcer por você todos os dias.",
+              "subtitle": "SOOBIN | 13/09/26 WVS DM"
             }
           }
         },
@@ -251,7 +389,7 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "It’s not because of me that you found your courage. MOA has always been brave.",
+              "title": "You didn't find courage because of me. MOA, you've always been brave.",
               "subtitle": "SOOBIN"
             },
             "zh-Hans": {
@@ -263,11 +401,11 @@
               "subtitle": "- 崔秀彬"
             },
             "es": {
-              "title": "No fue por mí que encontraste valor. MOA siempre ha sido valiente.",
+              "title": "No fue por mí que encontraste el valor. MOA, siempre has sido valiente.",
               "subtitle": "SOOBIN"
             },
             "pt": {
-              "title": "Não foi por minha causa que você criou coragem. MOA sempre foi corajoso.",
+              "title": "Não foi por minha causa que você encontrou coragem. MOA, você sempre foi valente.",
               "subtitle": "SOOBIN"
             }
           }
@@ -277,7 +415,7 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "You may feel like this difficult time will last forever, but the days won’t always be like this.",
+              "title": "It may feel like these hard times will last forever, but life won't always be this way.",
               "subtitle": "SOOBIN × UNICEF"
             },
             "zh-Hans": {
@@ -289,11 +427,11 @@
               "subtitle": "- 崔秀彬 × UNICEF"
             },
             "es": {
-              "title": "Quizás sientas que este momento difícil durará para siempre, pero los días no siempre serán así.",
+              "title": "Quizás sientas que estos momentos difíciles durarán para siempre, pero la vida no siempre será así.",
               "subtitle": "SOOBIN × UNICEF"
             },
             "pt": {
-              "title": "Talvez você sinta que este momento difícil vai durar para sempre, mas os dias nem sempre serão assim.",
+              "title": "Talvez você sinta que esses momentos difíceis vão durar para sempre, mas a vida nem sempre será assim.",
               "subtitle": "SOOBIN × UNICEF"
             }
           }
@@ -302,6 +440,10 @@
           "id": "q_210",
           "emojiPath": "",
           "i18n": {
+            "en": {
+              "title": "I'm your best friend, your SOOBIN.",
+              "subtitle": "SOOBIN"
+            },
             "zh-Hans": {
               "title": "「我是你最优秀的彬友」",
               "subtitle": "- 崔秀彬"
@@ -309,6 +451,14 @@
             "zh-Hant": {
               "title": "「我是你最優秀的彬友」",
               "subtitle": "- 崔秀彬"
+            },
+            "es": {
+              "title": "Soy tu mejor amigo, tu SOOBIN.",
+              "subtitle": "SOOBIN"
+            },
+            "pt": {
+              "title": "Sou seu melhor amigo, seu SOOBIN.",
+              "subtitle": "SOOBIN"
             }
           }
         }
@@ -320,11 +470,37 @@
       "name": "BEOMGYU",
       "quotes": [
         {
+          "id": "q_640",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Let's stay together like this, one day after another, for the rest of our lives ❤️",
+              "subtitle": "BEOMGYU | 04/27/26 WVS"
+            },
+            "zh-Hans": {
+              "title": "「我们就这样一天加上一天，一辈子在一起吧 ❤️」",
+              "subtitle": "- 崔杋圭 2026.04.27 WVS"
+            },
+            "zh-Hant": {
+              "title": "「我們就這樣一天加上一天，一輩子在一起吧 ❤️」",
+              "subtitle": "- 崔杋圭 2026.04.27 WVS"
+            },
+            "es": {
+              "title": "Sigamos juntos así, día tras día, por el resto de nuestras vidas ❤️",
+              "subtitle": "BEOMGYU | 27/04/26 WVS"
+            },
+            "pt": {
+              "title": "Vamos continuar juntos assim, dia após dia, pelo resto das nossas vidas ❤️",
+              "subtitle": "BEOMGYU | 27/04/26 WVS"
+            }
+          }
+        },
+        {
           "id": "q_056",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Don’t fall into pain trying to solve everything on your own.",
+              "title": "Don't put yourself through the pain of trying to solve everything alone.",
               "subtitle": "BEOMGYU × UNICEF"
             },
             "zh-Hans": {
@@ -336,11 +512,11 @@
               "subtitle": "- 崔杋圭 × UNICEF"
             },
             "es": {
-              "title": "No caigas en el dolor por intentar resolverlo todo tú solo.",
+              "title": "No te hagas sufrir intentando resolverlo todo por tu cuenta.",
               "subtitle": "BEOMGYU × UNICEF"
             },
             "pt": {
-              "title": "Não mergulhe na dor tentando resolver tudo sozinho.",
+              "title": "Não se faça sofrer tentando resolver tudo sozinho.",
               "subtitle": "BEOMGYU × UNICEF"
             }
           }
@@ -350,7 +526,7 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Nothing lasts forever. That’s exactly why every moment we spend together is precious.",
+              "title": "Nothing lasts forever, and that's what makes every moment we spend together so precious.",
               "subtitle": "BEOMGYU"
             },
             "zh-Hans": {
@@ -362,11 +538,11 @@
               "subtitle": "- 崔杋圭"
             },
             "es": {
-              "title": "Nada dura para siempre. Precisamente por eso, cada momento que pasamos juntos es precioso.",
+              "title": "Nada dura para siempre, y eso es lo que hace tan precioso cada momento que pasamos juntos.",
               "subtitle": "BEOMGYU"
             },
             "pt": {
-              "title": "Nada dura para sempre. É exatamente por isso que cada momento que passamos juntos é precioso.",
+              "title": "Nada dura para sempre, e é isso que torna tão precioso cada momento que passamos juntos.",
               "subtitle": "BEOMGYU"
             }
           }
@@ -376,11 +552,11 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "It’s okay if you want to cry. Crying is nothing to be ashamed of.",
+              "title": "It's okay to cry. There's nothing shameful about shedding tears.",
               "subtitle": "BEOMGYU"
             },
             "zh-Hans": {
-              "title": "「想哭也没关系，哭泣并不是什么丢脸的事喔」",
+              "title": "「想哭也没关系，哭泣并不是什么丢脸的事哦」",
               "subtitle": "- 崔杋圭"
             },
             "zh-Hant": {
@@ -388,11 +564,11 @@
               "subtitle": "- 崔杋圭"
             },
             "es": {
-              "title": "Está bien si tienes ganas de llorar. Llorar no es algo de lo que debas avergonzarte.",
+              "title": "Está bien llorar. No hay nada de qué avergonzarse.",
               "subtitle": "BEOMGYU"
             },
             "pt": {
-              "title": "Tudo bem se você quiser chorar. Chorar não é motivo para ter vergonha.",
+              "title": "Tudo bem chorar. Não há nada de vergonhoso nisso.",
               "subtitle": "BEOMGYU"
             }
           }
@@ -402,7 +578,7 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "You are already doing so well right now.",
+              "title": "You're already doing so well.",
               "subtitle": "BEOMGYU × UNICEF"
             },
             "zh-Hans": {
@@ -414,11 +590,11 @@
               "subtitle": "- 崔杋圭 × UNICEF"
             },
             "es": {
-              "title": "Ahora mismo ya lo estás haciendo muy bien.",
+              "title": "Ya lo estás haciendo muy bien.",
               "subtitle": "BEOMGYU × UNICEF"
             },
             "pt": {
-              "title": "Você já está indo muito bem agora.",
+              "title": "Você já está se saindo muito bem.",
               "subtitle": "BEOMGYU × UNICEF"
             }
           }
@@ -427,13 +603,25 @@
           "id": "q_211",
           "emojiPath": "",
           "i18n": {
+            "en": {
+              "title": "If loving you were a game,\nI'd break the rules for you over and over again.",
+              "subtitle": "BEOMGYU"
+            },
             "zh-Hans": {
-              "title": "如果爱你是一场游戏\n我愿意为你一直杋圭",
+              "title": "「如果爱你是一场游戏，\n我愿意为你一直杋圭。」",
               "subtitle": "- 崔杋圭"
             },
             "zh-Hant": {
-              "title": "如果愛你是一場遊戲，\n我願意為你一直杋圭。",
+              "title": "「如果愛你是一場遊戲，\n我願意為你一直杋圭。」",
               "subtitle": "- 崔杋圭"
+            },
+            "es": {
+              "title": "Si amarte fuera un juego,\nrompería las reglas por ti una y otra vez.",
+              "subtitle": "BEOMGYU"
+            },
+            "pt": {
+              "title": "Se te amar fosse um jogo,\neu quebraria as regras por você quantas vezes fosse preciso.",
+              "subtitle": "BEOMGYU"
             }
           }
         }
@@ -445,11 +633,37 @@
       "name": "TAEHYUN",
       "quotes": [
         {
+          "id": "q_641",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "It takes courage to keep going, and it takes courage to let go, too.",
+              "subtitle": "TAEHYUN | 10/21/26 WVS"
+            },
+            "zh-Hans": {
+              "title": "「坚持下去是勇气，选择放弃也是勇气。」",
+              "subtitle": "- 姜太显 2026.10.21 WVS"
+            },
+            "zh-Hant": {
+              "title": "「堅持下去是勇氣，選擇放棄也是勇氣。」",
+              "subtitle": "- 姜太顯 2026.10.21 WVS"
+            },
+            "es": {
+              "title": "Hace falta valor para seguir adelante, y también para decidir dejarlo ir.",
+              "subtitle": "TAEHYUN | 21/10/26 WVS"
+            },
+            "pt": {
+              "title": "É preciso coragem para continuar, e também para decidir desistir.",
+              "subtitle": "TAEHYUN | 21/10/26 WVS"
+            }
+          }
+        },
+        {
           "id": "q_058",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "When you feel like you can’t hold on anymore, press pause first.",
+              "title": "When you feel like you can't keep going, it's okay to hit pause.",
               "subtitle": "TAEHYUN × UNICEF"
             },
             "zh-Hans": {
@@ -461,11 +675,11 @@
               "subtitle": "- 姜太顯 × UNICEF"
             },
             "es": {
-              "title": "Cuando sientas que ya no puedes seguir aguantando, primero presiona pausa.",
+              "title": "Cuando sientas que no puedes más, está bien ponerle pausa a todo.",
               "subtitle": "TAEHYUN × UNICEF"
             },
             "pt": {
-              "title": "Quando sentir que não consegue mais aguentar, aperte pausa primeiro.",
+              "title": "Quando sentir que não aguenta mais, tudo bem apertar o botão de pausa.",
               "subtitle": "TAEHYUN × UNICEF"
             }
           }
@@ -475,24 +689,24 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "People always compare passion and effort to something hot and burning. But anyone who has truly worked hard should know that those are actually lonely and cold moments.",
-              "subtitle": "TAEHYUN · WITH SUGA"
+              "title": "People often describe passion and hard work as something fiery and burning.\nBut anyone who's truly worked hard knows those moments are actually cold and lonely.",
+              "subtitle": "TAEHYUN | WITH SUGA"
             },
             "zh-Hans": {
-              "title": "「人们总是把热情和努力比喻成热烈的、燃烧的东西但努力过的人都应该知道，其实那些都是孤独且冰冷的瞬间」",
-              "subtitle": "- 姜太显 WITH SUGA "
+              "title": "「人们总是把热情和努力比喻成热烈的、燃烧的东西\n但努力过的人都应该知道，其实那些都是孤独且冰冷的瞬间」",
+              "subtitle": "- 姜太显 WITH SUGA"
             },
             "zh-Hant": {
               "title": "「人們總是把熱情和努力比喻成熱烈的、燃燒的東西\n但努力過的人都應該知道，其實那些都是孤獨且冰冷的瞬間」",
-              "subtitle": "- 姜太顯 WITH SUGA "
+              "subtitle": "- 姜太顯 WITH SUGA"
             },
             "es": {
-              "title": "La gente siempre compara la pasión y el esfuerzo con algo ardiente y en llamas. Pero cualquiera que se haya esforzado de verdad debería saber que, en realidad, son momentos solitarios y fríos.",
-              "subtitle": "TAEHYUN · WITH SUGA"
+              "title": "La gente suele comparar la pasión y el esfuerzo con un fuego ardiente.\nPero quien se ha esforzado de verdad sabe que esos momentos son, en realidad, fríos y solitarios.",
+              "subtitle": "TAEHYUN | WITH SUGA"
             },
             "pt": {
-              "title": "As pessoas sempre comparam paixão e esforço a algo quente e ardente. Mas quem já se esforçou de verdade deve saber que, na verdade, são momentos solitários e frios.",
-              "subtitle": "TAEHYUN · WITH SUGA"
+              "title": "As pessoas costumam comparar a paixão e o esforço a um fogo ardente.\nMas quem já se esforçou de verdade sabe que esses momentos são, na realidade, frios e solitários.",
+              "subtitle": "TAEHYUN | WITH SUGA"
             }
           }
         },
@@ -501,24 +715,24 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "In this world, one of the most useless emotions in relationships is pride.",
-              "subtitle": "TAEHYUN · 2026.06.03 Weverse Live"
+              "title": "Pride is one of the most useless emotions in human relationships.",
+              "subtitle": "TAEHYUN | 06/03/26 Weverse Live"
             },
             "zh-Hans": {
               "title": "「在世上 人际关系中最没用的感情之一就是自尊心」",
-              "subtitle": "- 姜太显 20260603 weverse live"
+              "subtitle": "- 姜太显 2026.06.03 Weverse Live"
             },
             "zh-Hant": {
               "title": "「在世上 人際關係中最沒用的感情之一就是自尊心」",
-              "subtitle": "- 姜太顯 20260603 weverse live"
+              "subtitle": "- 姜太顯 2026.06.03 Weverse Live"
             },
             "es": {
-              "title": "En este mundo, una de las emociones más inútiles en las relaciones es el orgullo.",
-              "subtitle": "TAEHYUN · 2026.06.03 Weverse Live"
+              "title": "El orgullo es uno de los sentimientos más inútiles en las relaciones humanas.",
+              "subtitle": "TAEHYUN | 03/06/26 Weverse Live"
             },
             "pt": {
-              "title": "Neste mundo, uma das emoções mais inúteis nos relacionamentos é o orgulho.",
-              "subtitle": "TAEHYUN · 2026.06.03 Weverse Live"
+              "title": "O orgulho é um dos sentimentos mais inúteis nas relações humanas.",
+              "subtitle": "TAEHYUN | 03/06/26 Weverse Live"
             }
           }
         },
@@ -527,11 +741,11 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "If MOA is my youth, then as long as you're with me, my life will always be youth.",
+              "title": "If MOA is my youth, then I'll be forever young.",
               "subtitle": "TAEHYUN"
             },
             "zh-Hans": {
-              "title": "「如果说MOA是我的青春，那么无论何时，我的人生都是青春。」",
+              "title": "「如果说MOA是我的青春，那么我的人生无论何时都是青春。」",
               "subtitle": "- 姜太显"
             },
             "zh-Hant": {
@@ -539,11 +753,11 @@
               "subtitle": "- 姜太顯"
             },
             "es": {
-              "title": "Si MOA es mi juventud, entonces mi vida siempre será juventud.",
+              "title": "Si MOA es mi juventud, entonces seré joven para siempre.",
               "subtitle": "TAEHYUN"
             },
             "pt": {
-              "title": "Se MOA é a minha juventude, então a minha vida sempre será juventude.",
+              "title": "Se MOA é a minha juventude, então serei jovem para sempre.",
               "subtitle": "TAEHYUN"
             }
           }
@@ -553,38 +767,24 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Don’t fall just because you want to walk a little faster. If there is something you can hold on to, hold on to it. If you meet an icy road, avoid it. Step by step, move forward steadily.",
-              "subtitle": "TAEHYUN · 2025.12.07 WVS LIVE ❄️"
+              "title": "Don't stumble just because you want to move faster.\nHold on to whatever you can, avoid icy paths and keep moving forward, one steady step at a time.",
+              "subtitle": "TAEHYUN | 12/07/25 WVS LIVE ❄️"
             },
             "zh-Hans": {
               "title": "「不要因为想走得快一些而跌倒了\n有能够抓住的东西就扶一下，遇到结冰的路面就避开，一步一步，好好地稳步向前」",
-              "subtitle": "- 姜太显 20251207 WVS LIVE ❄️"
+              "subtitle": "- 姜太显 2025.12.07 WVS LIVE ❄️"
             },
             "zh-Hant": {
               "title": "「不要因為想走得快一些而跌倒了\n有能夠抓住的東西就扶一下，遇到結冰的路面就避開，一步一步，好好地穩步向前」",
-              "subtitle": "- 姜太顯 20251207 WVS LIVE ❄️"
+              "subtitle": "- 姜太顯 2025.12.07 WVS LIVE ❄️"
             },
             "es": {
-              "title": "No te caigas solo por querer caminar un poco más rápido. Si hay algo a lo que puedas sujetarte, apóyate en ello. Si encuentras un camino helado, evítalo. Paso a paso, avanza con calma y firmeza.",
-              "subtitle": "TAEHYUN · 2025.12.07 WVS LIVE ❄️"
+              "title": "No tropieces por querer ir más rápido.\nApóyate en lo que puedas, evita los caminos helados y sigue adelante, paso a paso, con firmeza.",
+              "subtitle": "TAEHYUN | 07/12/25 WVS LIVE ❄️"
             },
             "pt": {
-              "title": "Não caia só porque quer andar um pouco mais rápido. Se houver algo em que possa se apoiar, apoie-se. Se encontrar um caminho congelado, desvie dele. Passo a passo, siga em frente com calma e firmeza.",
-              "subtitle": "TAEHYUN · 2025.12.07 WVS LIVE ❄️"
-            }
-          }
-        },
-        {
-          "id": "q_339",
-          "emojiPath": "",
-          "i18n": {
-            "zh-Hans": {
-              "title": "「希望今后的日子里，也只有幸福的事情满满发生！！」",
-              "subtitle": "- 姜太显 9/13 TXT Members SNS"
-            },
-            "zh-Hant": {
-              "title": "「希望今後的日子裡，也只有幸福的事情滿滿發生！！」",
-              "subtitle": "- 姜太顯 9/13 TXT Members SNS"
+              "title": "Não tropece por querer andar mais rápido.\nApoie-se no que puder, evite os caminhos congelados e siga em frente, um passo firme de cada vez.",
+              "subtitle": "TAEHYUN | 07/12/25 WVS LIVE ❄️"
             }
           }
         },
@@ -593,11 +793,11 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Being willing to face sadness is a very brave thing. You are already doing so well right now.",
+              "title": "Facing your sadness takes a lot of courage.\nYou're already doing so well.",
               "subtitle": "TAEHYUN × UNICEF"
             },
             "zh-Hans": {
-              "title": "「愿意面对悲伤，是一件非常勇敢的事你现在已经做得很好了」",
+              "title": "「愿意面对悲伤，是一件非常勇敢的事\n你现在已经做得很好了」",
               "subtitle": "- 姜太显 × UNICEF"
             },
             "zh-Hant": {
@@ -605,12 +805,38 @@
               "subtitle": "- 姜太顯 × UNICEF"
             },
             "es": {
-              "title": "Estar dispuesto a enfrentar la tristeza es algo muy valiente. Ahora mismo ya lo estás haciendo muy bien.",
+              "title": "Afrontar tu tristeza requiere mucho valor.\nYa lo estás haciendo muy bien.",
               "subtitle": "TAEHYUN × UNICEF"
             },
             "pt": {
-              "title": "Estar disposto a encarar a tristeza é algo muito corajoso. Você já está indo muito bem agora.",
+              "title": "Enfrentar a própria tristeza exige muita coragem.\nVocê já está se saindo muito bem.",
               "subtitle": "TAEHYUN × UNICEF"
+            }
+          }
+        },
+        {
+          "id": "q_339",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I hope your days ahead are filled with nothing but happiness!!",
+              "subtitle": "TAEHYUN | 09/13/26 TXT Members SNS"
+            },
+            "zh-Hans": {
+              "title": "「希望今后的日子里，也只有幸福的事情满满发生！！」",
+              "subtitle": "- 姜太显 2026.9.13 TXT Members SNS"
+            },
+            "zh-Hant": {
+              "title": "「希望今後的日子裡，也只有幸福的事情滿滿發生！！」",
+              "subtitle": "- 姜太顯 2026.9.13 TXT Members SNS"
+            },
+            "es": {
+              "title": "¡¡Espero que los días que vienen estén llenos de pura felicidad!!",
+              "subtitle": "TAEHYUN | 13/09/26 TXT Members SNS"
+            },
+            "pt": {
+              "title": "Espero que os próximos dias sejam repletos de pura felicidade!!",
+              "subtitle": "TAEHYUN | 13/09/26 TXT Members SNS"
             }
           }
         },
@@ -618,13 +844,25 @@
           "id": "q_212",
           "emojiPath": "",
           "i18n": {
+            "en": {
+              "title": "It's just too obvious\nhow much I like you.",
+              "subtitle": "TAEHYUN"
+            },
             "zh-Hans": {
-              "title": "「喜欢你这件事，\n真的太显而易见了」",
+              "title": "「喜欢你这件事，\n真的太显而易见了。」",
               "subtitle": "- 姜太显"
             },
             "zh-Hant": {
               "title": "「喜歡你這件事，\n真的太顯而易見了。」",
               "subtitle": "- 姜太顯"
+            },
+            "es": {
+              "title": "Es demasiado evidente\nlo mucho que me gustas.",
+              "subtitle": "TAEHYUN"
+            },
+            "pt": {
+              "title": "É óbvio demais\no quanto eu gosto de você.",
+              "subtitle": "TAEHYUN"
             }
           }
         }
@@ -636,11 +874,37 @@
       "name": "HUENING",
       "quotes": [
         {
+          "id": "q_642",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I'm here for you",
+              "subtitle": "HUENINGKAI | 04/13/26"
+            },
+            "zh-Hans": {
+              "title": "I'm here for you",
+              "subtitle": "- 休宁凯 2026.04.13"
+            },
+            "zh-Hant": {
+              "title": "I'm here for you",
+              "subtitle": "- 休寧凱 2026.04.13"
+            },
+            "es": {
+              "title": "I'm here for you",
+              "subtitle": "HUENINGKAI | 13/04/26"
+            },
+            "pt": {
+              "title": "I'm here for you",
+              "subtitle": "HUENINGKAI | 13/04/26"
+            }
+          }
+        },
+        {
           "id": "q_047",
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "What matters is finding your own way to truly make yourself feel better.",
+              "title": "What matters is finding your own way to truly feel better.",
               "subtitle": "HUENINGKAI × UNICEF"
             },
             "zh-Hans": {
@@ -652,11 +916,11 @@
               "subtitle": "- 休寧凱 × UNICEF"
             },
             "es": {
-              "title": "Lo importante es encontrar tu propia manera de hacer que realmente te sientas mejor.",
+              "title": "Lo importante es encontrar tu propia manera de sentirte mejor de verdad.",
               "subtitle": "HUENINGKAI × UNICEF"
             },
             "pt": {
-              "title": "O importante é encontrar o seu próprio jeito de realmente se sentir melhor.",
+              "title": "O importante é encontrar sua própria maneira de se sentir melhor de verdade.",
               "subtitle": "HUENINGKAI × UNICEF"
             }
           }
@@ -665,13 +929,25 @@
           "id": "q_340",
           "emojiPath": "",
           "i18n": {
+            "en": {
+              "title": "Don't push yourself too hard to change things. Just follow your heart.",
+              "subtitle": "HUENINGKAI | 09/28/26 25ans Interview"
+            },
             "zh-Hans": {
               "title": "「不要为了改变什么而太过努力，跟着自己的心去行动。」",
-              "subtitle": "- 休宁凯 9/28《25ans》采访"
+              "subtitle": "- 休宁凯 2026.9.28《25ans》采访"
             },
             "zh-Hant": {
               "title": "「不要為了改變什麼而太過努力，跟著自己的心去行動。」",
-              "subtitle": "- 休寧凱 9/28《25ans》採訪"
+              "subtitle": "- 休寧凱 2026.9.28《25ans》採訪"
+            },
+            "es": {
+              "title": "No te esfuerces demasiado por cambiar las cosas. Simplemente sigue a tu corazón.",
+              "subtitle": "HUENINGKAI | 28/09/26 Entrevista con 25ans"
+            },
+            "pt": {
+              "title": "Não se esforce demais para mudar as coisas. Apenas siga seu coração.",
+              "subtitle": "HUENINGKAI | 28/09/26 Entrevista à 25ans"
             }
           }
         },
@@ -680,7 +956,7 @@
           "emojiPath": "",
           "i18n": {
             "en": {
-              "title": "Sometimes, please be a little gentler with yourself too.",
+              "title": "Sometimes, remember to be gentle with yourself, too.",
               "subtitle": "HUENINGKAI × UNICEF"
             },
             "zh-Hans": {
@@ -692,11 +968,11 @@
               "subtitle": "- 休寧凱 × UNICEF"
             },
             "es": {
-              "title": "A veces, por favor, sé un poco más amable contigo mismo también.",
+              "title": "A veces, recuerda ser amable contigo también.",
               "subtitle": "HUENINGKAI × UNICEF"
             },
             "pt": {
-              "title": "Às vezes, por favor, seja um pouco mais gentil consigo mesmo também.",
+              "title": "Às vezes, lembre-se de ser gentil consigo também.",
               "subtitle": "HUENINGKAI × UNICEF"
             }
           }
@@ -705,13 +981,25 @@
           "id": "q_213",
           "emojiPath": "",
           "i18n": {
+            "en": {
+              "title": "Huening-hi, welcome in!",
+              "subtitle": "HUENINGKAI"
+            },
             "zh-Hans": {
-              "title": "「宁好，欢光临」",
+              "title": "「宁好，缓光临」",
               "subtitle": "- 休宁凯"
             },
             "zh-Hant": {
               "title": "「寧好，緩光臨」",
               "subtitle": "- 休寧凱"
+            },
+            "es": {
+              "title": "¡Huening-hola, bienvenidos!",
+              "subtitle": "HUENINGKAI"
+            },
+            "pt": {
+              "title": "Huening-oi, sejam bem-vindos!",
+              "subtitle": "HUENINGKAI"
             }
           }
         }
