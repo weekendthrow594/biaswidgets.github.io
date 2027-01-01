@@ -1,0 +1,457 @@
+{
+  "id": "t1",
+  "name": "T1",
+  "members": [
+    {
+      "id": "t1_zeus",
+      "name": "ZEUS",
+      "quotes": [
+        {
+          "id": "q_652",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Who doesn't work hard? You have to play well. That's what matters most.",
+              "subtitle": "ZEUS"
+            },
+            "zh-Hans": {
+              "title": "「谁会不努力呢？要打好，打得好才是最重要的」",
+              "subtitle": "- Zeus"
+            },
+            "zh-Hant": {
+              "title": "「誰會不努力呢？要打好，打得好才是最重要的」",
+              "subtitle": "- Zeus"
+            },
+            "es": {
+              "title": "¿Quién no se esfuerza? Hay que jugar bien. Eso es lo más importante.",
+              "subtitle": "ZEUS"
+            },
+            "pt": {
+              "title": "Quem não se esforça? É preciso jogar bem. É isso que mais importa.",
+              "subtitle": "ZEUS"
+            }
+          }
+        },
+        {
+          "id": "q_651",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "You have to believe you're the best in the world before you can truly become the best.",
+              "subtitle": "ZEUS"
+            },
+            "zh-Hans": {
+              "title": "「心态上要先认可自己是世界第一，才能真正做到世界第一」",
+              "subtitle": "- Zeus"
+            },
+            "zh-Hant": {
+              "title": "「心態上要先認可自己是世界第一，才能真正做到世界第一」",
+              "subtitle": "- Zeus"
+            },
+            "es": {
+              "title": "Primero tienes que creer que eres el mejor del mundo para poder llegar a serlo de verdad.",
+              "subtitle": "ZEUS"
+            },
+            "pt": {
+              "title": "Primeiro você precisa acreditar que é o melhor do mundo para realmente se tornar o melhor.",
+              "subtitle": "ZEUS"
+            }
+          }
+        },
+        {
+          "id": "q_650",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "A bird perched on a branch never fears it breaking, because it trusts its own wings, not the branch.",
+              "subtitle": "ZEUS"
+            },
+            "zh-Hans": {
+              "title": "「站在树上的鸟儿，从来不会害怕树枝断裂，因为它相信的不是树枝，而是它自己的翅膀。」",
+              "subtitle": "- Zeus"
+            },
+            "zh-Hant": {
+              "title": "「站在樹上的鳥兒，從來不會害怕樹枝斷裂，因為牠相信的不是樹枝，而是牠自己的翅膀。」",
+              "subtitle": "- Zeus"
+            },
+            "es": {
+              "title": "Un pájaro posado en una rama nunca teme que se rompa, porque confía en sus propias alas, no en la rama.",
+              "subtitle": "ZEUS"
+            },
+            "pt": {
+              "title": "Um pássaro pousado em um galho nunca teme que ele se quebre, pois confia nas próprias asas, não no galho.",
+              "subtitle": "ZEUS"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "t1_oner",
+      "name": "ONER",
+      "quotes": [
+        {
+          "id": "q_648",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The most beautiful flowers are those that bloom after enduring hardship and setbacks.",
+              "subtitle": "ONER"
+            },
+            "zh-Hans": {
+              "title": "「最美丽的花是经历过苦难挫折后绽放的花」",
+              "subtitle": "- Oner"
+            },
+            "zh-Hant": {
+              "title": "「最美麗的花是經歷過苦難挫折後綻放的花」",
+              "subtitle": "- Oner"
+            },
+            "es": {
+              "title": "Las flores más hermosas son las que florecen después de superar dificultades y adversidades.",
+              "subtitle": "ONER"
+            },
+            "pt": {
+              "title": "As flores mais bonitas são aquelas que florescem depois de superar dificuldades e adversidades.",
+              "subtitle": "ONER"
+            }
+          }
+        },
+        {
+          "id": "q_649",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "In order to achieve a goal, you have to make certain sacrifices",
+              "subtitle": "ONER"
+            },
+            "zh-Hans": {
+              "title": "In order to achieve a goal, you have to make certain sacrifices",
+              "subtitle": "- Oner"
+            },
+            "zh-Hant": {
+              "title": "In order to achieve a goal, you have to make certain sacrifices",
+              "subtitle": "- Oner"
+            },
+            "es": {
+              "title": "In order to achieve a goal, you have to make certain sacrifices",
+              "subtitle": "ONER"
+            },
+            "pt": {
+              "title": "In order to achieve a goal, you have to make certain sacrifices",
+              "subtitle": "ONER"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "t1_faker",
+      "name": "FAKER",
+      "quotes": [
+        {
+          "id": "q_643",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I believe the only opponent I need to surpass is myself.",
+              "subtitle": "FAKER"
+            },
+            "zh-Hans": {
+              "title": "「我认为，自己才是唯一需要超越的对手。」",
+              "subtitle": "- Faker"
+            },
+            "zh-Hant": {
+              "title": "「我認為，自己才是唯一需要超越的對手。」",
+              "subtitle": "- Faker"
+            },
+            "es": {
+              "title": "Creo que el único rival al que debo superar soy yo mismo.",
+              "subtitle": "FAKER"
+            },
+            "pt": {
+              "title": "Acredito que o único adversário que preciso superar sou eu mesmo.",
+              "subtitle": "FAKER"
+            }
+          }
+        },
+        {
+          "id": "q_644",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "All roads lead to me.",
+              "subtitle": "FAKER"
+            },
+            "zh-Hans": {
+              "title": "All roads lead to me.",
+              "subtitle": "- Faker"
+            },
+            "zh-Hant": {
+              "title": "All roads lead to me.",
+              "subtitle": "- Faker"
+            },
+            "es": {
+              "title": "All roads lead to me.",
+              "subtitle": "FAKER"
+            },
+            "pt": {
+              "title": "All roads lead to me.",
+              "subtitle": "FAKER"
+            }
+          }
+        },
+        {
+          "id": "q_645",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "If the future is yours, prove it to me.",
+              "subtitle": "FAKER"
+            },
+            "zh-Hans": {
+              "title": "「如果未来是你的，证明给我看。」",
+              "subtitle": "- Faker"
+            },
+            "zh-Hant": {
+              "title": "「如果未來是你的，證明給我看。」",
+              "subtitle": "- Faker"
+            },
+            "es": {
+              "title": "Si el futuro es tuyo, demuéstramelo.",
+              "subtitle": "FAKER"
+            },
+            "pt": {
+              "title": "Se o futuro é seu, prove isso para mim.",
+              "subtitle": "FAKER"
+            }
+          }
+        },
+        {
+          "id": "q_646",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "To become a legend, you have to defeat players like me time and time again.",
+              "subtitle": "FAKER"
+            },
+            "zh-Hans": {
+              "title": "「想要成为传奇，就必须多次击败像我这样的选手」",
+              "subtitle": "- Faker"
+            },
+            "zh-Hant": {
+              "title": "「想要成為傳奇，就必須多次擊敗像我這樣的選手」",
+              "subtitle": "- Faker"
+            },
+            "es": {
+              "title": "Para convertirte en una leyenda, debes vencer una y otra vez a jugadores como yo.",
+              "subtitle": "FAKER"
+            },
+            "pt": {
+              "title": "Para se tornar uma lenda, você precisa vencer jogadores como eu repetidas vezes.",
+              "subtitle": "FAKER"
+            }
+          }
+        },
+        {
+          "id": "q_647",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "When the waves wash everything away, I alone remain standing.",
+              "subtitle": "FAKER"
+            },
+            "zh-Hans": {
+              "title": "「浪花淘尽，唯有我屹立不倒」",
+              "subtitle": "- Faker"
+            },
+            "zh-Hant": {
+              "title": "「浪花淘盡，唯有我屹立不倒」",
+              "subtitle": "- Faker"
+            },
+            "es": {
+              "title": "Cuando las olas se lo llevan todo, solo yo permanezco en pie.",
+              "subtitle": "FAKER"
+            },
+            "pt": {
+              "title": "Quando as ondas levam tudo embora, só eu permaneço de pé.",
+              "subtitle": "FAKER"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "t1_peyz",
+      "name": "PEYZ",
+      "quotes": [
+        {
+          "id": "q_658",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Being able to do what I want, just like I do now, and finding joy in the little things in life is already enough to make me happy.",
+              "subtitle": "PEYZ"
+            },
+            "zh-Hans": {
+              "title": "「能像现在这样去做自己想做的事，在日常里感受到微小的快乐，光凭这些就已经足够幸福了。」",
+              "subtitle": "- Peyz"
+            },
+            "zh-Hant": {
+              "title": "「能像現在這樣去做自己想做的事，在日常裡感受到微小的快樂，光憑這些就已經足夠幸福了。」",
+              "subtitle": "- Peyz"
+            },
+            "es": {
+              "title": "Poder hacer lo que quiero, como ahora, y disfrutar de las pequeñas alegrías del día a día ya es suficiente para ser feliz.",
+              "subtitle": "PEYZ"
+            },
+            "pt": {
+              "title": "Poder fazer o que quero, como faço agora, e encontrar alegria nas pequenas coisas do dia a dia já é suficiente para me fazer feliz.",
+              "subtitle": "PEYZ"
+            }
+          }
+        },
+        {
+          "id": "q_657",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I didn't think, “If I fall, it's all over.” I just focused on finding the best play I could make in that moment.",
+              "subtitle": "PEYZ"
+            },
+            "zh-Hans": {
+              "title": "「我没去想“要是倒下了就完了”，只是专心寻找当下自己能做到最好的发挥。」",
+              "subtitle": "- Peyz"
+            },
+            "zh-Hant": {
+              "title": "「我沒去想『要是倒下了就完了』，只是專心尋找當下自己能做到最好的發揮。」",
+              "subtitle": "- Peyz"
+            },
+            "es": {
+              "title": "No pensé «Si caigo, todo habrá terminado». Solo me concentré en encontrar la mejor jugada posible en ese momento.",
+              "subtitle": "PEYZ"
+            },
+            "pt": {
+              "title": "Não pensei “Se eu cair, acabou”. Apenas me concentrei em encontrar a melhor jogada que poderia fazer naquele momento.",
+              "subtitle": "PEYZ"
+            }
+          }
+        },
+        {
+          "id": "q_656",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Rather than dwelling on the pressure, I want to do even better and enjoy the moment.",
+              "subtitle": "PEYZ"
+            },
+            "zh-Hans": {
+              "title": "「与其去感受压力，我更想做到更好，然后去享受那个瞬间。」",
+              "subtitle": "- Peyz"
+            },
+            "zh-Hant": {
+              "title": "「與其去感受壓力，我更想做到更好，然後去享受那個瞬間。」",
+              "subtitle": "- Peyz"
+            },
+            "es": {
+              "title": "En lugar de dejarme llevar por la presión, quiero hacerlo aún mejor y disfrutar del momento.",
+              "subtitle": "PEYZ"
+            },
+            "pt": {
+              "title": "Em vez de me deixar levar pela pressão, quero fazer ainda melhor e aproveitar o momento.",
+              "subtitle": "PEYZ"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    },
+    {
+      "id": "t1_keria",
+      "name": "KERIA",
+      "quotes": [
+        {
+          "id": "q_655",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "Ever since I was a kid, I thought staying with one team for life was really cool. T1 is the best. There's no reason to leave.",
+              "subtitle": "KERIA"
+            },
+            "zh-Hans": {
+              "title": "「从小就觉得“一人一城”很帅。T1 是最棒的，没有离开的理由。」",
+              "subtitle": "- Keria"
+            },
+            "zh-Hant": {
+              "title": "「從小就覺得『一人一城』很帥。T1 是最棒的，沒有離開的理由。」",
+              "subtitle": "- Keria"
+            },
+            "es": {
+              "title": "Desde niño siempre me pareció genial jugar en un solo equipo toda la vida. T1 es el mejor. No hay razón para irme.",
+              "subtitle": "KERIA"
+            },
+            "pt": {
+              "title": "Desde criança, sempre achei incrível jogar por um único time a vida toda. O T1 é o melhor. Não há motivo para sair.",
+              "subtitle": "KERIA"
+            }
+          }
+        },
+        {
+          "id": "q_654",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "The clearer my goals become, the more my emotions sometimes waver. Yet that very desire gives me the strength to keep going.",
+              "subtitle": "KERIA"
+            },
+            "zh-Hans": {
+              "title": "「目标越清晰，情绪有时也会跟着动摇；但与此同时，正是那份渴望给了我继续向前走的力量。」",
+              "subtitle": "- Keria"
+            },
+            "zh-Hant": {
+              "title": "「目標越清晰，情緒有時也會跟著動搖；但與此同時，正是那份渴望給了我繼續向前走的力量。」",
+              "subtitle": "- Keria"
+            },
+            "es": {
+              "title": "Cuanto más claros son mis objetivos, más inestables se vuelven a veces mis emociones. Pero ese mismo deseo me da fuerzas para seguir adelante.",
+              "subtitle": "KERIA"
+            },
+            "pt": {
+              "title": "Quanto mais claros são meus objetivos, mais minhas emoções às vezes oscilam. Mas é justamente esse desejo que me dá forças para seguir em frente.",
+              "subtitle": "KERIA"
+            }
+          }
+        },
+        {
+          "id": "q_653",
+          "emojiPath": "",
+          "i18n": {
+            "en": {
+              "title": "I don't know if I'm growing quickly, but I feel I'm steadily moving in the direction I've envisioned for myself.",
+              "subtitle": "KERIA"
+            },
+            "zh-Hans": {
+              "title": "「我不知道自己成长的速度算不算快，但我觉得自己正沿着心里描绘的方向好好前进着。」",
+              "subtitle": "- Keria"
+            },
+            "zh-Hant": {
+              "title": "「我不知道自己成長的速度算不算快，但我覺得自己正沿著心裡描繪的方向好好前進著。」",
+              "subtitle": "- Keria"
+            },
+            "es": {
+              "title": "No sé si estoy creciendo rápido, pero siento que avanzo con paso firme en la dirección que siempre imaginé para mí.",
+              "subtitle": "KERIA"
+            },
+            "pt": {
+              "title": "Não sei se estou crescendo rápido, mas sinto que estou avançando com firmeza na direção que imaginei para mim.",
+              "subtitle": "KERIA"
+            }
+          }
+        }
+      ],
+      "countdowns": []
+    }
+  ]
+}

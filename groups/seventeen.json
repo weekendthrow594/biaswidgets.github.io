@@ -49,23 +49,6 @@
       ],
       "countdowns": [
         {
-          "id": "c_001",
-          "emojiPath": "",
-          "beginDateStr": "2025/04/03",
-          "endDateStr": "2027/01/02",
-          "i18n": {
-            "en": {
-              "title": "WONWOO’s Discharge"
-            },
-            "zh-Hans": {
-              "title": "全圆佑退伍"
-            },
-            "zh-Hant": {
-              "title": "全圓佑退伍"
-            }
-          }
-        },
-        {
           "id": "c_003",
           "emojiPath": "",
           "beginDateStr": "2025/09/15",
@@ -603,25 +586,7 @@
           }
         }
       ],
-      "countdowns": [
-        {
-          "id": "c_001",
-          "emojiPath": "",
-          "beginDateStr": "2025/04/03",
-          "endDateStr": "2027/01/02",
-          "i18n": {
-            "en": {
-              "title": "WONWOO’s Discharge"
-            },
-            "zh-Hans": {
-              "title": "全圆佑退伍"
-            },
-            "zh-Hant": {
-              "title": "全圓佑退伍"
-            }
-          }
-        }
-      ]
+      "countdowns": []
     },
     {
       "id": "seventeen_woozi",
